@@ -105,3 +105,14 @@ __Arguments__
 <a name="embed" />
 ### embed(el, options)
 
+Embeds the image, or better to say, it's visual representation into the specified node. Depending on the runtime in use, might be a canvas, or image (actual <img />) element or shim object (Flash or SilverLight - very rare, used for legacy browsers that do not have canvas or proper dataURI support).
+
+* el - DOM element to insert the image object into.
+* options - Set of key/value pairs controlling the mime type, dimensions and cropping factor of resulting representation.
+
+---------------------------------------
+
+<a name="destroy" />
+### destroy()
+
+Destroys the image and desposes all the resources in use, if any.
