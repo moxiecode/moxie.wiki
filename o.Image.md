@@ -18,7 +18,10 @@ var img = new o.Image();
 * [embed](#embed)
 * [destroy](#destroy)
 
----------------------------------------
+## Events
+* [onload](#onload)
+
+## Methods
 
 <a name="load" />
 ### load()
@@ -74,7 +77,7 @@ Alias for resize(width, height, true). (see [resize](#crop))
 <a name="getAsBlob" />
 ### getAsBlob(type, quality)
 
-Retrieves image in it's current state as o.Blob object.
+Retrieves image in it's current state as o.Blob object. Cannot be run on empty or image in progress (throws DOMException.INVALID_STATE_ERR).
 
 __Arguments__
 
@@ -86,7 +89,7 @@ __Arguments__
 <a name="getAsDataURL" />
 ### getAsDataURL(type, quality)
 
-Retrieves image in it's current state as dataURL string.
+Retrieves image in it's current state as dataURL string. Cannot be run on empty or image in progress (throws DOMException.INVALID_STATE_ERR).
 
 __Arguments__
 
@@ -98,7 +101,7 @@ __Arguments__
 <a name="getAsBinaryString" />
 ### getAsBinaryString(type, quality)
 
-Retrieves image in it's current state as binary string.
+Retrieves image in it's current state as binary string. Cannot be run on empty or image in progress (throws DOMException.INVALID_STATE_ERR).
 
 __Arguments__
 
@@ -121,3 +124,5 @@ Embeds the image, or better to say, it's visual representation into the specifie
 ### destroy()
 
 Properly destroys the image and frees resources in use. If any. Recommended way to dispose o.Image object.
+
+## Events
