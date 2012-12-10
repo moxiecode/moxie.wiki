@@ -16,11 +16,22 @@ var img = new o.Image();
 
 Loads image from various sources. Currently the source for new image can be: o.Image (another existing image), o.Blob/o.File or URL (image will be downloaded from remote destination and loaded in memory). Depending on the type of the source, arguments - differ.
 
-#### load(img, exact)
+#### load(src, exact)
 
-Loads image from the specified **img** source (clones it). If **exact** argument is provided and equal to _true_, resulting image will be "exact" copy of the source, including meta info (such as Exif, GPS, IPTC, etc), otherwise - a mere visual copy.
+Loads image from another existing o.Image object (clones it). Might be fast by default (surface clone), or a bit slower, if launched in exact mode (in-depth clone). Only exact mode will copy over meta info, like Exif, GPS, IPTC data, etc.
 
 __Arguments__
+
+* src - o.Image object to load from
+* exact - true/false. If true, resulting image will be an "exact" copy of the source and mere visual copycat - otherwise. Default is false.
+
+#### load(src)
+
+Loads image from o.File or o.Blob object.
+
+__Arguments__
+
+* src - o.File/o.Blob to load from
 
 <a name="clone" />
 ### clone()
