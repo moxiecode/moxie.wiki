@@ -8,7 +8,7 @@ var img = new o.Image();
 
 ## Methods
 
-*[load](#load)
+* [load](#load)
 
 <a name="load" />
 ### load(src, options)
