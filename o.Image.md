@@ -12,6 +12,11 @@ var img = new o.Image();
 * [clone](#clone)
 * [resize](#resize)
 * [crop](#crop)
+* [getAsBlob](#getAsBlob)
+* [getAsDataURL](#getAsDataURL)
+* [getAsBinaryString](#getAsBinaryString)
+* [embed](#embed)
+* [destroy](#destroy)
 
 ---------------------------------------
 
@@ -115,4 +120,4 @@ Embeds the image, or better to say, it's visual representation into the specifie
 <a name="destroy" />
 ### destroy()
 
-Destroys the image and desposes all the resources in use, if any.
+Properly destroys the image and frees resources in use. If any. Recommended way to dispose o.Image object.
