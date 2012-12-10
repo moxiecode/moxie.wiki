@@ -34,6 +34,6 @@ __Arguments__
 * src - o.File/o.Blob to load from
 
 <a name="clone" />
-### clone()
+### clone(src, exact)
 
-Simply alias
+Mere alias for load method, that takes another o.Image object as a source (see * [load](#load)).
