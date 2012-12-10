@@ -62,4 +62,46 @@ __Arguments__
 <a name="crop" />
 ### crop(width, height)
 
-Alias for resize(width, height, true). (see [resize](#crop)])
+Alias for resize(width, height, true). (see [resize](#crop))
+
+---------------------------------------
+
+<a name="getAsBlob" />
+### getAsBlob(type, quality)
+
+Retrieves image in it's current state as o.Blob object.
+
+__Arguments__
+
+* type - Mime type of resulting blob. Can either be _image/jpeg_ or _image/png_. Default is _image/jpeg_.
+* quality - Applicable only together with mime type _image/jpeg_. Default - 90.
+
+---------------------------------------
+
+<a name="getAsDataURL" />
+### getAsDataURL(type, quality)
+
+Retrieves image in it's current state as dataURL string.
+
+__Arguments__
+
+* type - Mime type of resulting blob. Can either be _image/jpeg_ or _image/png_. Default is _image/jpeg_.
+* quality - Applicable only together with mime type _image/jpeg_. Default - 90.
+
+---------------------------------------
+
+<a name="getAsBinaryString" />
+### getAsBinaryString(type, quality)
+
+Retrieves image in it's current state as binary string.
+
+__Arguments__
+
+* type - Mime type of resulting blob. Can either be _image/jpeg_ or _image/png_. Default is _image/jpeg_.
+* quality - Applicable only together with mime type _image/jpeg_. Default - 90.
+
+---------------------------------------
+
+<a name="embed" />
+### embed(el, options)
+
