@@ -10,6 +10,8 @@ var img = new o.Image();
 
 * [load](#load)
 * [clone](#clone)
+* [resize](#resize)
+* [crop](#crop)
 
 <a name="load" />
 ### load()
@@ -31,9 +33,25 @@ Loads image from o.File or o.Blob object.
 
 __Arguments__
 
-* src - o.File/o.Blob to load from
+* src - o.File/o.Blob object to load from
 
 <a name="clone" />
 ### clone(src, exact)
 
-Mere alias for load method, that takes another o.Image object as a source (see * [load](#load)).
+Alias for load method, that takes another o.Image object as a source (see [load](#load)).
+
+<a name="resize" />
+### resize(width, height, crop)
+
+Resizes the image to fit the specified width/height. If crop is supplied, image will be cropped to exact dimensions.
+
+__Arguments__
+
+* width - Resulting width (required)
+* height - Resulting height (optional, if not supplied will default to width)
+* crop - true/false. Whether to crop the image to exact dimensions. Default is false.
+
+<a name="crop" />
+### crop(width, height)
+
+Alias for resize(width, height, true). (see [resize](#crop)])
