@@ -1,1 +1,1 @@
-[API Reference](API)
+[[API Reference|API]]
