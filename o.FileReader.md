@@ -1,6 +1,6 @@
 Utility for preloading o.Blob/o.File objects in memory. By design closely follows [W3C FileReader](http://www.w3.org/TR/FileAPI/#dfn-filereader) interface. Where possible uses native FileReader, where - not falls back to shims.
 
-**Constructor
+** Constructor
 
 ````javascript
 var reader = new o.FileReader();
