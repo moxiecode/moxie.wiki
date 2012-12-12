@@ -127,4 +127,3 @@ Properly destroys the image and frees resources in use. If any. Recommended way 
 
 ## Events
 
-<script src="https://gist.github.com/118964.js"></script>
