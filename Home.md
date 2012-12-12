@@ -1,1 +1,1 @@
-Welcome to the moxie wiki!
+[API Reference](API)
