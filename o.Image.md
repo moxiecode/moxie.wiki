@@ -6,15 +6,6 @@ o.Image is image preloading and manipulation utility. Additionally it provides a
 var img = new o.Image();
 ````
 
-## Properties
-
-* [name](#name)
-* [size](#size)
-* [width](#width)
-* [height](#height)
-* [type](#type)
-* [meta](#meta)
-
 ## Methods
 
 * [load](#load)
@@ -27,47 +18,8 @@ var img = new o.Image();
 * [embed](#embed)
 * [destroy](#destroy)
 
-## Properties
-
-<a name="name" />
-### name
-
-Name of the file, that was used to create an image, if available. If not equals to empty string.
-
----------------------------------------
-
-<a name="size" />
-### size
-
-Size of the image in bytes. Actual value is set only after image is preloaded. By default is 0.
-
----------------------------------------
-
-<a name="width" />
-### width
-
-Width of the image. Actual value is set only after image is preloaded. By default is 0.
-
----------------------------------------
-
-<a name="height" />
-### height
-
-Height of the image. Actual value is set only after image is preloaded. By default is 0.
-
----------------------------------------
-
-<a name="type" />
-### type
-
-Mime type of the image. Currently only _image/jpeg_ and _image/png_ are supported. Actual value is set only after image is preloaded. By default is empty string.
-
----------------------------------------
-
-<a name="meta" />
-### meta
-
-Holds meta info (Exif, GPS). Is populated only for _image/jpeg_. Actual value is set only after image is preloaded. By default is empty object.
+## Events
+* [onload](#onload)
 
 ## Methods
 
@@ -174,4 +126,5 @@ Embeds the image, or better to say, it's visual representation into the specifie
 Properly destroys the image and frees resources in use. If any. Recommended way to dispose o.Image object.
 
 ## Events
-* [onload](#onload)
+
+<script src="https://gist.github.com/118964.js"></script>
