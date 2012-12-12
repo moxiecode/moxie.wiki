@@ -6,6 +6,8 @@ o.Image is image preloading and manipulation utility. Additionally it provides a
 var img = new o.Image();
 ````
 
+[[_TOC_]]
+
 ## Methods
 
 * [load](#load)
@@ -126,4 +128,3 @@ Embeds the image, or better to say, it's visual representation into the specifie
 Properly destroys the image and frees resources in use. If any. Recommended way to dispose o.Image object.
 
 ## Events
-
