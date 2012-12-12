@@ -6,8 +6,6 @@ o.Image is image preloading and manipulation utility. Additionally it provides a
 var img = new o.Image();
 ````
 
-[[_TOC_]]
-
 ## Methods
 
 * [load](#load)
