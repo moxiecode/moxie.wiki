@@ -3,8 +3,8 @@
 
 ## Methods
 
-[connectRuntime](#connectRuntime)
-[disconnectRuntime](#disconnectRuntime)
+* [connectRuntime](#connectRuntime)
+* [disconnectRuntime](#disconnectRuntime)
 
 ## Events
 

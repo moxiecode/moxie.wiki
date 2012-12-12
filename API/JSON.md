@@ -3,7 +3,7 @@
 
 ## Methods
 
-[parse](#parse)
+* [parse](#parse)
 
 ## Events
 

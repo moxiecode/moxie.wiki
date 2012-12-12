@@ -1,17 +1,17 @@
 ## Properties
 
-[uid](#uid)
-[ruid](#ruid)
-[size](#size)
-[type](#type)
+* [uid](#uid)
+* [ruid](#ruid)
+* [size](#size)
+* [type](#type)
 
 ## Methods
 
-[slice](#slice)
-[getSource](#getSource)
-[detach](#detach)
-[isDetached](#isDetached)
-[destroy](#destroy)
+* [slice](#slice)
+* [getSource](#getSource)
+* [detach](#detach)
+* [isDetached](#isDetached)
+* [destroy](#destroy)
 
 ## Events
 

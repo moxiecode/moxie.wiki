@@ -1,20 +1,20 @@
 ## Properties
 
-[uid](#uid)
+* [uid](#uid)
 
 ## Methods
 
-[init](#init)
-[addEventListener](#addEventListener)
-[hasEventListener](#hasEventListener)
-[removeEventListener](#removeEventListener)
-[removeAllEventListeners](#removeAllEventListeners)
-[dispatchEvent](#dispatchEvent)
-[bind](#bind)
-[unbind](#unbind)
-[unbindAll](#unbindAll)
-[trigger](#trigger)
-[convertEventPropsToHandlers](#convertEventPropsToHandlers)
+* [init](#init)
+* [addEventListener](#addEventListener)
+* [hasEventListener](#hasEventListener)
+* [removeEventListener](#removeEventListener)
+* [removeAllEventListeners](#removeAllEventListeners)
+* [dispatchEvent](#dispatchEvent)
+* [bind](#bind)
+* [unbind](#unbind)
+* [unbindAll](#unbindAll)
+* [trigger](#trigger)
+* [convertEventPropsToHandlers](#convertEventPropsToHandlers)
 
 ## Events
 

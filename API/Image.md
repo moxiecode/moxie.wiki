@@ -1,31 +1,31 @@
 ## Properties
 
-[uid](#uid)
-[ruid](#ruid)
-[name](#name)
-[size](#size)
-[width](#width)
-[height](#height)
-[type](#type)
-[meta](#meta)
+* [uid](#uid)
+* [ruid](#ruid)
+* [name](#name)
+* [size](#size)
+* [width](#width)
+* [height](#height)
+* [type](#type)
+* [meta](#meta)
 
 ## Methods
 
-[clone](#clone)
-[load](#load)
-[resize](#resize)
-[crop](#crop)
-[getAsBlob](#getAsBlob)
-[getAsDataURL](#getAsDataURL)
-[getAsBinaryString](#getAsBinaryString)
-[embed](#embed)
-[destroy](#destroy)
+* [clone](#clone)
+* [load](#load)
+* [resize](#resize)
+* [crop](#crop)
+* [getAsBlob](#getAsBlob)
+* [getAsDataURL](#getAsDataURL)
+* [getAsBinaryString](#getAsBinaryString)
+* [embed](#embed)
+* [destroy](#destroy)
 
 ## Events
 
-[load](#load)
-[resize](#resize)
-[embedded](#embedded)
+* [load](#load)
+* [resize](#resize)
+* [embedded](#embedded)
 
 ## Properties
 

@@ -1,25 +1,25 @@
 ## Properties
 
-[timeout](#timeout)
-[readyState](#readyState)
-[withCredentials](#withCredentials)
-[status](#status)
-[statusText](#statusText)
-[responseType](#responseType)
-[responseXML](#responseXML)
-[responseText](#responseText)
-[response](#response)
-[uid](#uid)
-[upload](#upload)
-[constructor](#constructor)
+* [timeout](#timeout)
+* [readyState](#readyState)
+* [withCredentials](#withCredentials)
+* [status](#status)
+* [statusText](#statusText)
+* [responseType](#responseType)
+* [responseXML](#responseXML)
+* [responseText](#responseText)
+* [response](#response)
+* [uid](#uid)
+* [upload](#upload)
+* [constructor](#constructor)
 
 ## Methods
 
-[open](#open)
-[setRequestHeader](#setRequestHeader)
-[overrideMimeType](#overrideMimeType)
-[send](#send)
-[abort](#abort)
+* [open](#open)
+* [setRequestHeader](#setRequestHeader)
+* [overrideMimeType](#overrideMimeType)
+* [send](#send)
+* [abort](#abort)
 
 ## Events
 

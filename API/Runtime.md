@@ -1,30 +1,30 @@
 ## Properties
 
-[initialized](#initialized)
-[uid](#uid)
-[type](#type)
-[shimid](#shimid)
-[options](#options)
-[order](#order)
-[caps](#caps)
-[runtime_caps Reference to runtime's all capabilities](#runtime_caps Reference to runtime's all capabilities)
+* [initialized](#initialized)
+* [uid](#uid)
+* [type](#type)
+* [shimid](#shimid)
+* [options](#options)
+* [order](#order)
+* [caps](#caps)
+* [runtime_caps Reference to runtime's all capabilities](#runtime_caps Reference to runtime's all capabilities)
 
 ## Methods
 
-[can](#can)
-[getShimContainer](#getShimContainer)
-[getShim](#getShim)
-[exec](#exec)
-[shimExec](#shimExec)
-[destroy](#destroy)
-[registerRuntime](#registerRuntime)
-[getRuntime](#getRuntime)
-[addConstructor](#addConstructor)
-[getInfo](#getInfo)
+* [can](#can)
+* [getShimContainer](#getShimContainer)
+* [getShim](#getShim)
+* [exec](#exec)
+* [shimExec](#shimExec)
+* [destroy](#destroy)
+* [registerRuntime](#registerRuntime)
+* [getRuntime](#getRuntime)
+* [addConstructor](#addConstructor)
+* [getInfo](#getInfo)
 
 ## Events
 
-[Init](#Init)
+* [Init](#Init)
 
 ## Properties
 

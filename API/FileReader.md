@@ -1,13 +1,13 @@
 ## Properties
 
-[readyState](#readyState)
+* [readyState](#readyState)
 
 ## Methods
 
-[readAsBinaryString](#readAsBinaryString)
-[readAsDataURL](#readAsDataURL)
-[readAsText](#readAsText)
-[abort](#abort)
+* [readAsBinaryString](#readAsBinaryString)
+* [readAsDataURL](#readAsDataURL)
+* [readAsText](#readAsText)
+* [abort](#abort)
 
 ## Events
 

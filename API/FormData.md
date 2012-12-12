@@ -3,7 +3,7 @@
 
 ## Methods
 
-[append](#append)
+* [append](#append)
 
 ## Events
 
