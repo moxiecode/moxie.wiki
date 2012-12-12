@@ -1,0 +1,192 @@
+## Properties
+
+[uid](#uid)
+[ruid](#ruid)
+[name](#name)
+[size](#size)
+[width](#width)
+[height](#height)
+[type](#type)
+[meta](#meta)
+
+## Methods
+
+[clone](#clone)
+[load](#load)
+[resize](#resize)
+[crop](#crop)
+[getAsBlob](#getAsBlob)
+[getAsDataURL](#getAsDataURL)
+[getAsBinaryString](#getAsBinaryString)
+[embed](#embed)
+[destroy](#destroy)
+
+## Events
+
+[load](#load)
+[resize](#resize)
+[embedded](#embedded)
+
+## Properties
+
+<a name="uid" />
+### uid
+
+Unique id of the component
+
+---------------------------------------
+
+<a name="ruid" />
+### ruid
+
+Unique id of the connected runtime, if any.
+
+---------------------------------------
+
+<a name="name" />
+### name
+
+Name of the file, that was used to create an image, if available. If not equals to empty string.
+
+---------------------------------------
+
+<a name="size" />
+### size
+
+Size of the image in bytes. Actual value is set only after image is preloaded.
+
+---------------------------------------
+
+<a name="width" />
+### width
+
+Width of the image. Actual value is set only after image is preloaded.
+
+---------------------------------------
+
+<a name="height" />
+### height
+
+Width of the image. Actual value is set only after image is preloaded.
+
+---------------------------------------
+
+<a name="type" />
+### type
+
+Mime type of the image. Currently only image/jpeg and image/png are supported. Actual value is set only after image is preloaded.
+
+---------------------------------------
+
+<a name="meta" />
+### meta
+
+Holds meta info (Exif, GPS). Is populated only for image/jpeg. Actual value is set only after image is preloaded.
+
+---------------------------------------
+
+
+## Methods
+
+<a name="clone" />
+### clone
+
+Alias for load method, that takes another o.Image object as a source (see load).
+
+---------------------------------------
+
+<a name="load" />
+### load
+
+Loads image from various sources. Currently the source for new image can be: o.Image, o.Blob/o.File or URL. 
+Depending on the type of the source, arguments - differ.
+
+When source is:
+  - o.Image: Loads image from another existing o.Image object (clones it). Might be fast by default (surface clone), 
+	or a bit slower, if launched in exact mode (in-depth clone). Only exact mode (enabled by passing second argument
+	as - true) will copy over meta info, like Exif, GPS, IPTC data, etc.
+  - o.Blob/o.File: Loads image from o.File or o.Blob object.
+  - URL: Image will be downloaded from remote destination and loaded in memory.
+
+---------------------------------------
+
+<a name="resize" />
+### resize
+
+Resizes the image to fit the specified width/height. If crop is supplied, image will be cropped to exact dimensions.
+
+---------------------------------------
+
+<a name="crop" />
+### crop
+
+Alias for resize(width, height, true). (see resize)
+
+---------------------------------------
+
+<a name="getAsBlob" />
+### getAsBlob
+
+Retrieves image in it's current state as o.Blob object. Cannot be run on empty or image in progress (throws 
+DOMException.INVALID_STATE_ERR).
+
+---------------------------------------
+
+<a name="getAsDataURL" />
+### getAsDataURL
+
+Retrieves image in it's current state as dataURL string. Cannot be run on empty or image in progress (throws 
+DOMException.INVALID_STATE_ERR).
+
+---------------------------------------
+
+<a name="getAsBinaryString" />
+### getAsBinaryString
+
+Retrieves image in it's current state as binary string. Cannot be run on empty or image in progress (throws 
+DOMException.INVALID_STATE_ERR).
+
+---------------------------------------
+
+<a name="embed" />
+### embed
+
+Embeds the image, or better to say, it's visual representation into the specified node. Depending on the runtime 
+in use, might be a canvas, or image (actual ) element or shim object (Flash or SilverLight - very rare, used for 
+legacy browsers that do not have canvas or proper dataURI support).
+
+---------------------------------------
+
+<a name="destroy" />
+### destroy
+
+Properly destroys the image and frees resources in use. If any. Recommended way to dispose o.Image object.
+
+---------------------------------------
+
+
+## Events
+
+<a name="load" />
+### load
+
+Dispatched when loading is complete.
+
+---------------------------------------
+
+<a name="resize" />
+### resize
+
+Dispatched when resize operation is complete.
+
+---------------------------------------
+
+<a name="embedded" />
+### embedded
+
+Dispatched when visual representation of the image is successfully embedded 
+into the corresponsing container.
+
+---------------------------------------
+
+

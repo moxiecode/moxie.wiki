@@ -1,0 +1,197 @@
+## Properties
+
+[timeout](#timeout)
+[readyState](#readyState)
+[withCredentials](#withCredentials)
+[status](#status)
+[statusText](#statusText)
+[responseType](#responseType)
+[responseXML](#responseXML)
+[responseText](#responseText)
+[response](#response)
+[uid](#uid)
+[upload](#upload)
+[constructor](#constructor)
+
+## Methods
+
+[open](#open)
+[setRequestHeader](#setRequestHeader)
+[overrideMimeType](#overrideMimeType)
+[send](#send)
+[abort](#abort)
+
+## Events
+
+
+## Properties
+
+<a name="timeout" />
+### timeout
+
+The amount of milliseconds a request can take before being terminated. Initially zero. Zero means there is no timeout.
+
+---------------------------------------
+
+<a name="readyState" />
+### readyState
+
+Current state, can take following values:
+UNSENT (numeric value 0)
+The object has been constructed.
+
+OPENED (numeric value 1)
+The open() method has been successfully invoked. During this state request headers can be set using setRequestHeader() and the request can be made using the send() method.
+
+HEADERS_RECEIVED (numeric value 2)
+All redirects (if any) have been followed and all HTTP headers of the final response have been received. Several response members of the object are now available.
+
+LOADING (numeric value 3)
+The response entity body is being received.
+
+DONE (numeric value 4)
+
+---------------------------------------
+
+<a name="withCredentials" />
+### withCredentials
+
+True when user credentials are to be included in a cross-origin request. False when they are to be excluded 
+in a cross-origin request and when cookies are to be ignored in its response. Initially false.
+
+---------------------------------------
+
+<a name="status" />
+### status
+
+Returns the HTTP status code.
+
+---------------------------------------
+
+<a name="statusText" />
+### statusText
+
+Returns the HTTP status text.
+
+---------------------------------------
+
+<a name="responseType" />
+### responseType
+
+Returns the response type. Can be set to change the response type. Values are: 
+the empty string (default), "arraybuffer", "blob", "document", "json", and "text".
+
+---------------------------------------
+
+<a name="responseXML" />
+### responseXML
+
+Returns the document response entity body. 
+
+Throws an "InvalidStateError" exception if responseType is not the empty string or "document".
+
+---------------------------------------
+
+<a name="responseText" />
+### responseText
+
+Returns the text response entity body.
+
+Throws an "InvalidStateError" exception if responseType is not the empty string or "text".
+
+---------------------------------------
+
+<a name="response" />
+### response
+
+Returns the response entity body (http://www.w3.org/TR/XMLHttpRequest/#response-entity-body).
+Can become: ArrayBuffer, Blob, Document, JSON, Text
+
+---------------------------------------
+
+<a name="uid" />
+### uid
+
+Unique id of the component
+
+---------------------------------------
+
+<a name="upload" />
+### upload
+
+Target for Upload events
+
+---------------------------------------
+
+<a name="constructor" />
+### constructor
+
+Constructor
+
+---------------------------------------
+
+
+## Methods
+
+<a name="open" />
+### open
+
+Sets the request method, request URL, synchronous flag, request username, and request password.
+
+Throws a "SyntaxError" exception if one of the following is true:
+
+method is not a valid HTTP method.
+url cannot be resolved.
+url contains the "user:password" format in the userinfo production.
+Throws a "SecurityError" exception if method is a case-insensitive match for CONNECT, TRACE or TRACK.
+
+Throws an "InvalidAccessError" exception if one of the following is true:
+
+Either user or password is passed as argument and the origin of url does not match the XMLHttpRequest origin.
+There is an associated XMLHttpRequest document and either the timeout attribute is not zero, 
+the withCredentials attribute is true, or the responseType attribute is not the empty string.
+
+---------------------------------------
+
+<a name="setRequestHeader" />
+### setRequestHeader
+
+Appends an header to the list of author request headers, or if header is already 
+in the list of author request headers, combines its value with value.
+
+Throws an "InvalidStateError" exception if the state is not OPENED or if the send() flag is set.
+Throws a "SyntaxError" exception if header is not a valid HTTP header field name or if value 
+is not a valid HTTP header field value.
+
+---------------------------------------
+
+<a name="overrideMimeType" />
+### overrideMimeType
+
+Sets the Content-Type header for the response to mime.
+Throws an "InvalidStateError" exception if the state is LOADING or DONE.
+Throws a "SyntaxError" exception if mime is not a valid media type.
+
+---------------------------------------
+
+<a name="send" />
+### send
+
+Initiates the request. The optional argument provides the request entity body. 
+The argument is ignored if request method is GET or HEAD.
+
+Throws an "InvalidStateError" exception if the state is not OPENED or if the send() flag is set.
+
+---------------------------------------
+
+<a name="abort" />
+### abort
+
+Cancels any network activity.
+
+---------------------------------------
+
+
+## Events
+
+
