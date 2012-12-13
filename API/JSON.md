@@ -1,13 +1,12 @@
 # JSON
 _Defined in: src/javascript/core/Utils.js:992_ 
+
+
 undefined
 
 ## Methods
 
 * [parse](#parse)
-
-
----------------------------------------
 
 ## Methods
 

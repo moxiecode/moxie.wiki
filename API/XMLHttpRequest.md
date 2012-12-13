@@ -1,5 +1,7 @@
 # XMLHttpRequest
 _Defined in: src/javascript/core/XMLHttpRequest.js:136_ 
+
+
 Implementation of XMLHttpRequest
 
 ## Properties
@@ -24,9 +26,6 @@ Implementation of XMLHttpRequest
 * [overrideMimeType](#overrideMimeType)
 * [send](#send)
 * [abort](#abort)
-
-
----------------------------------------
 
 ## Properties
 

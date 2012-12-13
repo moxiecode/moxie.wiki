@@ -1,5 +1,7 @@
 # EventTarget
 _Defined in: src/javascript/core/EventTarget.js:18_ 
+
+
 Parent object for all event dispatching components and objects
 
 ## Properties
@@ -19,9 +21,6 @@ Parent object for all event dispatching components and objects
 * [unbindAll](#unbindAll)
 * [trigger](#trigger)
 * [convertEventPropsToHandlers](#convertEventPropsToHandlers)
-
-
----------------------------------------
 
 ## Properties
 

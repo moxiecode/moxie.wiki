@@ -1,5 +1,7 @@
 # Runtime
 _Defined in: src/javascript/core/Runtime.js:18_ 
+
+
 Common set of methods and properties for every runtime instance
 
 ## Properties
@@ -29,9 +31,6 @@ Common set of methods and properties for every runtime instance
 ## Events
 
 * [Init](#Init)
-
-
----------------------------------------
 
 ## Properties
 

@@ -1,5 +1,7 @@
 # Blob
 _Defined in: src/javascript/core/FileAPI.js:18_ 
+
+
 Blob
 
 ## Properties
@@ -16,9 +18,6 @@ Blob
 * [detach](#detach)
 * [isDetached](#isDetached)
 * [destroy](#destroy)
-
-
----------------------------------------
 
 ## Properties
 

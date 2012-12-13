@@ -1,13 +1,12 @@
 # FormData
 _Defined in: src/javascript/core/XMLHttpRequest.js:86_ 
+
+
 FormData
 
 ## Methods
 
 * [append](#append)
-
-
----------------------------------------
 
 ## Methods
 

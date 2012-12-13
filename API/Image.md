@@ -1,5 +1,7 @@
 # Image
 _Defined in: src/javascript/core/Image.js:29_ 
+
+
 Image preloading and manipulation utility. Additionally it provides access to image meta info (Exif, GPS) and raw binary data.
 
 ## Properties
@@ -30,9 +32,6 @@ Image preloading and manipulation utility. Additionally it provides access to im
 * [load](#load)
 * [resize](#resize)
 * [embedded](#embedded)
-
-
----------------------------------------
 
 ## Properties
 
