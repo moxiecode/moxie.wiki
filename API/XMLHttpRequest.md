@@ -30,14 +30,18 @@ Implementation of XMLHttpRequest
 ## Properties
 
 <a name="timeout" />
-### [timeout](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L151)
+### timeout
+_Defined at: [src/javascript/core/XMLHttpRequest.js:151](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L151)_
+
 
 The amount of milliseconds a request can take before being terminated. Initially zero. Zero means there is no timeout.
 
 ---------------------------------------
 
 <a name="readyState" />
-### [readyState](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L160)
+### readyState
+_Defined at: [src/javascript/core/XMLHttpRequest.js:160](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L160)_
+
 
 Current state, can take following values:
 UNSENT (numeric value 0)
@@ -57,7 +61,9 @@ DONE (numeric value 4)
 ---------------------------------------
 
 <a name="withCredentials" />
-### [withCredentials](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L182)
+### withCredentials
+_Defined at: [src/javascript/core/XMLHttpRequest.js:182](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L182)_
+
 
 True when user credentials are to be included in a cross-origin request. False when they are to be excluded 
 in a cross-origin request and when cookies are to be ignored in its response. Initially false.
@@ -65,21 +71,27 @@ in a cross-origin request and when cookies are to be ignored in its response. In
 ---------------------------------------
 
 <a name="status" />
-### [status](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L192)
+### status
+_Defined at: [src/javascript/core/XMLHttpRequest.js:192](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L192)_
+
 
 Returns the HTTP status code.
 
 ---------------------------------------
 
 <a name="statusText" />
-### [statusText](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L201)
+### statusText
+_Defined at: [src/javascript/core/XMLHttpRequest.js:201](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L201)_
+
 
 Returns the HTTP status text.
 
 ---------------------------------------
 
 <a name="responseType" />
-### [responseType](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L209)
+### responseType
+_Defined at: [src/javascript/core/XMLHttpRequest.js:209](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L209)_
+
 
 Returns the response type. Can be set to change the response type. Values are: 
 the empty string (default), "arraybuffer", "blob", "document", "json", and "text".
@@ -87,7 +99,9 @@ the empty string (default), "arraybuffer", "blob", "document", "json", and "text
 ---------------------------------------
 
 <a name="responseXML" />
-### [responseXML](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L218)
+### responseXML
+_Defined at: [src/javascript/core/XMLHttpRequest.js:218](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L218)_
+
 
 Returns the document response entity body. 
 
@@ -96,7 +110,9 @@ Throws an "InvalidStateError" exception if responseType is not the empty string 
 ---------------------------------------
 
 <a name="responseText" />
-### [responseText](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L228)
+### responseText
+_Defined at: [src/javascript/core/XMLHttpRequest.js:228](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L228)_
+
 
 Returns the text response entity body.
 
@@ -105,7 +121,9 @@ Throws an "InvalidStateError" exception if responseType is not the empty string 
 ---------------------------------------
 
 <a name="response" />
-### [response](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L238)
+### response
+_Defined at: [src/javascript/core/XMLHttpRequest.js:238](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L238)_
+
 
 Returns the response entity body (http://www.w3.org/TR/XMLHttpRequest/#response-entity-body).
 Can become: ArrayBuffer, Blob, Document, JSON, Text
@@ -113,21 +131,27 @@ Can become: ArrayBuffer, Blob, Document, JSON, Text
 ---------------------------------------
 
 <a name="uid" />
-### [uid](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L278)
+### uid
+_Defined at: [src/javascript/core/XMLHttpRequest.js:278](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L278)_
+
 
 Unique id of the component
 
 ---------------------------------------
 
 <a name="upload" />
-### [upload](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L286)
+### upload
+_Defined at: [src/javascript/core/XMLHttpRequest.js:286](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L286)_
+
 
 Target for Upload events
 
 ---------------------------------------
 
 <a name="constructor" />
-### [constructor](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L294)
+### constructor
+_Defined at: [src/javascript/core/XMLHttpRequest.js:294](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L294)_
+
 
 Constructor
 
@@ -137,7 +161,9 @@ Constructor
 ## Methods
 
 <a name="open" />
-### [open](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L302)
+### open
+_Defined at: [src/javascript/core/XMLHttpRequest.js:302](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L302)_
+
 
 Sets the request method, request URL, synchronous flag, request username, and request password.
 
@@ -156,16 +182,18 @@ the withCredentials attribute is true, or the responseType attribute is not the 
 
 __Arguments__
 
-* **method** _**(String)**_ HTTP method to use on request
-* **url** _**(String)**_ URL to request
-* **[async=true]** _**(Boolean)**_ If false request will be done in synchronous manner. Asynchronous by default.
-* **[user]** _**(String)**_ Username to use in HTTP authentication process on server-side
-* **[password]** _**(String)**_ Password to use in HTTP authentication process on server-side
+* **method** _(String)_ HTTP method to use on request
+* **url** _(String)_ URL to request
+* **[async=true]** _(Boolean)_ If false request will be done in synchronous manner. Asynchronous by default.
+* **[user]** _(String)_ Username to use in HTTP authentication process on server-side
+* **[password]** _(String)_ Password to use in HTTP authentication process on server-side
 
 ---------------------------------------
 
 <a name="setRequestHeader" />
-### [setRequestHeader](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L392)
+### setRequestHeader
+_Defined at: [src/javascript/core/XMLHttpRequest.js:392](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L392)_
+
 
 Appends an header to the list of author request headers, or if header is already 
 in the list of author request headers, combines its value with value.
@@ -176,13 +204,15 @@ is not a valid HTTP header field value.
 
 __Arguments__
 
-* **header** _**(String)**_ 
-* **value** _**(String/Number)**_ 
+* **header** _(String)_ 
+* **value** _(String/Number)_ 
 
 ---------------------------------------
 
 <a name="overrideMimeType" />
-### [overrideMimeType](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L465)
+### overrideMimeType
+_Defined at: [src/javascript/core/XMLHttpRequest.js:465](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L465)_
+
 
 Sets the Content-Type header for the response to mime.
 Throws an "InvalidStateError" exception if the state is LOADING or DONE.
@@ -194,7 +224,9 @@ __Arguments__
 ---------------------------------------
 
 <a name="send" />
-### [send](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L500)
+### send
+_Defined at: [src/javascript/core/XMLHttpRequest.js:500](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L500)_
+
 
 Initiates the request. The optional argument provides the request entity body. 
 The argument is ignored if request method is GET or HEAD.
@@ -203,13 +235,15 @@ Throws an "InvalidStateError" exception if the state is not OPENED or if the sen
 
 __Arguments__
 
-* **[data]** _**(Blob/Document/String/FormData)**_ Request entity body
-* **[options]** _**(Object)**_ Set of requirements and pre-requisities for runtime initialization
+* **[data]** _(Blob/Document/String/FormData)_ Request entity body
+* **[options]** _(Object)_ Set of requirements and pre-requisities for runtime initialization
 
 ---------------------------------------
 
 <a name="abort" />
-### [abort](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L581)
+### abort
+_Defined at: [src/javascript/core/XMLHttpRequest.js:581](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L581)_
+
 
 Cancels any network activity.
 
