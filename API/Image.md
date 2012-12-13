@@ -1,5 +1,5 @@
 # Image
-[_Defined in: src/javascript/core/Image.js:29_](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L29) 
+_Defined at: [src/javascript/core/Image.js:29_](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L29) 
 
 
 Image preloading and manipulation utility. Additionally it provides access to image meta info (Exif, GPS) and raw binary data.
@@ -35,57 +35,57 @@ Image preloading and manipulation utility. Additionally it provides access to im
 
 ## Properties
 
-<a name="uid" />
-### uid
+<a name="%name%" />
+### [%name%](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L85)
 
 Unique id of the component
 
 ---------------------------------------
 
-<a name="ruid" />
-### ruid
+<a name="%name%" />
+### [%name%](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L93)
 
 Unique id of the connected runtime, if any.
 
 ---------------------------------------
 
-<a name="name" />
-### name
+<a name="%name%" />
+### [%name%](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L101)
 
 Name of the file, that was used to create an image, if available. If not equals to empty string.
 
 ---------------------------------------
 
-<a name="size" />
-### size
+<a name="%name%" />
+### [%name%](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L110)
 
 Size of the image in bytes. Actual value is set only after image is preloaded.
 
 ---------------------------------------
 
-<a name="width" />
-### width
+<a name="%name%" />
+### [%name%](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L119)
 
 Width of the image. Actual value is set only after image is preloaded.
 
 ---------------------------------------
 
-<a name="height" />
-### height
+<a name="%name%" />
+### [%name%](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L128)
 
 Height of the image. Actual value is set only after image is preloaded.
 
 ---------------------------------------
 
-<a name="type" />
-### type
+<a name="%name%" />
+### [%name%](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L137)
 
 Mime type of the image. Currently only image/jpeg and image/png are supported. Actual value is set only after image is preloaded.
 
 ---------------------------------------
 
-<a name="meta" />
-### meta
+<a name="%name%" />
+### [%name%](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L146)
 
 Holds meta info (Exif, GPS). Is populated only for image/jpeg. Actual value is set only after image is preloaded.
 
@@ -94,8 +94,8 @@ Holds meta info (Exif, GPS). Is populated only for image/jpeg. Actual value is s
 
 ## Methods
 
-<a name="clone" />
-### clone
+<a name="%name%" />
+### [%name%](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L155)
 
 Alias for load method, that takes another o.Image object as a source (see load).
 
@@ -106,8 +106,8 @@ __Arguments__
 
 ---------------------------------------
 
-<a name="load" />
-### load
+<a name="%name%" />
+### [%name%](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L166)
 
 Loads image from various sources. Currently the source for new image can be: o.Image, o.Blob/o.File or URL. 
 Depending on the type of the source, arguments - differ.
@@ -126,8 +126,8 @@ __Arguments__
 
 ---------------------------------------
 
-<a name="resize" />
-### resize
+<a name="%name%" />
+### [%name%](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L211)
 
 Resizes the image to fit the specified width/height. If crop is supplied, image will be cropped to exact dimensions.
 
@@ -139,8 +139,8 @@ __Arguments__
 
 ---------------------------------------
 
-<a name="crop" />
-### crop
+<a name="%name%" />
+### [%name%](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L241)
 
 Alias for resize(width, height, true). (see resize)
 
@@ -151,8 +151,8 @@ __Arguments__
 
 ---------------------------------------
 
-<a name="getAsBlob" />
-### getAsBlob
+<a name="%name%" />
+### [%name%](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L266)
 
 Retrieves image in it's current state as o.Blob object. Cannot be run on empty or image in progress (throws 
 DOMException.INVALID_STATE_ERR).
@@ -164,8 +164,8 @@ __Arguments__
 
 ---------------------------------------
 
-<a name="getAsDataURL" />
-### getAsDataURL
+<a name="%name%" />
+### [%name%](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L291)
 
 Retrieves image in it's current state as dataURL string. Cannot be run on empty or image in progress (throws 
 DOMException.INVALID_STATE_ERR).
@@ -177,8 +177,8 @@ __Arguments__
 
 ---------------------------------------
 
-<a name="getAsBinaryString" />
-### getAsBinaryString
+<a name="%name%" />
+### [%name%](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L307)
 
 Retrieves image in it's current state as binary string. Cannot be run on empty or image in progress (throws 
 DOMException.INVALID_STATE_ERR).
@@ -190,8 +190,8 @@ __Arguments__
 
 ---------------------------------------
 
-<a name="embed" />
-### embed
+<a name="%name%" />
+### [%name%](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L323)
 
 Embeds the image, or better to say, it's visual representation into the specified node. Depending on the runtime 
 in use, might be a canvas, or image (actual ) element or shim object (Flash or SilverLight - very rare, used for 
@@ -205,8 +205,8 @@ representation
 
 ---------------------------------------
 
-<a name="destroy" />
-### destroy
+<a name="%name%" />
+### [%name%](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L440)
 
 Properly destroys the image and frees resources in use. If any. Recommended way to dispose o.Image object.
 
@@ -215,22 +215,22 @@ Properly destroys the image and frees resources in use. If any. Recommended way 
 
 ## Events
 
-<a name="load" />
-### load
+<a name="%name%" />
+### [%name%](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L43)
 
 Dispatched when loading is complete.
 
 ---------------------------------------
 
-<a name="resize" />
-### resize
+<a name="%name%" />
+### [%name%](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L55)
 
 Dispatched when resize operation is complete.
 
 ---------------------------------------
 
-<a name="embedded" />
-### embedded
+<a name="%name%" />
+### [%name%](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L63)
 
 Dispatched when visual representation of the image is successfully embedded 
 into the corresponsing container.
