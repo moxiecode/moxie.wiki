@@ -174,7 +174,7 @@ is not a valid HTTP header field value.
 __Arguments__
 
 * header _**(String)**_ 
-* value _**(String|Number)**_ 
+* value _**(String/Number)**_ 
 
 ---------------------------------------
 
@@ -187,7 +187,6 @@ Throws a "SyntaxError" exception if mime is not a valid media type.
 
 __Arguments__
 
-* String _**(undefined)**_ mime Mime type to set
 
 ---------------------------------------
 
@@ -201,7 +200,7 @@ Throws an "InvalidStateError" exception if the state is not OPENED or if the sen
 
 __Arguments__
 
-* data _**(Blob|Document|String|FormData)**_ Request entity body
+* data _**(Blob/Document|String|FormData)**_ Request entity body
 * options _**(Object)**_ Set of requirements and pre-requisities for runtime initialization
 
 ---------------------------------------

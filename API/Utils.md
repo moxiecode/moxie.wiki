@@ -148,8 +148,8 @@ Optionally call init method on final object (if defined) and pass remaining argu
 
 __Arguments__
 
-* proto _**(Object|Function)**_ 
-* ext _**(Object|Function)**_ 
+* proto _**(Object/Function)**_ 
+* ext _**(Object/Function)**_ 
 
 ---------------------------------------
 
@@ -285,7 +285,7 @@ __Arguments__
 
 * obj _**(Object)**_ DOM element to remove event listener(s) from.
 * name _**(String)**_ Name of event listener to remove.
-* (optional) _**(Function|String)**_ might be a callback or unique key to match.
+* (optional) _**(Function/String)**_ might be a callback or unique key to match.
 
 ---------------------------------------
 

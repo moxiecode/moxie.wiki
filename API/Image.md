@@ -115,8 +115,8 @@ When source is:
 
 __Arguments__
 
-* src _**(Image|Blob|File|String)**_ Source for the image
-* mixed _**(Boolean|Object)**_ 
+* src _**(Image/Blob|File|String)**_ Source for the image
+* mixed _**(Boolean/Object)**_ 
 
 ---------------------------------------
 

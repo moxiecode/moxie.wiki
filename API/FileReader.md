@@ -32,7 +32,7 @@ Initiates reading of o.File/o.Blob object contents to binary string.
 
 __Arguments__
 
-* blob _**(Blob|File)**_ Object to preload
+* blob _**(Blob/File)**_ Object to preload
 
 ---------------------------------------
 
@@ -43,7 +43,7 @@ Initiates reading of o.File/o.Blob object contents to dataURL string.
 
 __Arguments__
 
-* blob _**(Blob|File)**_ Object to preload
+* blob _**(Blob/File)**_ Object to preload
 
 ---------------------------------------
 
@@ -54,7 +54,7 @@ Initiates reading of o.File/o.Blob object contents to string.
 
 __Arguments__
 
-* blob _**(Blob|File)**_ Object to preload
+* blob _**(Blob/File)**_ Object to preload
 
 ---------------------------------------
 
