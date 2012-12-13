@@ -139,6 +139,17 @@ When source is:
   - o.Blob/o.File: Loads image from o.File or o.Blob object.
   - URL: Image will be downloaded from remote destination and loaded in memory.
 
+When source is URL, Image will be downloaded from remote destination and loaded in memory.
+
+````javascript
+var blob;
+var img = new o.Image;
+img.onload = function() {
+	blob = img.getAsBlob('image/png')); // retrive as png o.Blob, ready ro be uploaded with o.XMLHttpRequest
+};
+img.load("http://www.moxiecode.com/images/mox-logo.jpg");
+````
+
 __Arguments__
 
 * **src** _(Image/Blob/File/String)_ Source for the image
@@ -148,7 +159,7 @@ __Arguments__
 
 <a name="resize" />
 ### resize(width, [height=width], [crop=false])
-_Defined at: [src/javascript/core/Image.js:211](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L211)_
+_Defined at: [src/javascript/core/Image.js:222](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L222)_
 
 
 Resizes the image to fit the specified width/height. If crop is supplied, image will be cropped to exact dimensions.
@@ -163,7 +174,7 @@ __Arguments__
 
 <a name="crop" />
 ### crop(width, [height=width])
-_Defined at: [src/javascript/core/Image.js:241](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L241)_
+_Defined at: [src/javascript/core/Image.js:252](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L252)_
 
 
 Alias for resize(width, height, true). (see resize)
@@ -177,7 +188,7 @@ __Arguments__
 
 <a name="getAsBlob" />
 ### getAsBlob([type="image/jpeg"], [quality=90])
-_Defined at: [src/javascript/core/Image.js:266](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L266)_
+_Defined at: [src/javascript/core/Image.js:277](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L277)_
 
 
 Retrieves image in it's current state as o.Blob object. Cannot be run on empty or image in progress (throws 
@@ -192,7 +203,7 @@ __Arguments__
 
 <a name="getAsDataURL" />
 ### getAsDataURL([type="image/jpeg"], [quality=90])
-_Defined at: [src/javascript/core/Image.js:291](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L291)_
+_Defined at: [src/javascript/core/Image.js:302](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L302)_
 
 
 Retrieves image in it's current state as dataURL string. Cannot be run on empty or image in progress (throws 
@@ -207,7 +218,7 @@ __Arguments__
 
 <a name="getAsBinaryString" />
 ### getAsBinaryString([type="image/jpeg"], [quality=90])
-_Defined at: [src/javascript/core/Image.js:307](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L307)_
+_Defined at: [src/javascript/core/Image.js:318](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L318)_
 
 
 Retrieves image in it's current state as binary string. Cannot be run on empty or image in progress (throws 
@@ -222,7 +233,7 @@ __Arguments__
 
 <a name="embed" />
 ### embed(el, options)
-_Defined at: [src/javascript/core/Image.js:323](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L323)_
+_Defined at: [src/javascript/core/Image.js:334](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L334)_
 
 
 Embeds the image, or better to say, it's visual representation into the specified node. Depending on the runtime 
@@ -239,7 +250,7 @@ representation
 
 <a name="destroy" />
 ### destroy
-_Defined at: [src/javascript/core/Image.js:440](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L440)_
+_Defined at: [src/javascript/core/Image.js:451](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L451)_
 
 
 Properly destroys the image and frees resources in use. If any. Recommended way to dispose o.Image object.
