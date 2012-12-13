@@ -7,6 +7,5 @@
 * [[Runtime|Runtime]]
 * [[RuntimeClient|RuntimeClient]]
 * [[Utils|Utils]]
-* [[JSON|JSON]]
 * [[FormData|FormData]]
 * [[XMLHttpRequest|XMLHttpRequest]]
