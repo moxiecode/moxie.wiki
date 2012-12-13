@@ -1,5 +1,5 @@
 # JSON
-_Defined in: src/javascript/core/Utils.js:992_ 
+[_Defined in: src/javascript/core/Utils.js:992_](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L992) 
 
 
 undefined

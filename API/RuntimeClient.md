@@ -1,5 +1,5 @@
 # RuntimeClient
-_Defined in: src/javascript/core/Runtime.js:335_ 
+[_Defined in: src/javascript/core/Runtime.js:335_](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L335) 
 
 
 Set of methods and properties, required by a component to acquire ability to connect to a runtime

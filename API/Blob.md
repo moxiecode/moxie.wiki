@@ -1,5 +1,5 @@
 # Blob
-_Defined in: src/javascript/core/FileAPI.js:18_ 
+[_Defined in: src/javascript/core/FileAPI.js:18_](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L18) 
 
 
 Blob

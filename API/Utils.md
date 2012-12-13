@@ -1,5 +1,5 @@
 # Utils
-_Defined in: src/javascript/core/Utils.js:14_ 
+[_Defined in: src/javascript/core/Utils.js:14_](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L14) 
 
 
 Not a real class, just a way to group generic static functions, all functions are meant to be invoked in mOxie namespace,

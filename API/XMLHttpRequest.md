@@ -1,5 +1,5 @@
 # XMLHttpRequest
-_Defined in: src/javascript/core/XMLHttpRequest.js:136_ 
+[_Defined in: src/javascript/core/XMLHttpRequest.js:136_](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L136) 
 
 
 Implementation of XMLHttpRequest

@@ -1,5 +1,5 @@
 # Runtime
-_Defined in: src/javascript/core/Runtime.js:18_ 
+[_Defined in: src/javascript/core/Runtime.js:18_](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L18) 
 
 
 Common set of methods and properties for every runtime instance

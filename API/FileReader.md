@@ -1,5 +1,5 @@
 # FileReader
-_Defined in: src/javascript/core/FileAPI.js:269_ 
+[_Defined in: src/javascript/core/FileAPI.js:269_](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L269) 
 
 
 Utility for preloading o.Blob/o.File objects in memory. By design closely follows [W3C FileReader](http://www.w3.org/TR/FileAPI/#dfn-filereader) 

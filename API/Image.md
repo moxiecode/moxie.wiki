@@ -1,5 +1,5 @@
 # Image
-_Defined in: src/javascript/core/Image.js:29_ 
+[_Defined in: src/javascript/core/Image.js:29_](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L29) 
 
 
 Image preloading and manipulation utility. Additionally it provides access to image meta info (Exif, GPS) and raw binary data.
