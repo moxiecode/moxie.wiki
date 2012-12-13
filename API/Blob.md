@@ -1,5 +1,5 @@
 # Blob
-Defined in: _src/javascript/core/FileAPI.js:18_
+_Defined in: src/javascript/core/FileAPI.js:18_ 
 Blob
 
 ## Properties
@@ -17,8 +17,8 @@ Blob
 * [isDetached](#isDetached)
 * [destroy](#destroy)
 
-## Events
 
+---------------------------------------
 
 ## Properties
 
@@ -96,8 +96,5 @@ Checks if blob is standalone (detached of any runtime)
 Destroy Blob and free any resources it was using
 
 ---------------------------------------
-
-
-## Events
 
 

@@ -1,19 +1,13 @@
 # FormData
-Defined in: _src/javascript/core/XMLHttpRequest.js:86_
+_Defined in: src/javascript/core/XMLHttpRequest.js:86_ 
 FormData
-
-## Properties
-
 
 ## Methods
 
 * [append](#append)
 
-## Events
 
-
-## Properties
-
+---------------------------------------
 
 ## Methods
 
@@ -28,8 +22,5 @@ __Arguments__
 * value _**(Mixed)**_ Value for the field, can be String, Number, File
 
 ---------------------------------------
-
-
-## Events
 
 

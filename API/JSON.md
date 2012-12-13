@@ -1,19 +1,13 @@
 # JSON
-Defined in: _src/javascript/core/Utils.js:992_
+_Defined in: src/javascript/core/Utils.js:992_ 
 undefined
-
-## Properties
-
 
 ## Methods
 
 * [parse](#parse)
 
-## Events
 
-
-## Properties
-
+---------------------------------------
 
 ## Methods
 
@@ -29,8 +23,5 @@ __Arguments__
 * desc _**(Object)**_ Set of key-value pairs defining descriptor for the property
 
 ---------------------------------------
-
-
-## Events
 
 

@@ -1,20 +1,14 @@
 # RuntimeClient
-Defined in: _src/javascript/core/Runtime.js:335_
+_Defined in: src/javascript/core/Runtime.js:335_ 
 Set of methods and properties, required by a component to acquire ability to connect to a runtime
-
-## Properties
-
 
 ## Methods
 
 * [connectRuntime](#connectRuntime)
 * [disconnectRuntime](#disconnectRuntime)
 
-## Events
 
-
-## Properties
-
+---------------------------------------
 
 ## Methods
 
@@ -35,8 +29,5 @@ __Arguments__
 Disconnect from the runtime
 
 ---------------------------------------
-
-
-## Events
 
 

@@ -1,5 +1,5 @@
 # FileReader
-Defined in: _src/javascript/core/FileAPI.js:269_
+_Defined in: src/javascript/core/FileAPI.js:269_ 
 Utility for preloading o.Blob/o.File objects in memory. By design closely follows [W3C FileReader](http://www.w3.org/TR/FileAPI/#dfn-filereader) 
 interface. Where possible uses native FileReader, where - not falls back to shims.
 
@@ -14,8 +14,8 @@ interface. Where possible uses native FileReader, where - not falls back to shim
 * [readAsText](#readAsText)
 * [abort](#abort)
 
-## Events
 
+---------------------------------------
 
 ## Properties
 
@@ -69,8 +69,5 @@ __Arguments__
 Aborts preloading process.
 
 ---------------------------------------
-
-
-## Events
 
 

@@ -1,5 +1,5 @@
 # EventTarget
-Defined in: _src/javascript/core/EventTarget.js:18_
+_Defined in: src/javascript/core/EventTarget.js:18_ 
 Parent object for all event dispatching components and objects
 
 ## Properties
@@ -20,8 +20,8 @@ Parent object for all event dispatching components and objects
 * [trigger](#trigger)
 * [convertEventPropsToHandlers](#convertEventPropsToHandlers)
 
-## Events
 
+---------------------------------------
 
 ## Properties
 
@@ -133,8 +133,5 @@ Converts properties of on[event] type to corresponding event handlers,
 is used to avoid extra hassle around the process of calling them back
 
 ---------------------------------------
-
-
-## Events
 
 

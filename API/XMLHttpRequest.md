@@ -1,5 +1,5 @@
 # XMLHttpRequest
-Defined in: _src/javascript/core/XMLHttpRequest.js:136_
+_Defined in: src/javascript/core/XMLHttpRequest.js:136_ 
 Implementation of XMLHttpRequest
 
 ## Properties
@@ -25,8 +25,8 @@ Implementation of XMLHttpRequest
 * [send](#send)
 * [abort](#abort)
 
-## Events
 
+---------------------------------------
 
 ## Properties
 
@@ -215,8 +215,5 @@ __Arguments__
 Cancels any network activity.
 
 ---------------------------------------
-
-
-## Events
 
 
