@@ -7,7 +7,7 @@
 * [options](#options)
 * [order](#order)
 * [caps](#caps)
-* [runtime_caps Reference to runtime's all capabilities](#runtime_caps Reference to runtime's all capabilities)
+* [runtimeCaps Reference to runtime's all capabilities](#runtimeCaps Reference to runtime's all capabilities)
 
 ## Methods
 
@@ -77,8 +77,8 @@ Default set of capabilities, which can be redifined later by specific runtime
 
 ---------------------------------------
 
-<a name="runtime_caps Reference to runtime's all capabilities" />
-### runtime_caps Reference to runtime's all capabilities
+<a name="runtimeCaps Reference to runtime's all capabilities" />
+### runtimeCaps Reference to runtime's all capabilities
 
 Transient method, which is invoked internally on a runtime constructor of specific type,
 is meant to tell whether the querried runtime has specific capability.
@@ -92,6 +92,11 @@ is meant to tell whether the querried runtime has specific capability.
 ### can
 
 Checks if the runtime has specific capability
+
+__Arguments__
+
+* cap _**(String)**_ Name of capability to check
+* value _**(Mixed)**_ If passed, capability should somehow correlate to the value
 
 ---------------------------------------
 
@@ -115,12 +120,20 @@ Returns runtime as DOM element (if appropriate)
 Operaional interface that is used by components to invoke specific actions on the runtime
 (is invoked in the scope of component)
 
+__Arguments__
+
+*  _**(Mixed)**_ 
+
 ---------------------------------------
 
 <a name="shimExec" />
 ### shimExec
 
 Invokes a method within the runtime itself (might differ across the runtimes)
+
+__Arguments__
+
+*  _**(Mixed)**_ 
 
 ---------------------------------------
 
@@ -136,12 +149,21 @@ Destroys the runtime (removes all events and deletes DOM structures)
 
 Registers runtime in private hash
 
+__Arguments__
+
+* uid _**(String)**_ Unique identifier of the runtime
+* runtime _**(Runtime)**_ Runtime object to register
+
 ---------------------------------------
 
 <a name="getRuntime" />
 ### getRuntime
 
 Retrieves runtime from private hash by it's uid
+
+__Arguments__
+
+* uid _**(String)**_ Unique identifier of the runtime
 
 ---------------------------------------
 
@@ -150,12 +172,21 @@ Retrieves runtime from private hash by it's uid
 
 Register constructor for the Runtime of new (or perhaps modified) type
 
+__Arguments__
+
+* type _**(String)**_ Runtime type (e.g. flash, html5, etc)
+* construct _**(Function)**_ Constructor function for the Runtime
+
 ---------------------------------------
 
 <a name="getInfo" />
 ### getInfo
 
 Get info about the runtime (uid, type, capabilities)
+
+__Arguments__
+
+* uid _**(String)**_ Unique identifier of the runtime
 
 ---------------------------------------
 

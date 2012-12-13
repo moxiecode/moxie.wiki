@@ -67,7 +67,7 @@ Width of the image. Actual value is set only after image is preloaded.
 <a name="height" />
 ### height
 
-Width of the image. Actual value is set only after image is preloaded.
+Height of the image. Actual value is set only after image is preloaded.
 
 ---------------------------------------
 
@@ -93,6 +93,11 @@ Holds meta info (Exif, GPS). Is populated only for image/jpeg. Actual value is s
 
 Alias for load method, that takes another o.Image object as a source (see load).
 
+__Arguments__
+
+* src _**(Image)**_ Source for the image
+* exact _**(Boolean)**_ Whether to activate in-depth clone mode
+
 ---------------------------------------
 
 <a name="load" />
@@ -108,6 +113,11 @@ When source is:
   - o.Blob/o.File: Loads image from o.File or o.Blob object.
   - URL: Image will be downloaded from remote destination and loaded in memory.
 
+__Arguments__
+
+* src _**(Image|Blob|File|String)**_ Source for the image
+* mixed _**(Boolean|Object)**_ 
+
 ---------------------------------------
 
 <a name="resize" />
@@ -115,12 +125,23 @@ When source is:
 
 Resizes the image to fit the specified width/height. If crop is supplied, image will be cropped to exact dimensions.
 
+__Arguments__
+
+* width _**(Number)**_ Resulting width
+* height _**(Number)**_ Resulting height (optional, if not supplied will default to width)
+* crop _**(Boolean)**_ Whether to crop the image to exact dimensions
+
 ---------------------------------------
 
 <a name="crop" />
 ### crop
 
 Alias for resize(width, height, true). (see resize)
+
+__Arguments__
+
+* width _**(Number)**_ Resulting width
+* height _**(Number)**_ Resulting height (optional, if not supplied will default to width)
 
 ---------------------------------------
 
@@ -130,6 +151,11 @@ Alias for resize(width, height, true). (see resize)
 Retrieves image in it's current state as o.Blob object. Cannot be run on empty or image in progress (throws 
 DOMException.INVALID_STATE_ERR).
 
+__Arguments__
+
+* type _**(String)**_ Mime type of resulting blob. Can either be image/jpeg or image/png
+* quality _**(Number)**_ Applicable only together with mime type image/jpeg
+
 ---------------------------------------
 
 <a name="getAsDataURL" />
@@ -137,6 +163,11 @@ DOMException.INVALID_STATE_ERR).
 
 Retrieves image in it's current state as dataURL string. Cannot be run on empty or image in progress (throws 
 DOMException.INVALID_STATE_ERR).
+
+__Arguments__
+
+* type _**(String)**_ Mime type of resulting blob. Can either be image/jpeg or image/png
+* quality _**(Number)**_ Applicable only together with mime type image/jpeg
 
 ---------------------------------------
 
@@ -146,6 +177,11 @@ DOMException.INVALID_STATE_ERR).
 Retrieves image in it's current state as binary string. Cannot be run on empty or image in progress (throws 
 DOMException.INVALID_STATE_ERR).
 
+__Arguments__
+
+* type _**(String)**_ Mime type of resulting blob. Can either be image/jpeg or image/png
+* quality _**(Number)**_ Applicable only together with mime type image/jpeg
+
 ---------------------------------------
 
 <a name="embed" />
@@ -154,6 +190,12 @@ DOMException.INVALID_STATE_ERR).
 Embeds the image, or better to say, it's visual representation into the specified node. Depending on the runtime 
 in use, might be a canvas, or image (actual ) element or shim object (Flash or SilverLight - very rare, used for 
 legacy browsers that do not have canvas or proper dataURI support).
+
+__Arguments__
+
+* el _**(DOMElement)**_ DOM element to insert the image object into
+* options _**(Object)**_ Set of key/value pairs controlling the mime type, dimensions and cropping factor of resulting 
+representation
 
 ---------------------------------------
 

@@ -43,6 +43,13 @@ Can be called from within a child  in order to acquire uniqie id in automated ma
 
 Register a handler to a specific event dispatched by the object
 
+__Arguments__
+
+* type _**(String)**_ Type or basically a name of the event to subscribe to
+* fn _**(Function)**_ Callback function that will be called when event happens
+* priority _**(Number)**_ Priority of the event handler - handlers with higher priorities will be called first
+* scope _**(Object)**_ A scope to invoke event handler in
+
 ---------------------------------------
 
 <a name="hasEventListener" />
@@ -50,12 +57,21 @@ Register a handler to a specific event dispatched by the object
 
 Check if any handlers were registered to the specified event
 
+__Arguments__
+
+* type _**(String)**_ Type or basically a name of the event to check
+
 ---------------------------------------
 
 <a name="removeEventListener" />
 ### removeEventListener
 
 Unregister the handler from the event, or if former was not specified - unregister all handlers
+
+__Arguments__
+
+* type _**(String)**_ Type or basically a name of the event
+* fn _**(Function)**_ Handler to unregister
 
 ---------------------------------------
 
@@ -70,6 +86,11 @@ Remove all event handlers from the object
 ### dispatchEvent
 
 Dispatch the event
+
+__Arguments__
+
+* Type _**(String/Object)**_ of event or event object to dispatch
+*  _**(Mixed)**_ Variable number of arguments to be passed to a handlers
 
 ---------------------------------------
 

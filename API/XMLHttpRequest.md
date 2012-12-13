@@ -151,6 +151,14 @@ Either user or password is passed as argument and the origin of url does not mat
 There is an associated XMLHttpRequest document and either the timeout attribute is not zero, 
 the withCredentials attribute is true, or the responseType attribute is not the empty string.
 
+__Arguments__
+
+* method _**(String)**_ HTTP method to use on request
+* url _**(String)**_ URL to request
+* async _**(Boolean)**_ If false request will be done in synchronous manner. Asynchronous by default.
+* user _**(String)**_ Username to use in HTTP authentication process on server-side
+* password _**(String)**_ Password to use in HTTP authentication process on server-side
+
 ---------------------------------------
 
 <a name="setRequestHeader" />
@@ -163,6 +171,11 @@ Throws an "InvalidStateError" exception if the state is not OPENED or if the sen
 Throws a "SyntaxError" exception if header is not a valid HTTP header field name or if value 
 is not a valid HTTP header field value.
 
+__Arguments__
+
+* header _**(String)**_ 
+* value _**(String|Number)**_ 
+
 ---------------------------------------
 
 <a name="overrideMimeType" />
@@ -171,6 +184,10 @@ is not a valid HTTP header field value.
 Sets the Content-Type header for the response to mime.
 Throws an "InvalidStateError" exception if the state is LOADING or DONE.
 Throws a "SyntaxError" exception if mime is not a valid media type.
+
+__Arguments__
+
+* String _**(undefined)**_ mime Mime type to set
 
 ---------------------------------------
 
@@ -181,6 +198,11 @@ Initiates the request. The optional argument provides the request entity body.
 The argument is ignored if request method is GET or HEAD.
 
 Throws an "InvalidStateError" exception if the state is not OPENED or if the send() flag is set.
+
+__Arguments__
+
+* data _**(Blob|Document|String|FormData)**_ Request entity body
+* options _**(Object)**_ Set of requirements and pre-requisities for runtime initialization
 
 ---------------------------------------
 

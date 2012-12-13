@@ -30,6 +30,10 @@ and o.FileReader.DONE.
 
 Initiates reading of o.File/o.Blob object contents to binary string.
 
+__Arguments__
+
+* blob _**(Blob|File)**_ Object to preload
+
 ---------------------------------------
 
 <a name="readAsDataURL" />
@@ -37,12 +41,20 @@ Initiates reading of o.File/o.Blob object contents to binary string.
 
 Initiates reading of o.File/o.Blob object contents to dataURL string.
 
+__Arguments__
+
+* blob _**(Blob|File)**_ Object to preload
+
 ---------------------------------------
 
 <a name="readAsText" />
 ### readAsText
 
 Initiates reading of o.File/o.Blob object contents to string.
+
+__Arguments__
+
+* blob _**(Blob|File)**_ Object to preload
 
 ---------------------------------------
 

@@ -55,6 +55,10 @@ Mime type of blob
 
 
 
+__Arguments__
+
+* start _**(Number)**_ 
+
 ---------------------------------------
 
 <a name="getSource" />
@@ -68,6 +72,10 @@ Returns "native" blob object (as it is represented in connected runtime) or null
 ### detach
 
 Detaches blob from any runtime that it depends on and initialize with standalone value
+
+__Arguments__
+
+* data _**(DOMString)**_ Standalone value
 
 ---------------------------------------
 
