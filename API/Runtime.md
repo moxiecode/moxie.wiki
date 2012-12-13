@@ -88,8 +88,8 @@ Checks if the runtime has specific capability
 
 __Arguments__
 
-* cap _**(String)**_ Name of capability to check
-* value _**(Mixed)**_ If passed, capability should somehow correlate to the value
+* **cap** _**(String)**_ Name of capability to check
+* **[value]** _**(Mixed)**_ If passed, capability should somehow correlate to the value
 
 ---------------------------------------
 
@@ -121,8 +121,8 @@ Register constructor for the Runtime of new (or perhaps modified) type
 
 __Arguments__
 
-* type _**(String)**_ Runtime type (e.g. flash, html5, etc)
-* construct _**(Function)**_ Constructor function for the Runtime
+* **type** _**(String)**_ Runtime type (e.g. flash, html5, etc)
+* **construct** _**(Function)**_ Constructor function for the Runtime
 
 ---------------------------------------
 
@@ -133,7 +133,7 @@ Get info about the runtime (uid, type, capabilities)
 
 __Arguments__
 
-* uid _**(String)**_ Unique identifier of the runtime
+* **uid** _**(String)**_ Unique identifier of the runtime
 
 ---------------------------------------
 

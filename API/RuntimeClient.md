@@ -18,7 +18,7 @@ Connects to the runtime specified by the options. Will either connect to existin
 
 __Arguments__
 
-* options _**(Mixed)**_ Can be a runtme uid or a set of key-value pairs defining requirements and pre-requisites
+* **options** _**(Mixed)**_ Can be a runtme uid or a set of key-value pairs defining requirements and pre-requisites
 
 ---------------------------------------
 

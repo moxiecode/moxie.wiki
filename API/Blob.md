@@ -58,7 +58,7 @@ Mime type of blob
 
 __Arguments__
 
-* start _**(Number)**_ 
+* **[start=0]** _**(Number)**_ 
 
 ---------------------------------------
 

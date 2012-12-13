@@ -156,11 +156,11 @@ the withCredentials attribute is true, or the responseType attribute is not the 
 
 __Arguments__
 
-* method _**(String)**_ HTTP method to use on request
-* url _**(String)**_ URL to request
-* async _**(Boolean)**_ If false request will be done in synchronous manner. Asynchronous by default.
-* user _**(String)**_ Username to use in HTTP authentication process on server-side
-* password _**(String)**_ Password to use in HTTP authentication process on server-side
+* **method** _**(String)**_ HTTP method to use on request
+* **url** _**(String)**_ URL to request
+* **[async=true]** _**(Boolean)**_ If false request will be done in synchronous manner. Asynchronous by default.
+* **[user]** _**(String)**_ Username to use in HTTP authentication process on server-side
+* **[password]** _**(String)**_ Password to use in HTTP authentication process on server-side
 
 ---------------------------------------
 
@@ -176,8 +176,8 @@ is not a valid HTTP header field value.
 
 __Arguments__
 
-* header _**(String)**_ 
-* value _**(String/Number)**_ 
+* **header** _**(String)**_ 
+* **value** _**(String/Number)**_ 
 
 ---------------------------------------
 
@@ -203,8 +203,8 @@ Throws an "InvalidStateError" exception if the state is not OPENED or if the sen
 
 __Arguments__
 
-* data _**(Blob/Document/String/FormData)**_ Request entity body
-* options _**(Object)**_ Set of requirements and pre-requisities for runtime initialization
+* **[data]** _**(Blob/Document/String/FormData)**_ Request entity body
+* **[options]** _**(Object)**_ Set of requirements and pre-requisities for runtime initialization
 
 ---------------------------------------
 

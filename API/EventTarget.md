@@ -43,10 +43,10 @@ Register a handler to a specific event dispatched by the object
 
 __Arguments__
 
-* type _**(String)**_ Type or basically a name of the event to subscribe to
-* fn _**(Function)**_ Callback function that will be called when event happens
-* priority _**(Number)**_ Priority of the event handler - handlers with higher priorities will be called first
-* scope _**(Object)**_ A scope to invoke event handler in
+* **type** _**(String)**_ Type or basically a name of the event to subscribe to
+* **fn** _**(Function)**_ Callback function that will be called when event happens
+* **[priority=0]** _**(Number)**_ Priority of the event handler - handlers with higher priorities will be called first
+* **[scope=this]** _**(Object)**_ A scope to invoke event handler in
 
 ---------------------------------------
 
@@ -57,7 +57,7 @@ Check if any handlers were registered to the specified event
 
 __Arguments__
 
-* type _**(String)**_ Type or basically a name of the event to check
+* **type** _**(String)**_ Type or basically a name of the event to check
 
 ---------------------------------------
 
@@ -68,8 +68,8 @@ Unregister the handler from the event, or if former was not specified - unregist
 
 __Arguments__
 
-* type _**(String)**_ Type or basically a name of the event
-* fn _**(Function)**_ Handler to unregister
+* **type** _**(String)**_ Type or basically a name of the event
+* **[fn]** _**(Function)**_ Handler to unregister
 
 ---------------------------------------
 
@@ -87,8 +87,8 @@ Dispatch the event
 
 __Arguments__
 
-* Type _**(String/Object)**_ of event or event object to dispatch
-* ... _**(Mixed)**_ Variable number of arguments to be passed to a handlers
+* **Type** _**(String/Object)**_ of event or event object to dispatch
+* **[...]** _**(Mixed)**_ Variable number of arguments to be passed to a handlers
 
 ---------------------------------------
 

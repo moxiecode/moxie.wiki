@@ -47,8 +47,8 @@ Extends the specified object with another object.
 
 __Arguments__
 
-* target _**(Object)**_ Object to extend.
-* obj _**(Object)**_ Multiple objects to extend with.
+* **target** _**(Object)**_ Object to extend.
+* **[obj]** _**(Object)**_ Multiple objects to extend with.
 
 ---------------------------------------
 
@@ -60,8 +60,8 @@ callback it will break the loop.
 
 __Arguments__
 
-* obj _**(Object)**_ Object to iterate.
-* callback _**(Function)**_ Callback function to execute for each item.
+* **obj** _**(Object)**_ Object to iterate.
+* **callback** _**(Function)**_ Callback function to execute for each item.
 
 ---------------------------------------
 
@@ -72,7 +72,7 @@ Gets the true type of the built-in object (better version of typeof).
 
 __Arguments__
 
-* o _**(Object)**_ Object to check.
+* **o** _**(Object)**_ Object to check.
 
 ---------------------------------------
 
@@ -83,7 +83,7 @@ Checks if object is empty.
 
 __Arguments__
 
-* o _**(Object)**_ Object to check.
+* **o** _**(Object)**_ Object to check.
 
 ---------------------------------------
 
@@ -98,8 +98,8 @@ immediately.
 
 __Arguments__
 
-* queue _**(Array)**_ Array of functions to call in sequence
-* cb _**(Function)**_ Main callback that is called in the end, or in case of error
+* **queue** _**(Array)**_ Array of functions to call in sequence
+* **cb** _**(Function)**_ Main callback that is called in the end, or in case of error
 
 ---------------------------------------
 
@@ -110,8 +110,8 @@ Find an element in array and return it's index if present, otherwise return -1.
 
 __Arguments__
 
-* needle _**(Mixed)**_ Element to find
-* array _**(Array)**_ 
+* **needle** _**(Mixed)**_ Element to find
+* **array** _**(Array)**_ 
 
 ---------------------------------------
 
@@ -122,7 +122,7 @@ Forces anything into an array.
 
 __Arguments__
 
-* obj _**(Object)**_ Object with length field.
+* **obj** _**(Object)**_ Object with length field.
 
 ---------------------------------------
 
@@ -133,7 +133,7 @@ Encodes the specified string.
 
 __Arguments__
 
-* s _**(String)**_ String to encode.
+* **s** _**(String)**_ String to encode.
 
 ---------------------------------------
 
@@ -145,8 +145,8 @@ Optionally call init method on final object (if defined) and pass remaining argu
 
 __Arguments__
 
-* proto _**(Object/Function)**_ 
-* ext _**(Object/Function)**_ 
+* **proto** _**(Object/Function)**_ 
+* **ext** _**(Object/Function)**_ 
 
 ---------------------------------------
 
@@ -160,7 +160,7 @@ It's more probable for the earth to be hit with an ansteriod. Y
 
 __Arguments__
 
-* prefix _**(String)**_ to prepend (by default 'o' will be prepended).
+* **prefix** _**(String)**_ to prepend (by default 'o' will be prepended).
 
 ---------------------------------------
 
@@ -171,7 +171,7 @@ Trims white spaces around the string
 
 __Arguments__
 
-* str _**(String)**_ 
+* **str** _**(String)**_ 
 
 ---------------------------------------
 
@@ -182,8 +182,8 @@ Checks if specified DOM element has specified class.
 
 __Arguments__
 
-* obj _**(Object)**_ DOM element like object to add handler to.
-* name _**(String)**_ Class name
+* **obj** _**(Object)**_ DOM element like object to add handler to.
+* **name** _**(String)**_ Class name
 
 ---------------------------------------
 
@@ -194,8 +194,8 @@ Adds specified className to specified DOM element.
 
 __Arguments__
 
-* obj _**(Object)**_ DOM element like object to add handler to.
-* name _**(String)**_ Class name
+* **obj** _**(Object)**_ DOM element like object to add handler to.
+* **name** _**(String)**_ Class name
 
 ---------------------------------------
 
@@ -206,8 +206,8 @@ Removes specified className from specified DOM element.
 
 __Arguments__
 
-* obj _**(Object)**_ DOM element like object to add handler to.
-* name _**(String)**_ Class name
+* **obj** _**(Object)**_ DOM element like object to add handler to.
+* **name** _**(String)**_ Class name
 
 ---------------------------------------
 
@@ -218,8 +218,8 @@ Returns a given computed style of a DOM element.
 
 __Arguments__
 
-* obj _**(Object)**_ DOM element like object.
-* name _**(String)**_ Style you want to get from the DOM element
+* **obj** _**(Object)**_ DOM element like object.
+* **name** _**(String)**_ Style you want to get from the DOM element
 
 ---------------------------------------
 
@@ -230,8 +230,8 @@ Returns the absolute x, y position of an Element. The position will be returned 
 
 __Arguments__
 
-* node _**(Element)**_ HTML element or element id to get x, y position from.
-* root _**(Element)**_ Optional root element to stop calculations at.
+* **node** _**(Element)**_ HTML element or element id to get x, y position from.
+* **root** _**(Element)**_ Optional root element to stop calculations at.
 
 ---------------------------------------
 
@@ -242,7 +242,7 @@ Returns the size of the specified node in pixels.
 
 __Arguments__
 
-* node _**(Node)**_ Node to get the size of.
+* **node** _**(Node)**_ Node to get the size of.
 
 ---------------------------------------
 
@@ -253,7 +253,7 @@ Parses the specified size string into a byte value. For example 10kb becomes 102
 
 __Arguments__
 
-* size _**(String/Number)**_ String to parse or number to just pass through.
+* **size** _**(String/Number)**_ String to parse or number to just pass through.
 
 ---------------------------------------
 
@@ -265,10 +265,10 @@ in objects internal Plupload registry (@see removeEvent).
 
 __Arguments__
 
-* obj _**(Object)**_ DOM element like object to add handler to.
-* name _**(String)**_ Name to add event listener to.
-* callback _**(Function)**_ Function to call when event occurs.
-* (optional) _**(String)**_ key that might be used to add specifity to the event record.
+* **obj** _**(Object)**_ DOM element like object to add handler to.
+* **name** _**(String)**_ Name to add event listener to.
+* **callback** _**(Function)**_ Function to call when event occurs.
+* **(optional)** _**(String)**_ key that might be used to add specifity to the event record.
 
 ---------------------------------------
 
@@ -280,9 +280,9 @@ is not specified remove all events with the specified name.
 
 __Arguments__
 
-* obj _**(Object)**_ DOM element to remove event listener(s) from.
-* name _**(String)**_ Name of event listener to remove.
-* (optional) _**(Function/String)**_ might be a callback or unique key to match.
+* **obj** _**(Object)**_ DOM element to remove event listener(s) from.
+* **name** _**(String)**_ Name of event listener to remove.
+* **(optional)** _**(Function/String)**_ might be a callback or unique key to match.
 
 ---------------------------------------
 
@@ -293,8 +293,8 @@ Remove all kind of events from the specified object
 
 __Arguments__
 
-* obj _**(Object)**_ DOM element to remove event listeners from.
-* (optional) _**(String)**_ unique key to match, when removing events.
+* **obj** _**(Object)**_ DOM element to remove event listeners from.
+* **(optional)** _**(String)**_ unique key to match, when removing events.
 
 ---------------------------------------
 
@@ -305,9 +305,9 @@ Defines property with specified descriptor on an object
 
 __Arguments__
 
-* obj _**(Object)**_ Object to add property to
-* prop _**(String)**_ Property name
-* desc _**(Object)**_ Set of key-value pairs defining descriptor for the property
+* **obj** _**(Object)**_ Object to add property to
+* **prop** _**(String)**_ Property name
+* **desc** _**(Object)**_ Set of key-value pairs defining descriptor for the property
 
 ---------------------------------------
 
@@ -318,9 +318,9 @@ Defines getter for the property
 
 __Arguments__
 
-* obj _**(Object)**_ Object to add property to
-* prop _**(String)**_ Property name
-* desc _**(Object)**_ Set of key-value pairs defining descriptor for the property
+* **obj** _**(Object)**_ Object to add property to
+* **prop** _**(String)**_ Property name
+* **desc** _**(Object)**_ Set of key-value pairs defining descriptor for the property
 
 ---------------------------------------
 
@@ -331,9 +331,9 @@ Defines setter for the property
 
 __Arguments__
 
-* obj _**(Object)**_ Object to add property to
-* prop _**(String)**_ Property name
-* desc _**(Object)**_ Set of key-value pairs defining descriptor for the property
+* **obj** _**(Object)**_ Object to add property to
+* **prop** _**(String)**_ Property name
+* **desc** _**(Object)**_ Set of key-value pairs defining descriptor for the property
 
 ---------------------------------------
 
@@ -345,7 +345,7 @@ based on https://raw.github.com/kvz/phpjs/master/functions/url/parse_url.js
 
 __Arguments__
 
-* str _**(String)**_ Url to parse (defaults to empty string if undefined)
+* **str** _**(String)**_ Url to parse (defaults to empty string if undefined)
 
 ---------------------------------------
 
@@ -356,7 +356,7 @@ Resolve url - among other things will turn relative url to absolute
 
 __Arguments__
 
-* url _**(String)**_ Either absolute or relative
+* **url** _**(String)**_ Either absolute or relative
 
 ---------------------------------------
 
@@ -367,7 +367,7 @@ Encode string with UTF-8
 
 __Arguments__
 
-* str _**(String)**_ String to encode
+* **str** _**(String)**_ String to encode
 
 ---------------------------------------
 
@@ -378,7 +378,7 @@ Decode UTF-8 encoded string
 
 __Arguments__
 
-* str _**(String)**_ String to decode
+* **str** _**(String)**_ String to decode
 
 ---------------------------------------
 
@@ -390,7 +390,7 @@ from: https://raw.github.com/kvz/phpjs/master/functions/url/base64_decode.js
 
 __Arguments__
 
-* data _**(String)**_ String to decode
+* **data** _**(String)**_ String to decode
 
 ---------------------------------------
 
@@ -402,7 +402,7 @@ from: https://raw.github.com/kvz/phpjs/master/functions/url/base64_encode.js
 
 __Arguments__
 
-* data _**(String)**_ String to encode
+* **data** _**(String)**_ String to encode
 
 ---------------------------------------
 

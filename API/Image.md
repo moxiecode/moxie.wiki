@@ -101,8 +101,8 @@ Alias for load method, that takes another o.Image object as a source (see load).
 
 __Arguments__
 
-* src _**(Image)**_ Source for the image
-* exact _**(Boolean)**_ Whether to activate in-depth clone mode
+* **src** _**(Image)**_ Source for the image
+* **[exact=false]** _**(Boolean)**_ Whether to activate in-depth clone mode
 
 ---------------------------------------
 
@@ -121,8 +121,8 @@ When source is:
 
 __Arguments__
 
-* src _**(Image/Blob/File/String)**_ Source for the image
-* mixed _**(Boolean/Object)**_ 
+* **src** _**(Image/Blob/File/String)**_ Source for the image
+* **[mixed]** _**(Boolean/Object)**_ 
 
 ---------------------------------------
 
@@ -133,9 +133,9 @@ Resizes the image to fit the specified width/height. If crop is supplied, image 
 
 __Arguments__
 
-* width _**(Number)**_ Resulting width
-* height _**(Number)**_ Resulting height (optional, if not supplied will default to width)
-* crop _**(Boolean)**_ Whether to crop the image to exact dimensions
+* **width** _**(Number)**_ Resulting width
+* **[height=width]** _**(Number)**_ Resulting height (optional, if not supplied will default to width)
+* **[crop=false]** _**(Boolean)**_ Whether to crop the image to exact dimensions
 
 ---------------------------------------
 
@@ -146,8 +146,8 @@ Alias for resize(width, height, true). (see resize)
 
 __Arguments__
 
-* width _**(Number)**_ Resulting width
-* height _**(Number)**_ Resulting height (optional, if not supplied will default to width)
+* **width** _**(Number)**_ Resulting width
+* **[height=width]** _**(Number)**_ Resulting height (optional, if not supplied will default to width)
 
 ---------------------------------------
 
@@ -159,8 +159,8 @@ DOMException.INVALID_STATE_ERR).
 
 __Arguments__
 
-* type _**(String)**_ Mime type of resulting blob. Can either be image/jpeg or image/png
-* quality _**(Number)**_ Applicable only together with mime type image/jpeg
+* **[type="image/jpeg"]** _**(String)**_ Mime type of resulting blob. Can either be image/jpeg or image/png
+* **[quality=90]** _**(Number)**_ Applicable only together with mime type image/jpeg
 
 ---------------------------------------
 
@@ -172,8 +172,8 @@ DOMException.INVALID_STATE_ERR).
 
 __Arguments__
 
-* type _**(String)**_ Mime type of resulting blob. Can either be image/jpeg or image/png
-* quality _**(Number)**_ Applicable only together with mime type image/jpeg
+* **[type="image/jpeg"]** _**(String)**_ Mime type of resulting blob. Can either be image/jpeg or image/png
+* **[quality=90]** _**(Number)**_ Applicable only together with mime type image/jpeg
 
 ---------------------------------------
 
@@ -185,8 +185,8 @@ DOMException.INVALID_STATE_ERR).
 
 __Arguments__
 
-* type _**(String)**_ Mime type of resulting blob. Can either be image/jpeg or image/png
-* quality _**(Number)**_ Applicable only together with mime type image/jpeg
+* **[type="image/jpeg"]** _**(String)**_ Mime type of resulting blob. Can either be image/jpeg or image/png
+* **[quality=90]** _**(Number)**_ Applicable only together with mime type image/jpeg
 
 ---------------------------------------
 
@@ -199,8 +199,8 @@ legacy browsers that do not have canvas or proper dataURI support).
 
 __Arguments__
 
-* el _**(DOMElement)**_ DOM element to insert the image object into
-* options _**(Object)**_ Set of key/value pairs controlling the mime type, dimensions and cropping factor of resulting 
+* **el** _**(DOMElement)**_ DOM element to insert the image object into
+* **options** _**(Object)**_ Set of key/value pairs controlling the mime type, dimensions and cropping factor of resulting 
 representation
 
 ---------------------------------------
