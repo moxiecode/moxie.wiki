@@ -1,3 +1,3 @@
 ## Table of Contents
 
-* [[API Reference|API/API]]
+* [[API Reference|API]]
