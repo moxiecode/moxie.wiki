@@ -6,7 +6,6 @@
 * [[Image|Image]]
 * [[Runtime|Runtime]]
 * [[RuntimeClient|RuntimeClient]]
-* [[RuntimeTarget|RuntimeTarget]]
 * [[Utils|Utils]]
 * [[JSON|JSON]]
 * [[FormData|FormData]]
