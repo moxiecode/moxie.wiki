@@ -1,3 +1,7 @@
+# Image
+Defined in: _src/javascript/core/Image.js:29_
+Image preloading and manipulation utility. Additionally it provides access to image meta info (Exif, GPS) and raw binary data.
+
 ## Properties
 
 * [uid](#uid)
@@ -115,7 +119,7 @@ When source is:
 
 __Arguments__
 
-* src _**(Image/Blob|File|String)**_ Source for the image
+* src _**(Image/Blob/File/String)**_ Source for the image
 * mixed _**(Boolean/Object)**_ 
 
 ---------------------------------------

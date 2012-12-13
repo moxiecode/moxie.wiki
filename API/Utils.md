@@ -1,3 +1,8 @@
+# Utils
+Defined in: _src/javascript/core/Utils.js:14_
+Not a real class, just a way to group generic static functions, all functions are meant to be invoked in mOxie namespace,
+e.g. mOxie.extend() or o.extend()
+
 ## Properties
 
 

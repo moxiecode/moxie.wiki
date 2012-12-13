@@ -1,3 +1,7 @@
+# XMLHttpRequest
+Defined in: _src/javascript/core/XMLHttpRequest.js:136_
+Implementation of XMLHttpRequest
+
 ## Properties
 
 * [timeout](#timeout)
@@ -200,7 +204,7 @@ Throws an "InvalidStateError" exception if the state is not OPENED or if the sen
 
 __Arguments__
 
-* data _**(Blob/Document|String|FormData)**_ Request entity body
+* data _**(Blob/Document/String/FormData)**_ Request entity body
 * options _**(Object)**_ Set of requirements and pre-requisities for runtime initialization
 
 ---------------------------------------

@@ -1,3 +1,7 @@
+# EventTarget
+Defined in: _src/javascript/core/EventTarget.js:18_
+Parent object for all event dispatching components and objects
+
 ## Properties
 
 * [uid](#uid)

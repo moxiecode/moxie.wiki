@@ -1,3 +1,7 @@
+# Blob
+Defined in: _src/javascript/core/FileAPI.js:18_
+Blob
+
 ## Properties
 
 * [uid](#uid)
