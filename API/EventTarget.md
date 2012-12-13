@@ -20,7 +20,8 @@ Parent object for all event dispatching components and objects
 ## Properties
 
 <a name="uid" />
-### uid_Defined at: [src/javascript/core/EventTarget.js:30](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L30)_
+### uid
+_Defined at: [src/javascript/core/EventTarget.js:30](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L30)_
 
 
 Unique id of the event dispatcher, usually overriden by children
@@ -31,7 +32,8 @@ Unique id of the event dispatcher, usually overriden by children
 ## Methods
 
 <a name="init" />
-### init_Defined at: [src/javascript/core/EventTarget.js:38](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L38)_
+### init
+_Defined at: [src/javascript/core/EventTarget.js:38](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L38)_
 
 
 Can be called from within a child  in order to acquire uniqie id in automated manner
@@ -82,7 +84,8 @@ Unregister the handler from the event, or if former was not specified - unregist
 ---------------------------------------
 
 <a name="removeAllEventListeners" />
-### removeAllEventListeners_Defined at: [src/javascript/core/EventTarget.js:130](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L130)_
+### removeAllEventListeners
+_Defined at: [src/javascript/core/EventTarget.js:130](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L130)_
 
 
 Remove all event handlers from the object

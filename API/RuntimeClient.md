@@ -25,7 +25,8 @@ Connects to the runtime specified by the options. Will either connect to existin
 ---------------------------------------
 
 <a name="disconnectRuntime" />
-### disconnectRuntime_Defined at: [src/javascript/core/Runtime.js:433](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L433)_
+### disconnectRuntime
+_Defined at: [src/javascript/core/Runtime.js:433](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L433)_
 
 
 Disconnect from the runtime

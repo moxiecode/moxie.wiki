@@ -30,7 +30,8 @@ Implementation of XMLHttpRequest
 ## Properties
 
 <a name="timeout" />
-### timeout_Defined at: [src/javascript/core/XMLHttpRequest.js:151](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L151)_
+### timeout
+_Defined at: [src/javascript/core/XMLHttpRequest.js:151](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L151)_
 
 
 The amount of milliseconds a request can take before being terminated. Initially zero. Zero means there is no timeout.
@@ -38,7 +39,8 @@ The amount of milliseconds a request can take before being terminated. Initially
 ---------------------------------------
 
 <a name="readyState" />
-### readyState_Defined at: [src/javascript/core/XMLHttpRequest.js:160](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L160)_
+### readyState
+_Defined at: [src/javascript/core/XMLHttpRequest.js:160](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L160)_
 
 
 Current state, can take following values:
@@ -59,7 +61,8 @@ DONE (numeric value 4)
 ---------------------------------------
 
 <a name="withCredentials" />
-### withCredentials_Defined at: [src/javascript/core/XMLHttpRequest.js:182](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L182)_
+### withCredentials
+_Defined at: [src/javascript/core/XMLHttpRequest.js:182](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L182)_
 
 
 True when user credentials are to be included in a cross-origin request. False when they are to be excluded 
@@ -68,7 +71,8 @@ in a cross-origin request and when cookies are to be ignored in its response. In
 ---------------------------------------
 
 <a name="status" />
-### status_Defined at: [src/javascript/core/XMLHttpRequest.js:192](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L192)_
+### status
+_Defined at: [src/javascript/core/XMLHttpRequest.js:192](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L192)_
 
 
 Returns the HTTP status code.
@@ -76,7 +80,8 @@ Returns the HTTP status code.
 ---------------------------------------
 
 <a name="statusText" />
-### statusText_Defined at: [src/javascript/core/XMLHttpRequest.js:201](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L201)_
+### statusText
+_Defined at: [src/javascript/core/XMLHttpRequest.js:201](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L201)_
 
 
 Returns the HTTP status text.
@@ -84,7 +89,8 @@ Returns the HTTP status text.
 ---------------------------------------
 
 <a name="responseType" />
-### responseType_Defined at: [src/javascript/core/XMLHttpRequest.js:209](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L209)_
+### responseType
+_Defined at: [src/javascript/core/XMLHttpRequest.js:209](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L209)_
 
 
 Returns the response type. Can be set to change the response type. Values are: 
@@ -93,7 +99,8 @@ the empty string (default), "arraybuffer", "blob", "document", "json", and "text
 ---------------------------------------
 
 <a name="responseXML" />
-### responseXML_Defined at: [src/javascript/core/XMLHttpRequest.js:218](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L218)_
+### responseXML
+_Defined at: [src/javascript/core/XMLHttpRequest.js:218](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L218)_
 
 
 Returns the document response entity body. 
@@ -103,7 +110,8 @@ Throws an "InvalidStateError" exception if responseType is not the empty string 
 ---------------------------------------
 
 <a name="responseText" />
-### responseText_Defined at: [src/javascript/core/XMLHttpRequest.js:228](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L228)_
+### responseText
+_Defined at: [src/javascript/core/XMLHttpRequest.js:228](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L228)_
 
 
 Returns the text response entity body.
@@ -113,7 +121,8 @@ Throws an "InvalidStateError" exception if responseType is not the empty string 
 ---------------------------------------
 
 <a name="response" />
-### response_Defined at: [src/javascript/core/XMLHttpRequest.js:238](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L238)_
+### response
+_Defined at: [src/javascript/core/XMLHttpRequest.js:238](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L238)_
 
 
 Returns the response entity body (http://www.w3.org/TR/XMLHttpRequest/#response-entity-body).
@@ -122,7 +131,8 @@ Can become: ArrayBuffer, Blob, Document, JSON, Text
 ---------------------------------------
 
 <a name="uid" />
-### uid_Defined at: [src/javascript/core/XMLHttpRequest.js:278](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L278)_
+### uid
+_Defined at: [src/javascript/core/XMLHttpRequest.js:278](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L278)_
 
 
 Unique id of the component
@@ -130,7 +140,8 @@ Unique id of the component
 ---------------------------------------
 
 <a name="upload" />
-### upload_Defined at: [src/javascript/core/XMLHttpRequest.js:286](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L286)_
+### upload
+_Defined at: [src/javascript/core/XMLHttpRequest.js:286](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L286)_
 
 
 Target for Upload events
@@ -138,7 +149,8 @@ Target for Upload events
 ---------------------------------------
 
 <a name="constructor" />
-### constructor_Defined at: [src/javascript/core/XMLHttpRequest.js:294](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L294)_
+### constructor
+_Defined at: [src/javascript/core/XMLHttpRequest.js:294](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L294)_
 
 
 Constructor
@@ -229,7 +241,8 @@ Throws an "InvalidStateError" exception if the state is not OPENED or if the sen
 ---------------------------------------
 
 <a name="abort" />
-### abort_Defined at: [src/javascript/core/XMLHttpRequest.js:581](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L581)_
+### abort
+_Defined at: [src/javascript/core/XMLHttpRequest.js:581](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L581)_
 
 
 Cancels any network activity.
