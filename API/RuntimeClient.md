@@ -15,7 +15,7 @@ Set of methods and properties, required by a component to acquire ability to con
 __Arguments__
 
 <a name="connectRuntime" />
-### connectRuntime
+### connectRuntime(options)
 _Defined at: [src/javascript/core/Runtime.js:345](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L345)_
 
 
@@ -25,8 +25,7 @@ Connects to the runtime specified by the options. Will either connect to existin
 ---------------------------------------
 
 <a name="disconnectRuntime" />
-### disconnectRuntime
-_Defined at: [src/javascript/core/Runtime.js:433](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L433)_
+### disconnectRuntime_Defined at: [src/javascript/core/Runtime.js:433](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L433)_
 
 
 Disconnect from the runtime

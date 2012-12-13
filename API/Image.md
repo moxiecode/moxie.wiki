@@ -36,8 +36,7 @@ Image preloading and manipulation utility. Additionally it provides access to im
 ## Properties
 
 <a name="uid" />
-### uid
-_Defined at: [src/javascript/core/Image.js:85](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L85)_
+### uid_Defined at: [src/javascript/core/Image.js:85](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L85)_
 
 
 Unique id of the component
@@ -45,8 +44,7 @@ Unique id of the component
 ---------------------------------------
 
 <a name="ruid" />
-### ruid
-_Defined at: [src/javascript/core/Image.js:93](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L93)_
+### ruid_Defined at: [src/javascript/core/Image.js:93](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L93)_
 
 
 Unique id of the connected runtime, if any.
@@ -54,8 +52,7 @@ Unique id of the connected runtime, if any.
 ---------------------------------------
 
 <a name="name" />
-### name
-_Defined at: [src/javascript/core/Image.js:101](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L101)_
+### name_Defined at: [src/javascript/core/Image.js:101](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L101)_
 
 
 Name of the file, that was used to create an image, if available. If not equals to empty string.
@@ -63,8 +60,7 @@ Name of the file, that was used to create an image, if available. If not equals 
 ---------------------------------------
 
 <a name="size" />
-### size
-_Defined at: [src/javascript/core/Image.js:110](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L110)_
+### size_Defined at: [src/javascript/core/Image.js:110](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L110)_
 
 
 Size of the image in bytes. Actual value is set only after image is preloaded.
@@ -72,8 +68,7 @@ Size of the image in bytes. Actual value is set only after image is preloaded.
 ---------------------------------------
 
 <a name="width" />
-### width
-_Defined at: [src/javascript/core/Image.js:119](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L119)_
+### width_Defined at: [src/javascript/core/Image.js:119](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L119)_
 
 
 Width of the image. Actual value is set only after image is preloaded.
@@ -81,8 +76,7 @@ Width of the image. Actual value is set only after image is preloaded.
 ---------------------------------------
 
 <a name="height" />
-### height
-_Defined at: [src/javascript/core/Image.js:128](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L128)_
+### height_Defined at: [src/javascript/core/Image.js:128](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L128)_
 
 
 Height of the image. Actual value is set only after image is preloaded.
@@ -90,8 +84,7 @@ Height of the image. Actual value is set only after image is preloaded.
 ---------------------------------------
 
 <a name="type" />
-### type
-_Defined at: [src/javascript/core/Image.js:137](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L137)_
+### type_Defined at: [src/javascript/core/Image.js:137](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L137)_
 
 
 Mime type of the image. Currently only image/jpeg and image/png are supported. Actual value is set only after image is preloaded.
@@ -99,8 +92,7 @@ Mime type of the image. Currently only image/jpeg and image/png are supported. A
 ---------------------------------------
 
 <a name="meta" />
-### meta
-_Defined at: [src/javascript/core/Image.js:146](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L146)_
+### meta_Defined at: [src/javascript/core/Image.js:146](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L146)_
 
 
 Holds meta info (Exif, GPS). Is populated only for image/jpeg. Actual value is set only after image is preloaded.
@@ -114,7 +106,7 @@ Holds meta info (Exif, GPS). Is populated only for image/jpeg. Actual value is s
 __Arguments__
 
 <a name="clone" />
-### clone
+### clone(src, [exact=false])
 _Defined at: [src/javascript/core/Image.js:155](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L155)_
 
 
@@ -128,7 +120,7 @@ Alias for load method, that takes another o.Image object as a source (see load).
 __Arguments__
 
 <a name="load" />
-### load
+### load(src, [mixed])
 _Defined at: [src/javascript/core/Image.js:166](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L166)_
 
 
@@ -150,7 +142,7 @@ When source is:
 __Arguments__
 
 <a name="resize" />
-### resize
+### resize(width, [height=width], [crop=false])
 _Defined at: [src/javascript/core/Image.js:211](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L211)_
 
 
@@ -165,7 +157,7 @@ Resizes the image to fit the specified width/height. If crop is supplied, image 
 __Arguments__
 
 <a name="crop" />
-### crop
+### crop(width, [height=width])
 _Defined at: [src/javascript/core/Image.js:241](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L241)_
 
 
@@ -179,7 +171,7 @@ Alias for resize(width, height, true). (see resize)
 __Arguments__
 
 <a name="getAsBlob" />
-### getAsBlob
+### getAsBlob([type="image/jpeg"], [quality=90])
 _Defined at: [src/javascript/core/Image.js:266](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L266)_
 
 
@@ -194,7 +186,7 @@ DOMException.INVALID_STATE_ERR).
 __Arguments__
 
 <a name="getAsDataURL" />
-### getAsDataURL
+### getAsDataURL([type="image/jpeg"], [quality=90])
 _Defined at: [src/javascript/core/Image.js:291](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L291)_
 
 
@@ -209,7 +201,7 @@ DOMException.INVALID_STATE_ERR).
 __Arguments__
 
 <a name="getAsBinaryString" />
-### getAsBinaryString
+### getAsBinaryString([type="image/jpeg"], [quality=90])
 _Defined at: [src/javascript/core/Image.js:307](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L307)_
 
 
@@ -224,7 +216,7 @@ DOMException.INVALID_STATE_ERR).
 __Arguments__
 
 <a name="embed" />
-### embed
+### embed(el, options)
 _Defined at: [src/javascript/core/Image.js:323](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L323)_
 
 
@@ -238,8 +230,7 @@ representation
 ---------------------------------------
 
 <a name="destroy" />
-### destroy
-_Defined at: [src/javascript/core/Image.js:440](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L440)_
+### destroy_Defined at: [src/javascript/core/Image.js:440](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L440)_
 
 
 Properly destroys the image and frees resources in use. If any. Recommended way to dispose o.Image object.
@@ -250,8 +241,7 @@ Properly destroys the image and frees resources in use. If any. Recommended way 
 ## Events
 
 <a name="load" />
-### load
-_Defined at: [src/javascript/core/Image.js:43](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L43)_
+### load_Defined at: [src/javascript/core/Image.js:43](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L43)_
 
 
 Dispatched when loading is complete.
@@ -259,8 +249,7 @@ Dispatched when loading is complete.
 ---------------------------------------
 
 <a name="resize" />
-### resize
-_Defined at: [src/javascript/core/Image.js:55](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L55)_
+### resize_Defined at: [src/javascript/core/Image.js:55](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L55)_
 
 
 Dispatched when resize operation is complete.
@@ -268,8 +257,7 @@ Dispatched when resize operation is complete.
 ---------------------------------------
 
 <a name="embedded" />
-### embedded
-_Defined at: [src/javascript/core/Image.js:63](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L63)_
+### embedded_Defined at: [src/javascript/core/Image.js:63](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L63)_
 
 
 Dispatched when visual representation of the image is successfully embedded 

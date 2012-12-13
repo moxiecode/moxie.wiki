@@ -19,8 +19,7 @@ interface. Where possible uses native FileReader, where - not falls back to shim
 ## Properties
 
 <a name="readyState" />
-### readyState
-_Defined at: [src/javascript/core/FileAPI.js:290](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L290)_
+### readyState_Defined at: [src/javascript/core/FileAPI.js:290](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L290)_
 
 
 Contains current state of o.FileReader object. Can take values of o.FileReader.EMPTY, o.FileReader.LOADING 
@@ -35,7 +34,7 @@ and o.FileReader.DONE.
 __Arguments__
 
 <a name="readAsBinaryString" />
-### readAsBinaryString
+### readAsBinaryString(blob)
 _Defined at: [src/javascript/core/FileAPI.js:304](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L304)_
 
 
@@ -48,7 +47,7 @@ Initiates reading of o.File/o.Blob object contents to binary string.
 __Arguments__
 
 <a name="readAsDataURL" />
-### readAsDataURL
+### readAsDataURL(blob)
 _Defined at: [src/javascript/core/FileAPI.js:315](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L315)_
 
 
@@ -61,7 +60,7 @@ Initiates reading of o.File/o.Blob object contents to dataURL string.
 __Arguments__
 
 <a name="readAsText" />
-### readAsText
+### readAsText(blob)
 _Defined at: [src/javascript/core/FileAPI.js:329](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L329)_
 
 
@@ -71,8 +70,7 @@ Initiates reading of o.File/o.Blob object contents to string.
 ---------------------------------------
 
 <a name="abort" />
-### abort
-_Defined at: [src/javascript/core/FileAPI.js:339](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L339)_
+### abort_Defined at: [src/javascript/core/FileAPI.js:339](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L339)_
 
 
 Aborts preloading process.

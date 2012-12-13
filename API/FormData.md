@@ -14,7 +14,7 @@ FormData
 __Arguments__
 
 <a name="append" />
-### append
+### append(name, value)
 _Defined at: [src/javascript/core/XMLHttpRequest.js:100](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L100)_
 
 
