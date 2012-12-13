@@ -15,8 +15,6 @@ Blob
 
 * [slice](#slice)
 * [getSource](#getSource)
-* [detach](#detach)
-* [isDetached](#isDetached)
 * [destroy](#destroy)
 
 ## Properties
@@ -68,24 +66,6 @@ __Arguments__
 ### [getSource](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L79)
 
 Returns "native" blob object (as it is represented in connected runtime) or null if not found
-
----------------------------------------
-
-<a name="detach" />
-### [detach](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L93)
-
-Detaches blob from any runtime that it depends on and initialize with standalone value
-
-__Arguments__
-
-* data _**(DOMString)**_ Standalone value
-
----------------------------------------
-
-<a name="isDetached" />
-### [isDetached](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L109)
-
-Checks if blob is standalone (detached of any runtime)
 
 ---------------------------------------
 

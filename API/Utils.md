@@ -31,7 +31,6 @@ e.g. mOxie.extend() or o.extend()
 * [defineProperty](#defineProperty)
 * [defineGetter](#defineGetter)
 * [defineSetter](#defineSetter)
-* [defineGSetter](#defineGSetter)
 * [parseUrl](#parseUrl)
 * [resolveUrl](#resolveUrl)
 * [utf8_encode](#utf8_encode)
@@ -335,19 +334,6 @@ __Arguments__
 * obj _**(Object)**_ Object to add property to
 * prop _**(String)**_ Property name
 * desc _**(Object)**_ Set of key-value pairs defining descriptor for the property
-
----------------------------------------
-
-<a name="defineGSetter" />
-### [defineGSetter](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L707)
-
-Defines getter or setter, depending on a type param
-
-__Arguments__
-
-* prop _**(String)**_ Property name
-* desc _**(Object)**_ Set of key-value pairs defining descriptor for the property
-* type _**(String)**_ Can take value of 'set' or 'get'
 
 ---------------------------------------
 

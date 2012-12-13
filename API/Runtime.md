@@ -13,18 +13,13 @@ Common set of methods and properties for every runtime instance
 * [options](#options)
 * [order](#order)
 * [caps](#caps)
-* [runtimeCaps Reference to runtime's all capabilities](#runtimeCaps Reference to runtime's all capabilities)
 
 ## Methods
 
 * [can](#can)
 * [getShimContainer](#getShimContainer)
 * [getShim](#getShim)
-* [exec](#exec)
-* [shimExec](#shimExec)
 * [destroy](#destroy)
-* [registerRuntime](#registerRuntime)
-* [getRuntime](#getRuntime)
 * [addConstructor](#addConstructor)
 * [getInfo](#getInfo)
 
@@ -83,14 +78,6 @@ Default set of capabilities, which can be redifined later by specific runtime
 
 ---------------------------------------
 
-<a name="runtimeCaps Reference to runtime's all capabilities" />
-### [runtimeCaps Reference to runtime's all capabilities](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L289)
-
-Transient method, which is invoked internally on a runtime constructor of specific type,
-is meant to tell whether the querried runtime has specific capability.
-
----------------------------------------
-
 
 ## Methods
 
@@ -120,56 +107,10 @@ Returns runtime as DOM element (if appropriate)
 
 ---------------------------------------
 
-<a name="exec" />
-### [exec](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L137)
-
-Operaional interface that is used by components to invoke specific actions on the runtime
-(is invoked in the scope of component)
-
-__Arguments__
-
-*  _**(Mixed)**_ 
-
----------------------------------------
-
-<a name="shimExec" />
-### [shimExec](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L155)
-
-Invokes a method within the runtime itself (might differ across the runtimes)
-
-__Arguments__
-
-*  _**(Mixed)**_ 
-
----------------------------------------
-
 <a name="destroy" />
 ### [destroy](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L168)
 
 Destroys the runtime (removes all events and deletes DOM structures)
-
----------------------------------------
-
-<a name="registerRuntime" />
-### [registerRuntime](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L187)
-
-Registers runtime in private hash
-
-__Arguments__
-
-* uid _**(String)**_ Unique identifier of the runtime
-* runtime _**(Runtime)**_ Runtime object to register
-
----------------------------------------
-
-<a name="getRuntime" />
-### [getRuntime](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L201)
-
-Retrieves runtime from private hash by it's uid
-
-__Arguments__
-
-* uid _**(String)**_ Unique identifier of the runtime
 
 ---------------------------------------
 

@@ -2,8 +2,6 @@
 _Defined at: [src/javascript/core/Utils.js:992](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L992)_ 
 
 
-undefined
-
 ## Methods
 
 * [parse](#parse)

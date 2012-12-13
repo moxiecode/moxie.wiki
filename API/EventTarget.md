@@ -16,11 +16,6 @@ Parent object for all event dispatching components and objects
 * [removeEventListener](#removeEventListener)
 * [removeAllEventListeners](#removeAllEventListeners)
 * [dispatchEvent](#dispatchEvent)
-* [bind](#bind)
-* [unbind](#unbind)
-* [unbindAll](#unbindAll)
-* [trigger](#trigger)
-* [convertEventPropsToHandlers](#convertEventPropsToHandlers)
 
 ## Properties
 
@@ -93,43 +88,7 @@ Dispatch the event
 __Arguments__
 
 * Type _**(String/Object)**_ of event or event object to dispatch
-*  _**(Mixed)**_ Variable number of arguments to be passed to a handlers
-
----------------------------------------
-
-<a name="bind" />
-### [bind](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L218)
-
-Alias for addEventListener
-
----------------------------------------
-
-<a name="unbind" />
-### [unbind](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L227)
-
-Alias for removeEventListener
-
----------------------------------------
-
-<a name="unbindAll" />
-### [unbindAll](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L236)
-
-Alias for removeAllEventListeners
-
----------------------------------------
-
-<a name="trigger" />
-### [trigger](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L245)
-
-Alias for dispatchEvent
-
----------------------------------------
-
-<a name="convertEventPropsToHandlers" />
-### [convertEventPropsToHandlers](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L255)
-
-Converts properties of on[event] type to corresponding event handlers, 
-is used to avoid extra hassle around the process of calling them back
+* ... _**(Mixed)**_ Variable number of arguments to be passed to a handlers
 
 ---------------------------------------
 
