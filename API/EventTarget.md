@@ -20,7 +20,8 @@ Parent object for all event dispatching components and objects
 ## Properties
 
 <a name="uid" />
-### uid_Defined at: [src/javascript/core/EventTarget.js:30](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L30)_
+### uid
+_Defined at: [src/javascript/core/EventTarget.js:30](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L30)_
 
 
 Unique id of the event dispatcher, usually overriden by children
@@ -31,7 +32,8 @@ Unique id of the event dispatcher, usually overriden by children
 ## Methods
 
 <a name="init" />
-### init_Defined at: [src/javascript/core/EventTarget.js:38](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L38)_
+### init
+_Defined at: [src/javascript/core/EventTarget.js:38](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L38)_
 
 
 Can be called from within a child  in order to acquire uniqie id in automated manner
@@ -42,7 +44,8 @@ Can be called from within a child  in order to acquire uniqie id in automated ma
 __Arguments__
 
 <a name="addEventListener" />
-### addEventListener_Defined at: [src/javascript/core/EventTarget.js:49](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L49)_
+### addEventListener
+_Defined at: [src/javascript/core/EventTarget.js:49](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L49)_
 
 
 Register a handler to a specific event dispatched by the object
@@ -57,7 +60,8 @@ Register a handler to a specific event dispatched by the object
 __Arguments__
 
 <a name="hasEventListener" />
-### hasEventListener_Defined at: [src/javascript/core/EventTarget.js:83](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L83)_
+### hasEventListener
+_Defined at: [src/javascript/core/EventTarget.js:83](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L83)_
 
 
 Check if any handlers were registered to the specified event
@@ -69,7 +73,8 @@ Check if any handlers were registered to the specified event
 __Arguments__
 
 <a name="removeEventListener" />
-### removeEventListener_Defined at: [src/javascript/core/EventTarget.js:94](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L94)_
+### removeEventListener
+_Defined at: [src/javascript/core/EventTarget.js:94](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L94)_
 
 
 Unregister the handler from the event, or if former was not specified - unregister all handlers
@@ -79,7 +84,8 @@ Unregister the handler from the event, or if former was not specified - unregist
 ---------------------------------------
 
 <a name="removeAllEventListeners" />
-### removeAllEventListeners_Defined at: [src/javascript/core/EventTarget.js:130](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L130)_
+### removeAllEventListeners
+_Defined at: [src/javascript/core/EventTarget.js:130](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L130)_
 
 
 Remove all event handlers from the object
@@ -90,7 +96,8 @@ Remove all event handlers from the object
 __Arguments__
 
 <a name="dispatchEvent" />
-### dispatchEvent_Defined at: [src/javascript/core/EventTarget.js:141](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L141)_
+### dispatchEvent
+_Defined at: [src/javascript/core/EventTarget.js:141](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L141)_
 
 
 Dispatch the event

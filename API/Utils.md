@@ -44,7 +44,8 @@ e.g. mOxie.extend() or o.extend()
 __Arguments__
 
 <a name="extend" />
-### extend_Defined at: [src/javascript/core/Utils.js:23](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L23)_
+### extend
+_Defined at: [src/javascript/core/Utils.js:23](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L23)_
 
 
 Extends the specified object with another object.
@@ -57,7 +58,8 @@ Extends the specified object with another object.
 __Arguments__
 
 <a name="each" />
-### each_Defined at: [src/javascript/core/Utils.js:50](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L50)_
+### each
+_Defined at: [src/javascript/core/Utils.js:50](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L50)_
 
 
 Executes the callback function for each item in array/object. If you return false in the
@@ -71,7 +73,8 @@ callback it will break the loop.
 __Arguments__
 
 <a name="typeOf" />
-### typeOf_Defined at: [src/javascript/core/Utils.js:92](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L92)_
+### typeOf
+_Defined at: [src/javascript/core/Utils.js:92](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L92)_
 
 
 Gets the true type of the built-in object (better version of typeof).
@@ -83,7 +86,8 @@ Gets the true type of the built-in object (better version of typeof).
 __Arguments__
 
 <a name="isEmptyObj" />
-### isEmptyObj_Defined at: [src/javascript/core/Utils.js:113](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L113)_
+### isEmptyObj
+_Defined at: [src/javascript/core/Utils.js:113](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L113)_
 
 
 Checks if object is empty.
@@ -95,7 +99,8 @@ Checks if object is empty.
 __Arguments__
 
 <a name="inSeries" />
-### inSeries_Defined at: [src/javascript/core/Utils.js:133](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L133)_
+### inSeries
+_Defined at: [src/javascript/core/Utils.js:133](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L133)_
 
 
 Recieve an array of functions (usually async) to call in sequence, each  function
@@ -112,7 +117,8 @@ immediately.
 __Arguments__
 
 <a name="inArray" />
-### inArray_Defined at: [src/javascript/core/Utils.js:163](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L163)_
+### inArray
+_Defined at: [src/javascript/core/Utils.js:163](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L163)_
 
 
 Find an element in array and return it's index if present, otherwise return -1.
@@ -125,7 +131,8 @@ Find an element in array and return it's index if present, otherwise return -1.
 __Arguments__
 
 <a name="toArray" />
-### toArray_Defined at: [src/javascript/core/Utils.js:187](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L187)_
+### toArray
+_Defined at: [src/javascript/core/Utils.js:187](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L187)_
 
 
 Forces anything into an array.
@@ -137,7 +144,8 @@ Forces anything into an array.
 __Arguments__
 
 <a name="xmlEncode" />
-### xmlEncode_Defined at: [src/javascript/core/Utils.js:205](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L205)_
+### xmlEncode
+_Defined at: [src/javascript/core/Utils.js:205](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L205)_
 
 
 Encodes the specified string.
@@ -149,7 +157,8 @@ Encodes the specified string.
 __Arguments__
 
 <a name="inherit" />
-### inherit_Defined at: [src/javascript/core/Utils.js:221](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L221)_
+### inherit
+_Defined at: [src/javascript/core/Utils.js:221](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L221)_
 
 
 Inherit one object from another object or from constructor. 
@@ -163,7 +172,8 @@ Optionally call init method on final object (if defined) and pass remaining argu
 __Arguments__
 
 <a name="guid" />
-### guid_Defined at: [src/javascript/core/Utils.js:256](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L256)_
+### guid
+_Defined at: [src/javascript/core/Utils.js:256](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L256)_
 
 
 Generates an unique ID. This is 99.99% unique since it takes the current time and 5 random numbers.
@@ -178,7 +188,8 @@ It's more probable for the earth to be hit with an ansteriod. Y
 __Arguments__
 
 <a name="trim" />
-### trim_Defined at: [src/javascript/core/Utils.js:283](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L283)_
+### trim
+_Defined at: [src/javascript/core/Utils.js:283](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L283)_
 
 
 Trims white spaces around the string
@@ -190,7 +201,8 @@ Trims white spaces around the string
 __Arguments__
 
 <a name="hasClass" />
-### hasClass_Defined at: [src/javascript/core/Utils.js:300](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L300)_
+### hasClass
+_Defined at: [src/javascript/core/Utils.js:300](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L300)_
 
 
 Checks if specified DOM element has specified class.
@@ -203,7 +215,8 @@ Checks if specified DOM element has specified class.
 __Arguments__
 
 <a name="addClass" />
-### addClass_Defined at: [src/javascript/core/Utils.js:320](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L320)_
+### addClass
+_Defined at: [src/javascript/core/Utils.js:320](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L320)_
 
 
 Adds specified className to specified DOM element.
@@ -216,7 +229,8 @@ Adds specified className to specified DOM element.
 __Arguments__
 
 <a name="removeClass" />
-### removeClass_Defined at: [src/javascript/core/Utils.js:334](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L334)_
+### removeClass
+_Defined at: [src/javascript/core/Utils.js:334](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L334)_
 
 
 Removes specified className from specified DOM element.
@@ -229,7 +243,8 @@ Removes specified className from specified DOM element.
 __Arguments__
 
 <a name="getStyle" />
-### getStyle_Defined at: [src/javascript/core/Utils.js:350](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L350)_
+### getStyle
+_Defined at: [src/javascript/core/Utils.js:350](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L350)_
 
 
 Returns a given computed style of a DOM element.
@@ -242,7 +257,8 @@ Returns a given computed style of a DOM element.
 __Arguments__
 
 <a name="getPos" />
-### getPos_Defined at: [src/javascript/core/Utils.js:367](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L367)_
+### getPos
+_Defined at: [src/javascript/core/Utils.js:367](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L367)_
 
 
 Returns the absolute x, y position of an Element. The position will be returned in a object with x, y fields.
@@ -255,7 +271,8 @@ Returns the absolute x, y position of an Element. The position will be returned 
 __Arguments__
 
 <a name="getSize" />
-### getSize_Defined at: [src/javascript/core/Utils.js:430](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L430)_
+### getSize
+_Defined at: [src/javascript/core/Utils.js:430](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L430)_
 
 
 Returns the size of the specified node in pixels.
@@ -267,7 +284,8 @@ Returns the size of the specified node in pixels.
 __Arguments__
 
 <a name="parseSizeStr" />
-### parseSizeStr_Defined at: [src/javascript/core/Utils.js:445](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L445)_
+### parseSizeStr
+_Defined at: [src/javascript/core/Utils.js:445](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L445)_
 
 
 Parses the specified size string into a byte value. For example 10kb becomes 10240.
@@ -279,7 +297,8 @@ Parses the specified size string into a byte value. For example 10kb becomes 102
 __Arguments__
 
 <a name="addEvent" />
-### addEvent_Defined at: [src/javascript/core/Utils.js:492](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L492)_
+### addEvent
+_Defined at: [src/javascript/core/Utils.js:492](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L492)_
 
 
 Adds an event handler to the specified object and store reference to the handler
@@ -295,7 +314,8 @@ in objects internal Plupload registry (@see removeEvent).
 __Arguments__
 
 <a name="removeEvent" />
-### removeEvent_Defined at: [src/javascript/core/Utils.js:561](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L561)_
+### removeEvent
+_Defined at: [src/javascript/core/Utils.js:561](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L561)_
 
 
 Remove event handler from the specified object. If third argument (callback)
@@ -310,7 +330,8 @@ is not specified remove all events with the specified name.
 __Arguments__
 
 <a name="removeAllEvents" />
-### removeAllEvents_Defined at: [src/javascript/core/Utils.js:631](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L631)_
+### removeAllEvents
+_Defined at: [src/javascript/core/Utils.js:631](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L631)_
 
 
 Remove all kind of events from the specified object
@@ -323,7 +344,8 @@ Remove all kind of events from the specified object
 __Arguments__
 
 <a name="defineProperty" />
-### defineProperty_Defined at: [src/javascript/core/Utils.js:658](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L658)_
+### defineProperty
+_Defined at: [src/javascript/core/Utils.js:658](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L658)_
 
 
 Defines property with specified descriptor on an object
@@ -337,7 +359,8 @@ Defines property with specified descriptor on an object
 __Arguments__
 
 <a name="defineGetter" />
-### defineGetter_Defined at: [src/javascript/core/Utils.js:679](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L679)_
+### defineGetter
+_Defined at: [src/javascript/core/Utils.js:679](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L679)_
 
 
 Defines getter for the property
@@ -351,7 +374,8 @@ Defines getter for the property
 __Arguments__
 
 <a name="defineSetter" />
-### defineSetter_Defined at: [src/javascript/core/Utils.js:693](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L693)_
+### defineSetter
+_Defined at: [src/javascript/core/Utils.js:693](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L693)_
 
 
 Defines setter for the property
@@ -365,7 +389,8 @@ Defines setter for the property
 __Arguments__
 
 <a name="parseUrl" />
-### parseUrl_Defined at: [src/javascript/core/Utils.js:760](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L760)_
+### parseUrl
+_Defined at: [src/javascript/core/Utils.js:760](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L760)_
 
 
 Parse url into separate components and fill in absent parts with parts from current url,  
@@ -378,7 +403,8 @@ based on https://raw.github.com/kvz/phpjs/master/functions/url/parse_url.js
 __Arguments__
 
 <a name="resolveUrl" />
-### resolveUrl_Defined at: [src/javascript/core/Utils.js:819](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L819)_
+### resolveUrl
+_Defined at: [src/javascript/core/Utils.js:819](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L819)_
 
 
 Resolve url - among other things will turn relative url to absolute
@@ -390,7 +416,8 @@ Resolve url - among other things will turn relative url to absolute
 __Arguments__
 
 <a name="utf8_encode" />
-### utf8_encode_Defined at: [src/javascript/core/Utils.js:838](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L838)_
+### utf8_encode
+_Defined at: [src/javascript/core/Utils.js:838](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L838)_
 
 
 Encode string with UTF-8
@@ -402,7 +429,8 @@ Encode string with UTF-8
 __Arguments__
 
 <a name="utf8_decode" />
-### utf8_decode_Defined at: [src/javascript/core/Utils.js:850](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L850)_
+### utf8_decode
+_Defined at: [src/javascript/core/Utils.js:850](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L850)_
 
 
 Decode UTF-8 encoded string
@@ -414,7 +442,8 @@ Decode UTF-8 encoded string
 __Arguments__
 
 <a name="atob" />
-### atob_Defined at: [src/javascript/core/Utils.js:862](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L862)_
+### atob
+_Defined at: [src/javascript/core/Utils.js:862](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L862)_
 
 
 Decode Base64 encoded string (uses browser's default method if available),
@@ -427,7 +456,8 @@ from: https://raw.github.com/kvz/phpjs/master/functions/url/base64_decode.js
 __Arguments__
 
 <a name="btoa" />
-### btoa_Defined at: [src/javascript/core/Utils.js:931](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L931)_
+### btoa
+_Defined at: [src/javascript/core/Utils.js:931](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L931)_
 
 
 Base64 encode string (uses browser's default method if available),

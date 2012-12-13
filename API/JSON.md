@@ -12,7 +12,8 @@ _Defined at: [src/javascript/core/Utils.js:992](/moxiecode/moxie/blob/master/src
 __Arguments__
 
 <a name="parse" />
-### parse_Defined at: [src/javascript/core/Utils.js:998](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L998)_
+### parse
+_Defined at: [src/javascript/core/Utils.js:998](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L998)_
 
 
 Parse string into the JSON object in a safe way

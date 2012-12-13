@@ -30,7 +30,8 @@ Common set of methods and properties for every runtime instance
 ## Properties
 
 <a name="initialized" />
-### initialized_Defined at: [src/javascript/core/Runtime.js:39](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L39)_
+### initialized
+_Defined at: [src/javascript/core/Runtime.js:39](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L39)_
 
 
 Specifies whether runtime instance was initialized or not
@@ -38,7 +39,8 @@ Specifies whether runtime instance was initialized or not
 ---------------------------------------
 
 <a name="uid" />
-### uid_Defined at: [src/javascript/core/Runtime.js:48](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L48)_
+### uid
+_Defined at: [src/javascript/core/Runtime.js:48](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L48)_
 
 
 Unique ID of the runtime
@@ -46,7 +48,8 @@ Unique ID of the runtime
 ---------------------------------------
 
 <a name="type" />
-### type_Defined at: [src/javascript/core/Runtime.js:56](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L56)_
+### type
+_Defined at: [src/javascript/core/Runtime.js:56](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L56)_
 
 
 Runtime type (e.g. flash, html5, etc)
@@ -54,7 +57,8 @@ Runtime type (e.g. flash, html5, etc)
 ---------------------------------------
 
 <a name="shimid" />
-### shimid_Defined at: [src/javascript/core/Runtime.js:64](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L64)_
+### shimid
+_Defined at: [src/javascript/core/Runtime.js:64](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L64)_
 
 
 id of the DOM container for the runtime (if available)
@@ -62,7 +66,8 @@ id of the DOM container for the runtime (if available)
 ---------------------------------------
 
 <a name="options" />
-### options_Defined at: [src/javascript/core/Runtime.js:72](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L72)_
+### options
+_Defined at: [src/javascript/core/Runtime.js:72](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L72)_
 
 
 Runtime initialization options
@@ -70,7 +75,8 @@ Runtime initialization options
 ---------------------------------------
 
 <a name="order" />
-### order_Defined at: [src/javascript/core/Runtime.js:252](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L252)_
+### order
+_Defined at: [src/javascript/core/Runtime.js:252](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L252)_
 
 
 Default order to try different runtime types
@@ -78,7 +84,8 @@ Default order to try different runtime types
 ---------------------------------------
 
 <a name="caps" />
-### caps_Defined at: [src/javascript/core/Runtime.js:261](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L261)_
+### caps
+_Defined at: [src/javascript/core/Runtime.js:261](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L261)_
 
 
 Default set of capabilities, which can be redifined later by specific runtime
@@ -92,7 +99,8 @@ Default set of capabilities, which can be redifined later by specific runtime
 __Arguments__
 
 <a name="can" />
-### can_Defined at: [src/javascript/core/Runtime.js:80](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L80)_
+### can
+_Defined at: [src/javascript/core/Runtime.js:80](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L80)_
 
 
 Checks if the runtime has specific capability
@@ -102,7 +110,8 @@ Checks if the runtime has specific capability
 ---------------------------------------
 
 <a name="getShimContainer" />
-### getShimContainer_Defined at: [src/javascript/core/Runtime.js:92](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L92)_
+### getShimContainer
+_Defined at: [src/javascript/core/Runtime.js:92](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L92)_
 
 
 Returns container for the runtime as DOM element
@@ -110,7 +119,8 @@ Returns container for the runtime as DOM element
 ---------------------------------------
 
 <a name="getShim" />
-### getShim_Defined at: [src/javascript/core/Runtime.js:126](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L126)_
+### getShim
+_Defined at: [src/javascript/core/Runtime.js:126](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L126)_
 
 
 Returns runtime as DOM element (if appropriate)
@@ -118,7 +128,8 @@ Returns runtime as DOM element (if appropriate)
 ---------------------------------------
 
 <a name="destroy" />
-### destroy_Defined at: [src/javascript/core/Runtime.js:168](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L168)_
+### destroy
+_Defined at: [src/javascript/core/Runtime.js:168](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L168)_
 
 
 Destroys the runtime (removes all events and deletes DOM structures)
@@ -129,7 +140,8 @@ Destroys the runtime (removes all events and deletes DOM structures)
 __Arguments__
 
 <a name="addConstructor" />
-### addConstructor_Defined at: [src/javascript/core/Runtime.js:213](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L213)_
+### addConstructor
+_Defined at: [src/javascript/core/Runtime.js:213](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L213)_
 
 
 Register constructor for the Runtime of new (or perhaps modified) type
@@ -142,7 +154,8 @@ Register constructor for the Runtime of new (or perhaps modified) type
 __Arguments__
 
 <a name="getInfo" />
-### getInfo_Defined at: [src/javascript/core/Runtime.js:231](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L231)_
+### getInfo
+_Defined at: [src/javascript/core/Runtime.js:231](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L231)_
 
 
 Get info about the runtime (uid, type, capabilities)
@@ -154,7 +167,8 @@ Get info about the runtime (uid, type, capabilities)
 ## Events
 
 <a name="Init" />
-### Init_Defined at: [src/javascript/core/Runtime.js:24](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L24)_
+### Init
+_Defined at: [src/javascript/core/Runtime.js:24](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L24)_
 
 
 Dispatched when runtime is initialized and ready. 
