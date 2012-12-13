@@ -1,5 +1,5 @@
 # JSON
-_Defined at: [src/javascript/core/Utils.js:992_](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L992) 
+_Defined at: [src/javascript/core/Utils.js:992](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L992)_ 
 
 
 undefined
@@ -10,8 +10,8 @@ undefined
 
 ## Methods
 
-<a name="%name%" />
-### [%name%](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L998)
+<a name="parse" />
+### [parse](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L998)
 
 Parse string into the JSON object in a safe way
 

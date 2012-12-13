@@ -1,5 +1,5 @@
 # RuntimeClient
-_Defined at: [src/javascript/core/Runtime.js:335_](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L335) 
+_Defined at: [src/javascript/core/Runtime.js:335](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L335)_ 
 
 
 Set of methods and properties, required by a component to acquire ability to connect to a runtime
@@ -11,8 +11,8 @@ Set of methods and properties, required by a component to acquire ability to con
 
 ## Methods
 
-<a name="%name%" />
-### [%name%](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L345)
+<a name="connectRuntime" />
+### [connectRuntime](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L345)
 
 Connects to the runtime specified by the options. Will either connect to existing runtime or create a new one
 
@@ -22,8 +22,8 @@ __Arguments__
 
 ---------------------------------------
 
-<a name="%name%" />
-### [%name%](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L433)
+<a name="disconnectRuntime" />
+### [disconnectRuntime](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L433)
 
 Disconnect from the runtime
 

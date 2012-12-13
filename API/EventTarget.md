@@ -1,5 +1,5 @@
 # EventTarget
-_Defined at: [src/javascript/core/EventTarget.js:18_](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L18) 
+_Defined at: [src/javascript/core/EventTarget.js:18](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L18)_ 
 
 
 Parent object for all event dispatching components and objects
@@ -24,8 +24,8 @@ Parent object for all event dispatching components and objects
 
 ## Properties
 
-<a name="%name%" />
-### [%name%](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L30)
+<a name="uid" />
+### [uid](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L30)
 
 Unique id of the event dispatcher, usually overriden by children
 
@@ -34,15 +34,15 @@ Unique id of the event dispatcher, usually overriden by children
 
 ## Methods
 
-<a name="%name%" />
-### [%name%](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L38)
+<a name="init" />
+### [init](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L38)
 
 Can be called from within a child  in order to acquire uniqie id in automated manner
 
 ---------------------------------------
 
-<a name="%name%" />
-### [%name%](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L49)
+<a name="addEventListener" />
+### [addEventListener](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L49)
 
 Register a handler to a specific event dispatched by the object
 
@@ -55,8 +55,8 @@ __Arguments__
 
 ---------------------------------------
 
-<a name="%name%" />
-### [%name%](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L83)
+<a name="hasEventListener" />
+### [hasEventListener](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L83)
 
 Check if any handlers were registered to the specified event
 
@@ -66,8 +66,8 @@ __Arguments__
 
 ---------------------------------------
 
-<a name="%name%" />
-### [%name%](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L94)
+<a name="removeEventListener" />
+### [removeEventListener](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L94)
 
 Unregister the handler from the event, or if former was not specified - unregister all handlers
 
@@ -78,15 +78,15 @@ __Arguments__
 
 ---------------------------------------
 
-<a name="%name%" />
-### [%name%](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L130)
+<a name="removeAllEventListeners" />
+### [removeAllEventListeners](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L130)
 
 Remove all event handlers from the object
 
 ---------------------------------------
 
-<a name="%name%" />
-### [%name%](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L141)
+<a name="dispatchEvent" />
+### [dispatchEvent](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L141)
 
 Dispatch the event
 
@@ -97,36 +97,36 @@ __Arguments__
 
 ---------------------------------------
 
-<a name="%name%" />
-### [%name%](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L218)
+<a name="bind" />
+### [bind](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L218)
 
 Alias for addEventListener
 
 ---------------------------------------
 
-<a name="%name%" />
-### [%name%](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L227)
+<a name="unbind" />
+### [unbind](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L227)
 
 Alias for removeEventListener
 
 ---------------------------------------
 
-<a name="%name%" />
-### [%name%](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L236)
+<a name="unbindAll" />
+### [unbindAll](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L236)
 
 Alias for removeAllEventListeners
 
 ---------------------------------------
 
-<a name="%name%" />
-### [%name%](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L245)
+<a name="trigger" />
+### [trigger](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L245)
 
 Alias for dispatchEvent
 
 ---------------------------------------
 
-<a name="%name%" />
-### [%name%](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L255)
+<a name="convertEventPropsToHandlers" />
+### [convertEventPropsToHandlers](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L255)
 
 Converts properties of on[event] type to corresponding event handlers, 
 is used to avoid extra hassle around the process of calling them back

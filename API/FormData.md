@@ -1,5 +1,5 @@
 # FormData
-_Defined at: [src/javascript/core/XMLHttpRequest.js:86_](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L86) 
+_Defined at: [src/javascript/core/XMLHttpRequest.js:86](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L86)_ 
 
 
 FormData
@@ -10,8 +10,8 @@ FormData
 
 ## Methods
 
-<a name="%name%" />
-### [%name%](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L100)
+<a name="append" />
+### [append](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L100)
 
 Append another key-value pair to the FormData object
 
