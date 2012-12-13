@@ -95,15 +95,15 @@ Default set of capabilities, which can be redifined later by specific runtime
 
 ## Methods
 
-
-__Arguments__
-
 <a name="can" />
 ### can(cap, [value])
 _Defined at: [src/javascript/core/Runtime.js:80](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L80)_
 
 
 Checks if the runtime has specific capability
+
+__Arguments__
+
 * **cap** _(String)_ Name of capability to check
 * **[value]** _(Mixed)_ If passed, capability should somehow correlate to the value
 
@@ -136,22 +136,19 @@ Destroys the runtime (removes all events and deletes DOM structures)
 
 ---------------------------------------
 
-
-__Arguments__
-
 <a name="addConstructor" />
 ### addConstructor(type, construct)
 _Defined at: [src/javascript/core/Runtime.js:213](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L213)_
 
 
 Register constructor for the Runtime of new (or perhaps modified) type
+
+__Arguments__
+
 * **type** _(String)_ Runtime type (e.g. flash, html5, etc)
 * **construct** _(Function)_ Constructor function for the Runtime
 
 ---------------------------------------
-
-
-__Arguments__
 
 <a name="getInfo" />
 ### getInfo(uid)
@@ -159,6 +156,9 @@ _Defined at: [src/javascript/core/Runtime.js:231](/moxiecode/moxie/blob/master/s
 
 
 Get info about the runtime (uid, type, capabilities)
+
+__Arguments__
+
 * **uid** _(String)_ Unique identifier of the runtime
 
 ---------------------------------------

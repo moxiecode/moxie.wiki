@@ -40,15 +40,15 @@ Can be called from within a child  in order to acquire uniqie id in automated ma
 
 ---------------------------------------
 
-
-__Arguments__
-
 <a name="addEventListener" />
 ### addEventListener(type, fn, [priority=0], [scope=this])
 _Defined at: [src/javascript/core/EventTarget.js:49](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L49)_
 
 
 Register a handler to a specific event dispatched by the object
+
+__Arguments__
+
 * **type** _(String)_ Type or basically a name of the event to subscribe to
 * **fn** _(Function)_ Callback function that will be called when event happens
 * **[priority=0]** _(Number)_ Priority of the event handler - handlers with higher priorities will be called first
@@ -56,21 +56,18 @@ Register a handler to a specific event dispatched by the object
 
 ---------------------------------------
 
-
-__Arguments__
-
 <a name="hasEventListener" />
 ### hasEventListener(type)
 _Defined at: [src/javascript/core/EventTarget.js:83](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L83)_
 
 
 Check if any handlers were registered to the specified event
+
+__Arguments__
+
 * **type** _(String)_ Type or basically a name of the event to check
 
 ---------------------------------------
-
-
-__Arguments__
 
 <a name="removeEventListener" />
 ### removeEventListener(type, [fn])
@@ -78,6 +75,9 @@ _Defined at: [src/javascript/core/EventTarget.js:94](/moxiecode/moxie/blob/maste
 
 
 Unregister the handler from the event, or if former was not specified - unregister all handlers
+
+__Arguments__
+
 * **type** _(String)_ Type or basically a name of the event
 * **[fn]** _(Function)_ Handler to unregister
 
@@ -92,15 +92,15 @@ Remove all event handlers from the object
 
 ---------------------------------------
 
-
-__Arguments__
-
 <a name="dispatchEvent" />
 ### dispatchEvent(Type, [...])
 _Defined at: [src/javascript/core/EventTarget.js:141](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L141)_
 
 
 Dispatch the event
+
+__Arguments__
+
 * **Type** _(String/Object)_ of event or event object to dispatch
 * **[...]** _(Mixed)_ Variable number of arguments to be passed to a handlers
 

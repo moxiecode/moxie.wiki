@@ -110,22 +110,19 @@ Holds meta info (Exif, GPS). Is populated only for image/jpeg. Actual value is s
 
 ## Methods
 
-
-__Arguments__
-
 <a name="clone" />
 ### clone(src, [exact=false])
 _Defined at: [src/javascript/core/Image.js:155](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L155)_
 
 
 Alias for load method, that takes another o.Image object as a source (see load).
+
+__Arguments__
+
 * **src** _(Image)_ Source for the image
 * **[exact=false]** _(Boolean)_ Whether to activate in-depth clone mode
 
 ---------------------------------------
-
-
-__Arguments__
 
 <a name="load" />
 ### load(src, [mixed])
@@ -141,13 +138,13 @@ When source is:
 	as - true) will copy over meta info, like Exif, GPS, IPTC data, etc.
   - o.Blob/o.File: Loads image from o.File or o.Blob object.
   - URL: Image will be downloaded from remote destination and loaded in memory.
+
+__Arguments__
+
 * **src** _(Image/Blob/File/String)_ Source for the image
 * **[mixed]** _(Boolean/Object)_ 
 
 ---------------------------------------
-
-
-__Arguments__
 
 <a name="resize" />
 ### resize(width, [height=width], [crop=false])
@@ -155,14 +152,14 @@ _Defined at: [src/javascript/core/Image.js:211](/moxiecode/moxie/blob/master/src
 
 
 Resizes the image to fit the specified width/height. If crop is supplied, image will be cropped to exact dimensions.
+
+__Arguments__
+
 * **width** _(Number)_ Resulting width
 * **[height=width]** _(Number)_ Resulting height (optional, if not supplied will default to width)
 * **[crop=false]** _(Boolean)_ Whether to crop the image to exact dimensions
 
 ---------------------------------------
-
-
-__Arguments__
 
 <a name="crop" />
 ### crop(width, [height=width])
@@ -170,13 +167,13 @@ _Defined at: [src/javascript/core/Image.js:241](/moxiecode/moxie/blob/master/src
 
 
 Alias for resize(width, height, true). (see resize)
+
+__Arguments__
+
 * **width** _(Number)_ Resulting width
 * **[height=width]** _(Number)_ Resulting height (optional, if not supplied will default to width)
 
 ---------------------------------------
-
-
-__Arguments__
 
 <a name="getAsBlob" />
 ### getAsBlob([type="image/jpeg"], [quality=90])
@@ -185,13 +182,13 @@ _Defined at: [src/javascript/core/Image.js:266](/moxiecode/moxie/blob/master/src
 
 Retrieves image in it's current state as o.Blob object. Cannot be run on empty or image in progress (throws 
 DOMException.INVALID_STATE_ERR).
+
+__Arguments__
+
 * **[type="image/jpeg"]** _(String)_ Mime type of resulting blob. Can either be image/jpeg or image/png
 * **[quality=90]** _(Number)_ Applicable only together with mime type image/jpeg
 
 ---------------------------------------
-
-
-__Arguments__
 
 <a name="getAsDataURL" />
 ### getAsDataURL([type="image/jpeg"], [quality=90])
@@ -200,13 +197,13 @@ _Defined at: [src/javascript/core/Image.js:291](/moxiecode/moxie/blob/master/src
 
 Retrieves image in it's current state as dataURL string. Cannot be run on empty or image in progress (throws 
 DOMException.INVALID_STATE_ERR).
+
+__Arguments__
+
 * **[type="image/jpeg"]** _(String)_ Mime type of resulting blob. Can either be image/jpeg or image/png
 * **[quality=90]** _(Number)_ Applicable only together with mime type image/jpeg
 
 ---------------------------------------
-
-
-__Arguments__
 
 <a name="getAsBinaryString" />
 ### getAsBinaryString([type="image/jpeg"], [quality=90])
@@ -215,13 +212,13 @@ _Defined at: [src/javascript/core/Image.js:307](/moxiecode/moxie/blob/master/src
 
 Retrieves image in it's current state as binary string. Cannot be run on empty or image in progress (throws 
 DOMException.INVALID_STATE_ERR).
+
+__Arguments__
+
 * **[type="image/jpeg"]** _(String)_ Mime type of resulting blob. Can either be image/jpeg or image/png
 * **[quality=90]** _(Number)_ Applicable only together with mime type image/jpeg
 
 ---------------------------------------
-
-
-__Arguments__
 
 <a name="embed" />
 ### embed(el, options)
@@ -231,6 +228,9 @@ _Defined at: [src/javascript/core/Image.js:323](/moxiecode/moxie/blob/master/src
 Embeds the image, or better to say, it's visual representation into the specified node. Depending on the runtime 
 in use, might be a canvas, or image (actual ) element or shim object (Flash or SilverLight - very rare, used for 
 legacy browsers that do not have canvas or proper dataURI support).
+
+__Arguments__
+
 * **el** _(DOMElement)_ DOM element to insert the image object into
 * **options** _(Object)_ Set of key/value pairs controlling the mime type, dimensions and cropping factor of resulting 
 representation

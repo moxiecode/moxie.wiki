@@ -59,15 +59,15 @@ Mime type of blob
 
 ## Methods
 
-
-__Arguments__
-
 <a name="slice" />
 ### slice([start=0])
 _Defined at: [src/javascript/core/FileAPI.js:70](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L70)_
 
 
 undefined
+
+__Arguments__
+
 * **[start=0]** _(Number)_ 
 
 ---------------------------------------

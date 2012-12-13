@@ -160,9 +160,6 @@ Constructor
 
 ## Methods
 
-
-__Arguments__
-
 <a name="open" />
 ### open(method, url, [async=true], [user], [password])
 _Defined at: [src/javascript/core/XMLHttpRequest.js:302](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L302)_
@@ -182,6 +179,9 @@ Throws an "InvalidAccessError" exception if one of the following is true:
 Either user or password is passed as argument and the origin of url does not match the XMLHttpRequest origin.
 There is an associated XMLHttpRequest document and either the timeout attribute is not zero, 
 the withCredentials attribute is true, or the responseType attribute is not the empty string.
+
+__Arguments__
+
 * **method** _(String)_ HTTP method to use on request
 * **url** _(String)_ URL to request
 * **[async=true]** _(Boolean)_ If false request will be done in synchronous manner. Asynchronous by default.
@@ -189,9 +189,6 @@ the withCredentials attribute is true, or the responseType attribute is not the 
 * **[password]** _(String)_ Password to use in HTTP authentication process on server-side
 
 ---------------------------------------
-
-
-__Arguments__
 
 <a name="setRequestHeader" />
 ### setRequestHeader(header, value)
@@ -204,13 +201,13 @@ in the list of author request headers, combines its value with value.
 Throws an "InvalidStateError" exception if the state is not OPENED or if the send() flag is set.
 Throws a "SyntaxError" exception if header is not a valid HTTP header field name or if value 
 is not a valid HTTP header field value.
+
+__Arguments__
+
 * **header** _(String)_ 
 * **value** _(String/Number)_ 
 
 ---------------------------------------
-
-
-__Arguments__
 
 <a name="overrideMimeType" />
 ### overrideMimeType()
@@ -221,10 +218,10 @@ Sets the Content-Type header for the response to mime.
 Throws an "InvalidStateError" exception if the state is LOADING or DONE.
 Throws a "SyntaxError" exception if mime is not a valid media type.
 
----------------------------------------
-
-
 __Arguments__
+
+
+---------------------------------------
 
 <a name="send" />
 ### send([data], [options])
@@ -235,6 +232,9 @@ Initiates the request. The optional argument provides the request entity body.
 The argument is ignored if request method is GET or HEAD.
 
 Throws an "InvalidStateError" exception if the state is not OPENED or if the send() flag is set.
+
+__Arguments__
+
 * **[data]** _(Blob/Document/String/FormData)_ Request entity body
 * **[options]** _(Object)_ Set of requirements and pre-requisities for runtime initialization
 
