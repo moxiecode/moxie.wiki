@@ -19,8 +19,7 @@ interface. Where possible uses native FileReader, where - not falls back to shim
 ## Properties
 
 <a name="readyState" />
-### readyState
-_Defined at: [src/javascript/core/FileAPI.js:290](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L290)_
+### readyState_Defined at: [src/javascript/core/FileAPI.js:290](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L290)_
 
 
 Contains current state of o.FileReader object. Can take values of o.FileReader.EMPTY, o.FileReader.LOADING 
@@ -31,48 +30,44 @@ and o.FileReader.DONE.
 
 ## Methods
 
+
+__Arguments__
+
 <a name="readAsBinaryString" />
-### readAsBinaryString
-_Defined at: [src/javascript/core/FileAPI.js:304](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L304)_
+### readAsBinaryString_Defined at: [src/javascript/core/FileAPI.js:304](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L304)_
 
 
 Initiates reading of o.File/o.Blob object contents to binary string.
-
-__Arguments__
-
 * **blob** _(Blob/File)_ Object to preload
 
 ---------------------------------------
 
+
+__Arguments__
+
 <a name="readAsDataURL" />
-### readAsDataURL
-_Defined at: [src/javascript/core/FileAPI.js:315](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L315)_
+### readAsDataURL_Defined at: [src/javascript/core/FileAPI.js:315](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L315)_
 
 
 Initiates reading of o.File/o.Blob object contents to dataURL string.
-
-__Arguments__
-
 * **blob** _(Blob/File)_ Object to preload
 
 ---------------------------------------
 
-<a name="readAsText" />
-### readAsText
-_Defined at: [src/javascript/core/FileAPI.js:329](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L329)_
-
-
-Initiates reading of o.File/o.Blob object contents to string.
 
 __Arguments__
 
+<a name="readAsText" />
+### readAsText_Defined at: [src/javascript/core/FileAPI.js:329](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L329)_
+
+
+Initiates reading of o.File/o.Blob object contents to string.
 * **blob** _(Blob/File)_ Object to preload
 
 ---------------------------------------
 
 <a name="abort" />
-### abort
-_Defined at: [src/javascript/core/FileAPI.js:339](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L339)_
+### abort_Defined at: [src/javascript/core/FileAPI.js:339](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L339)_
 
 
 Aborts preloading process.

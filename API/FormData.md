@@ -10,15 +10,14 @@ FormData
 
 ## Methods
 
-<a name="append" />
-### append
-_Defined at: [src/javascript/core/XMLHttpRequest.js:100](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L100)_
-
-
-Append another key-value pair to the FormData object
 
 __Arguments__
 
+<a name="append" />
+### append_Defined at: [src/javascript/core/XMLHttpRequest.js:100](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L100)_
+
+
+Append another key-value pair to the FormData object
 * **name** _(String)_ Name for the new field
 * **value** _(Mixed)_ Value for the field, can be String, Number, File
 
