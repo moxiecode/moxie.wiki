@@ -16,7 +16,9 @@ __Arguments__
 	* **[container]** _(String/DOMElement)_ DOM Element to use as acontainer for file-picker. Defaults to parentNode for options.browse_button
 	* **[required_caps]** _(Object/String)_ Set of required capabilities, that chosen runtime must support
 
-```html 
+__Example__
+
+```html
 	<div id="container">
 		<a id="file-picker" href="javascript:;">Browse...</a>
 	</div>

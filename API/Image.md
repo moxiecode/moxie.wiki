@@ -146,6 +146,8 @@ __Arguments__
 * **src** _(Image/Blob/File/String)_ Source for the image
 * **[mixed]** _(Boolean/Object)_ 
 
+__Example__
+
 ```html
 <pre><code>var blob;
 var img = new o.Image;
