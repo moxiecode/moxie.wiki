@@ -1,5 +1,5 @@
 # FormData
-_Defined at: [src/javascript/core/XMLHttpRequest.js:86](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L86)_ 
+_Defined at: [src/javascript/core/XMLHttpRequest.js:86](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L86)_
 
 
 FormData

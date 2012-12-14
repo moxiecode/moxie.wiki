@@ -1,8 +1,11 @@
-# Runtime
-_Defined at: [src/javascript/core/Runtime.js:18](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L18)_ 
+<a name="Runtime" />
+### Runtime
+_Defined at: [src/javascript/core/Runtime.js:18](/moxiecode/moxie/blob/master/src/javascript/core/Runtime.js#L18)_
 
 
 Common set of methods and properties for every runtime instance
+
+---------------------------------------
 
 ## Properties
 

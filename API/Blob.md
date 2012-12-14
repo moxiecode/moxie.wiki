@@ -1,8 +1,13 @@
-# Blob
-_Defined at: [src/javascript/core/FileAPI.js:18](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L18)_ 
+# Blob(ruid, blob)
+_Defined at: [src/javascript/core/FileAPI.js:18](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L18)_
 
 
 Blob
+
+__Arguments__
+
+* **ruid** _(String)_ Unique id of the runtime, to which this blob belongs to
+* **blob** _(Object)_ Object "Native" blob object, as it is represented in the runtime
 
 ## Properties
 

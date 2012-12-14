@@ -1,5 +1,5 @@
 # EventTarget
-_Defined at: [src/javascript/core/EventTarget.js:18](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L18)_ 
+_Defined at: [src/javascript/core/EventTarget.js:18](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L18)_
 
 
 Parent object for all event dispatching components and objects

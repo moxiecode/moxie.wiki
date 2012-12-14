@@ -1,8 +1,11 @@
-# XMLHttpRequest
-_Defined at: [src/javascript/core/XMLHttpRequest.js:136](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L136)_ 
+<a name="XMLHttpRequest" />
+### XMLHttpRequest
+_Defined at: [src/javascript/core/XMLHttpRequest.js:136](/moxiecode/moxie/blob/master/src/javascript/core/XMLHttpRequest.js#L136)_
 
 
 Implementation of XMLHttpRequest
+
+---------------------------------------
 
 ## Properties
 

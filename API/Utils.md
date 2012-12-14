@@ -1,9 +1,12 @@
-# Utils
-_Defined at: [src/javascript/core/Utils.js:14](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L14)_ 
+<a name="Utils" />
+### Utils
+_Defined at: [src/javascript/core/Utils.js:14](/moxiecode/moxie/blob/master/src/javascript/core/Utils.js#L14)_
 
 
 Not a real class, just a way to group generic static functions, all functions are meant to be invoked in mOxie namespace,
 e.g. mOxie.extend() or o.extend()
+
+---------------------------------------
 
 ## Methods
 
