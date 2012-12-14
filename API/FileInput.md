@@ -16,6 +16,30 @@ __Arguments__
 	* **[container]** _(String/DOMElement)_ DOM Element to use as acontainer for file-picker. Defaults to parentNode for options.browse_button
 	* **[required_caps]** _(Object/String)_ Set of required capabilities, that chosen runtime must support
 
+```html 
+	<div id="container">
+		<a id="file-picker" href="javascript:;">Browse...</a>
+	</div>
+
+	<script>
+		var fileInput = new o.FileInput({
+			browse_button: 'file-picker', // or document.getElementById('file-picker')
+			container: 'container'
+			accept: [
+				{title: "Image files", extensions: "jpg,gif,png"} // accept only images
+			],
+			multiple: true // allow multiple file selection
+		});
+
+		fileInput.onchange = function(e) {
+			// do something to files array
+			console.info(e.target.files); // or this.files or fileInput.files
+		};
+
+		fileInput.init(); // initialize
+	</script>
+```
+
 ## Properties
 
 * [files](#files)
