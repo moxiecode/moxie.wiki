@@ -1,5 +1,5 @@
 # FileReader
-_Defined at: [src/javascript/core/FileAPI.js:291](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L291)_
+_Defined at: [src/javascript/core/FileAPI.js:287](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L287)_
 
 
 Utility for preloading o.Blob/o.File objects in memory. By design closely follows [W3C FileReader](http://www.w3.org/TR/FileAPI/#dfn-filereader) 
@@ -23,7 +23,7 @@ interface. Where possible uses native FileReader, where - not falls back to shim
 
 <a name="readyState" />
 ### readyState
-_Defined at: [src/javascript/core/FileAPI.js:312](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L312)_
+_Defined at: [src/javascript/core/FileAPI.js:308](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L308)_
 
 
 Contains current state of o.FileReader object. Can take values of o.FileReader.EMPTY, o.FileReader.LOADING 
@@ -33,7 +33,7 @@ and o.FileReader.DONE.
 
 <a name="EMPTY" />
 ### EMPTY
-_Defined at: [src/javascript/core/FileAPI.js:423](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L423)_
+_Defined at: [src/javascript/core/FileAPI.js:419](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L419)_
 
 
 Initial FileReader state
@@ -42,7 +42,7 @@ Initial FileReader state
 
 <a name="LOADING" />
 ### LOADING
-_Defined at: [src/javascript/core/FileAPI.js:434](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L434)_
+_Defined at: [src/javascript/core/FileAPI.js:430](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L430)_
 
 
 FileReader switches to this state when it is preloading the source
@@ -51,7 +51,7 @@ FileReader switches to this state when it is preloading the source
 
 <a name="DONE" />
 ### DONE
-_Defined at: [src/javascript/core/FileAPI.js:445](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L445)_
+_Defined at: [src/javascript/core/FileAPI.js:441](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L441)_
 
 
 Preloading is complete, this is a final state
@@ -63,7 +63,7 @@ Preloading is complete, this is a final state
 
 <a name="readAsBinaryString" />
 ### readAsBinaryString(blob)
-_Defined at: [src/javascript/core/FileAPI.js:326](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L326)_
+_Defined at: [src/javascript/core/FileAPI.js:322](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L322)_
 
 
 Initiates reading of o.File/o.Blob object contents to binary string.
@@ -76,7 +76,7 @@ __Arguments__
 
 <a name="readAsDataURL" />
 ### readAsDataURL(blob)
-_Defined at: [src/javascript/core/FileAPI.js:337](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L337)_
+_Defined at: [src/javascript/core/FileAPI.js:333](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L333)_
 
 
 Initiates reading of o.File/o.Blob object contents to dataURL string.
@@ -89,7 +89,7 @@ __Arguments__
 
 <a name="readAsText" />
 ### readAsText(blob)
-_Defined at: [src/javascript/core/FileAPI.js:351](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L351)_
+_Defined at: [src/javascript/core/FileAPI.js:347](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L347)_
 
 
 Initiates reading of o.File/o.Blob object contents to string.
@@ -102,7 +102,7 @@ __Arguments__
 
 <a name="abort" />
 ### abort
-_Defined at: [src/javascript/core/FileAPI.js:361](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L361)_
+_Defined at: [src/javascript/core/FileAPI.js:357](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L357)_
 
 
 Aborts preloading process.

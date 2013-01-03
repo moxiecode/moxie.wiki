@@ -146,24 +146,31 @@ __Arguments__
 * **src** _(Image/Blob/File/String)_ Source for the image
 * **[mixed]** _(Boolean/Object)_ 
 
-__Example__
+__Examples__
 
-```html
-<pre><code>var blob;
-var img = new o.Image;
+```javascript
+var img = new o.Image();
 img.onload = function() {
-	// retrive as png o.Blob, ready to be uploaded with o.XMLHttpRequest
-	blob = img.getAsBlob('image/png'));
+	var blob = img.getAsBlob('image/png'); // convert to png and retrieve as blob, ready to be uploaded
+	
+	var formData = new o.FormData();
+	formData.append('file', blob);
+
+	var xhr = new o.XMLHttpRequest();
+	xhr.onload = function() {
+		// upload complete
+	};
+	xhr.open('post', 'upload.php');
+	xhr.send(formData);
 };
-img.load("http://www.moxiecode.com/images/mox-logo.jpg");
-</pre></code>
+img.load("http://www.moxiecode.com/images/mox-logo.jpg"); // notice file extension (.jpg)
 ```
 
 ---------------------------------------
 
 <a name="resize" />
 ### resize(width, [height=width], [crop=false])
-_Defined at: [src/javascript/core/Image.js:219](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L219)_
+_Defined at: [src/javascript/core/Image.js:227](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L227)_
 
 
 Resizes the image to fit the specified width/height. If crop is supplied, image will be cropped to exact dimensions.
@@ -178,7 +185,7 @@ __Arguments__
 
 <a name="crop" />
 ### crop(width, [height=width])
-_Defined at: [src/javascript/core/Image.js:249](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L249)_
+_Defined at: [src/javascript/core/Image.js:257](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L257)_
 
 
 Alias for resize(width, height, true). (see resize)
@@ -192,7 +199,7 @@ __Arguments__
 
 <a name="getAsBlob" />
 ### getAsBlob([type="image/jpeg"], [quality=90])
-_Defined at: [src/javascript/core/Image.js:274](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L274)_
+_Defined at: [src/javascript/core/Image.js:282](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L282)_
 
 
 Retrieves image in it's current state as o.Blob object. Cannot be run on empty or image in progress (throws 
@@ -207,7 +214,7 @@ __Arguments__
 
 <a name="getAsDataURL" />
 ### getAsDataURL([type="image/jpeg"], [quality=90])
-_Defined at: [src/javascript/core/Image.js:299](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L299)_
+_Defined at: [src/javascript/core/Image.js:307](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L307)_
 
 
 Retrieves image in it's current state as dataURL string. Cannot be run on empty or image in progress (throws 
@@ -222,7 +229,7 @@ __Arguments__
 
 <a name="getAsBinaryString" />
 ### getAsBinaryString([type="image/jpeg"], [quality=90])
-_Defined at: [src/javascript/core/Image.js:315](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L315)_
+_Defined at: [src/javascript/core/Image.js:323](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L323)_
 
 
 Retrieves image in it's current state as binary string. Cannot be run on empty or image in progress (throws 
@@ -237,7 +244,7 @@ __Arguments__
 
 <a name="embed" />
 ### embed(el, options)
-_Defined at: [src/javascript/core/Image.js:331](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L331)_
+_Defined at: [src/javascript/core/Image.js:339](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L339)_
 
 
 Embeds the image, or better to say, it's visual representation into the specified node. Depending on the runtime 
@@ -254,7 +261,7 @@ representation
 
 <a name="destroy" />
 ### destroy
-_Defined at: [src/javascript/core/Image.js:448](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L448)_
+_Defined at: [src/javascript/core/Image.js:461](/moxiecode/moxie/blob/master/src/javascript/core/Image.js#L461)_
 
 
 Properly destroys the image and frees resources in use. If any. Recommended way to dispose o.Image object.

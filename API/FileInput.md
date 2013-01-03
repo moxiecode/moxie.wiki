@@ -1,5 +1,5 @@
 # FileInput(options)
-_Defined at: [src/javascript/core/FileAPI.js:525](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L525)_
+_Defined at: [src/javascript/core/FileAPI.js:521](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L521)_
 
 
 Provides a convenient way to create cross-browser file-picker. Generates file selection dialog on click,
@@ -16,9 +16,9 @@ __Arguments__
 	* **[container]** _(String/DOMElement)_ DOM Element to use as acontainer for file-picker. Defaults to parentNode for options.browse_button
 	* **[required_caps]** _(Object/String)_ Set of required capabilities, that chosen runtime must support
 
-__Example__
+__Examples__
 
-```html
+```html 
 	<div id="container">
 		<a id="file-picker" href="javascript:;">Browse...</a>
 	</div>
@@ -64,7 +64,7 @@ __Example__
 
 <a name="files" />
 ### files
-_Defined at: [src/javascript/core/FileAPI.js:684](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L684)_
+_Defined at: [src/javascript/core/FileAPI.js:680](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L680)_
 
 
 Array of selected o.File objects
@@ -76,7 +76,7 @@ Array of selected o.File objects
 
 <a name="init" />
 ### init
-_Defined at: [src/javascript/core/FileAPI.js:693](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L693)_
+_Defined at: [src/javascript/core/FileAPI.js:689](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L689)_
 
 
 Initializes the file-picker, connects it to runtime and dispatches event ready when done.
@@ -85,7 +85,7 @@ Initializes the file-picker, connects it to runtime and dispatches event ready w
 
 <a name="disable" />
 ### disable([state=true])
-_Defined at: [src/javascript/core/FileAPI.js:746](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L746)_
+_Defined at: [src/javascript/core/FileAPI.js:742](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L742)_
 
 
 Disables file-picker element, so that it doesn't react to mouse clicks.
@@ -101,7 +101,7 @@ __Arguments__
 
 <a name="ready" />
 ### ready
-_Defined at: [src/javascript/core/FileAPI.js:565](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L565)_
+_Defined at: [src/javascript/core/FileAPI.js:561](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L561)_
 
 
 Dispatched when runtime is connected and file-picker is ready to be used.
@@ -110,7 +110,7 @@ Dispatched when runtime is connected and file-picker is ready to be used.
 
 <a name="change" />
 ### change
-_Defined at: [src/javascript/core/FileAPI.js:573](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L573)_
+_Defined at: [src/javascript/core/FileAPI.js:569](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L569)_
 
 
 Dispatched when selection of files in the dialog is complete.
@@ -119,7 +119,7 @@ Dispatched when selection of files in the dialog is complete.
 
 <a name="mouseenter" />
 ### mouseenter
-_Defined at: [src/javascript/core/FileAPI.js:583](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L583)_
+_Defined at: [src/javascript/core/FileAPI.js:579](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L579)_
 
 
 Dispatched when mouse cursor enters file-picker area. Can be used to style element
@@ -129,7 +129,7 @@ accordingly.
 
 <a name="mouseleave" />
 ### mouseleave
-_Defined at: [src/javascript/core/FileAPI.js:592](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L592)_
+_Defined at: [src/javascript/core/FileAPI.js:588](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L588)_
 
 
 Dispatched when mouse cursor leaves file-picker area. Can be used to style element
@@ -139,7 +139,7 @@ accordingly.
 
 <a name="mousedown" />
 ### mousedown
-_Defined at: [src/javascript/core/FileAPI.js:601](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L601)_
+_Defined at: [src/javascript/core/FileAPI.js:597](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L597)_
 
 
 Dispatched when functional mouse button is pressed on top of file-picker area.
@@ -148,7 +148,7 @@ Dispatched when functional mouse button is pressed on top of file-picker area.
 
 <a name="mouseup" />
 ### mouseup
-_Defined at: [src/javascript/core/FileAPI.js:609](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L609)_
+_Defined at: [src/javascript/core/FileAPI.js:605](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L605)_
 
 
 Dispatched when functional mouse button is released on top of file-picker area.
