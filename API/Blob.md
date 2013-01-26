@@ -1,5 +1,5 @@
 # Blob(ruid, blob)
-_Defined at: [src/javascript/core/FileAPI.js:18](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L18)_
+_Defined at: [src/javascript/file/Blob.js:21](/moxiecode/moxie/blob/master/src/javascript/file/Blob.js#L21)_
 
 
 undefined
@@ -26,7 +26,7 @@ __Arguments__
 
 <a name="uid" />
 ### uid
-_Defined at: [src/javascript/core/FileAPI.js:33](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L33)_
+_Defined at: [src/javascript/file/Blob.js:59](/moxiecode/moxie/blob/master/src/javascript/file/Blob.js#L59)_
 
 
 Unique id of the component
@@ -35,7 +35,7 @@ Unique id of the component
 
 <a name="ruid" />
 ### ruid
-_Defined at: [src/javascript/core/FileAPI.js:41](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L41)_
+_Defined at: [src/javascript/file/Blob.js:67](/moxiecode/moxie/blob/master/src/javascript/file/Blob.js#L67)_
 
 
 Unique id of the connected runtime, if falsy, then runtime will have to be initialized 
@@ -45,7 +45,7 @@ before this Blob can be used, modified or sent
 
 <a name="size" />
 ### size
-_Defined at: [src/javascript/core/FileAPI.js:50](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L50)_
+_Defined at: [src/javascript/file/Blob.js:76](/moxiecode/moxie/blob/master/src/javascript/file/Blob.js#L76)_
 
 
 Size of blob
@@ -54,7 +54,7 @@ Size of blob
 
 <a name="type" />
 ### type
-_Defined at: [src/javascript/core/FileAPI.js:59](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L59)_
+_Defined at: [src/javascript/file/Blob.js:85](/moxiecode/moxie/blob/master/src/javascript/file/Blob.js#L85)_
 
 
 Mime type of blob
@@ -66,7 +66,7 @@ Mime type of blob
 
 <a name="slice" />
 ### slice([start=0])
-_Defined at: [src/javascript/core/FileAPI.js:68](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L68)_
+_Defined at: [src/javascript/file/Blob.js:94](/moxiecode/moxie/blob/master/src/javascript/file/Blob.js#L94)_
 
 
 undefined
@@ -79,7 +79,7 @@ __Arguments__
 
 <a name="getSource" />
 ### getSource
-_Defined at: [src/javascript/core/FileAPI.js:77](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L77)_
+_Defined at: [src/javascript/file/Blob.js:105](/moxiecode/moxie/blob/master/src/javascript/file/Blob.js#L105)_
 
 
 Returns "native" blob object (as it is represented in connected runtime) or null if not found
@@ -88,7 +88,7 @@ Returns "native" blob object (as it is represented in connected runtime) or null
 
 <a name="destroy" />
 ### destroy
-_Defined at: [src/javascript/core/FileAPI.js:118](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L118)_
+_Defined at: [src/javascript/file/Blob.js:146](/moxiecode/moxie/blob/master/src/javascript/file/Blob.js#L146)_
 
 
 Destroy Blob and free any resources it was using

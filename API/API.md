@@ -1,13 +1,14 @@
 ## Table of Contents
 
+* [[Utils|Utils]]
 * [[EventTarget|EventTarget]]
 * [[Blob|Blob]]
 * [[File|File]]
-* [[FileReader|FileReader]]
+* [[FileDrop|FileDrop]]
 * [[FileInput|FileInput]]
+* [[FileReader|FileReader]]
 * [[Image|Image]]
 * [[Runtime|Runtime]]
 * [[RuntimeClient|RuntimeClient]]
-* [[Utils|Utils]]
 * [[FormData|FormData]]
 * [[XMLHttpRequest|XMLHttpRequest]]

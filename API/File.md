@@ -1,5 +1,5 @@
 # File(ruid, file)
-_Defined at: [src/javascript/core/FileAPI.js:150](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L150)_
+_Defined at: [src/javascript/file/File.js:19](/moxiecode/moxie/blob/master/src/javascript/file/File.js#L19)_
 
 
 undefined
@@ -18,7 +18,7 @@ __Arguments__
 
 <a name="name" />
 ### name
-_Defined at: [src/javascript/core/FileAPI.js:189](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L189)_
+_Defined at: [src/javascript/file/File.js:55](/moxiecode/moxie/blob/master/src/javascript/file/File.js#L55)_
 
 
 File name
@@ -27,7 +27,7 @@ File name
 
 <a name="name" />
 ### name
-_Defined at: [src/javascript/core/FileAPI.js:198](/moxiecode/moxie/blob/master/src/javascript/core/FileAPI.js#L198)_
+_Defined at: [src/javascript/file/File.js:64](/moxiecode/moxie/blob/master/src/javascript/file/File.js#L64)_
 
 
 Date of last modification
