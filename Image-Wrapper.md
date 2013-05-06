@@ -1,4 +1,4 @@
-_Plupload_ has an interesting feature - it can decrease the size of the uploaded images, by dropping their resolution and quality, and optionally stripping off the meta headers. It saves the bandwidth this way, quite noticeably. Sine _mOxie_ historically comes from _Plupload_ and in fact represents the core for _Plupload 2_ we've extracted the whole image manipulation logic from _Plupload_ and encapsulated it into a standalone image wrapper (in the text below referred as _Image_).
+_Plupload_ has an interesting feature - it can decrease the size of uploaded images, by dropping their resolution and quality, and optionally stripping off the meta headers. It saves the bandwidth this way, quite noticeably. Since _mOxie_ historically comes from _Plupload_ and in fact represents the core for _Plupload 2_ we've extracted the whole image manipulation logic from _Plupload_ and encapsulated it into a standalone image wrapper (in the text below referred as _Image_).
 
 ## Table of Contents
 * [Methods](#methods)
@@ -24,11 +24,11 @@ Loading process is asynchronous. On successful completion it will fire `load` ev
 
 _Former resize()_.
 
-Probably the most interesting method of the class. It can used to drop the size of the image, either by decreasing it's quality, resolution or by stripping meta headers. It is usually a very handy thing to do, especially when used in conjunction with upload operation.
+Probably the most interesting method of the class. It can be used to drop the size of the image, either by decreasing it's quality, resolution or by stripping meta headers. It is usually a very handy thing to do, especially when used in conjunction with upload operation.
 
-Downsize is asynchronous. When complete it fires `resize` event.
+Downsize is asynchronous. On completion it fires `resize` event.
 
-Method accepts four arguments: `width`, `height`, `crop`, `preserveHeaders`, all of which are optional - `width` and `height` default to original dimensions, `crop` is _false_ and `preserveHeaders` is _true_. Purpose of these is probably obvious, but one feature is still worth mentioning - image can be dropped in size without decreasing it's resolution. This can be achieved by invoking `downsize` without arguments (or with the last arguments set to _false_ - for even more dramatic effect) and by requesting the resulting image with noticeably less quality (see [getAsDataURL, getAsBinaryString, getAsBlob](#methods-gets)).
+Method accepts four arguments: `width`, `height`, `crop`, `preserveHeaders`, all of which are optional - `width` and `height` default to original dimensions, `crop` deafults to _false_ and `preserveHeaders` to _true_. Purpose of these is probably obvious, but one feature is still worth mentioning - image can be dropped in size without decreasing it's resolution. This can be achieved by invoking `downsize` without arguments (or with the last arguments set to _false_ - for even more dramatic effect) and by requesting the resulting image with noticeably less quality (see [getAsDataURL, getAsBinaryString, getAsBlob](#methods-gets)).
 
 <a name="methods-gets" />
 ### getAsDataURL(), getAsBinaryString(), getAsBlob()
