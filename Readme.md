@@ -21,8 +21,6 @@ XHR2 and File API pollyfills are multi-runtime, which means that they will fallb
 * [Support](#support)
 * [Contribute](#contribute)
 
-
-
 <a name="build-instructions" />
 ## Building Instructions
 
@@ -41,7 +39,9 @@ In addtion to Node.js some additional modules are required, simply change your w
 
 *Note:* currently for unknown reason, locally installed Node.js modules on Windows, may not be automatically added to the system PATH. So if `jake` commands below are not recognized you will need to add them manually:
 
-`set PATH=%PATH%;%CD%\node_modules\.bin\` 
+```
+set PATH=%PATH%;%CD%\node_modules\.bin\
+```
 
 <a name="compile-js" />
 ### Compile JavaScript
@@ -53,7 +53,9 @@ Basic JavaScript compiler can be invoked with: `jake mkjs`. It will compile all 
 But as I mentioned it doesn't have to be monolithic anymore and you can include only the parts that you require. For example basic file uploader, without progress indication support can get as small as 12kb gzipped. In order to leverage that granularity you must invoke JavaScript compiler with the list of components that you absolutely want to use and list of runtimes to fallback to. For example:
 <a name="compile-js-options" />
 
-`jake mkjs[file/FileInput,xhr/XMLHttpRequest] runtimes=html5,flash`
+```
+jake mkjs[file/FileInput,xhr/XMLHttpRequest] runtimes=html5,flash
+```
 
 This will compile JavaScript file having support for the file picker and XMLHttpRequest Level 2 pollyfill with two runtimes - HTML5 and Flash (resulting file size ?).
 
@@ -81,11 +83,15 @@ To build Flash component you will also need Flex 4.x SDK, which is freely availa
 
 **For Windows** (we assume here that SDK was extracted to `Program Files\flex_sdk_4.x`, use your own path if it was different):
 
-`set PATH=%PATH%;%PROGRAMFILES%\flex_sdk_4.x\bin`
+```
+set PATH=%PATH%;%PROGRAMFILES%\flex_sdk_4.x\bin
+```
 
 **For *nix** (replace `/opt/flex_sdk_4.x` with the path to extracted SDK)
 
-`export PATH=$PATH:/opt/flex_sdk_4.x/bin`
+```
+export PATH=$PATH:/opt/flex_sdk_4.x/bin
+```
 
 Although be **warned**, as this will set the system PATH **for current session only**, in order to set it forever, check your platform specific documentation.
 
@@ -96,7 +102,9 @@ Once you have it, you can run `jake mkswf` in your command-prompt, from mOxie di
 
 To build Silverlight component you need [.NET Framework 4](http://www.microsoft.com/en-us/download/details.aspx?id=17851) and [Silverlight 4 SDK](http://www.microsoft.com/en-us/download/details.aspx?id=7335) (and of course, as we [mentioned above](#build-instructions), a Windows PC). These are binary packages so you will not have to extract them manually, but you will still need to set the PATH to make compiler (`msbuild.exe`) available across the system. So after you install both, open your command prompt and type in something like this:
 
-`set PATH=%PATH%;%WINDIR%\Microsoft.NET\Framework\v4.x`
+```
+set PATH=%PATH%;%WINDIR%\Microsoft.NET\Framework\v4.x
+```
 
 Make sure that version suffix (v4.x) corresponds to actual .NET Framework version and physical folder where `msbuild` executable resides. Again be **warned**, that this will set the system PATH **for current session only**, in order to set it forever, check documentation specific to your platform.
 
