@@ -100,6 +100,8 @@ This setting is optional. If not specified _FileInput_ (just as any other moxie 
 <a name="files-property" />
 ### files
 
+Array of file objects that were selected from the dialog. Is repopulated after each selection. Initially is set to _null_.
+
 <a name="methods" />
 ## Methods
 
@@ -111,7 +113,7 @@ Necessity of a dedicated initialization method might be arguable, but there's no
 <a name="disable-method" />
 ### disable([state=true])
 
-Sometimes you might want to disable file picker, while visually it might be as simple as assigning some class to `browse_button` element, you need to actually call this method with _true_ as only argument to make it not clickable. Call it with `state` set to _false_ to make it clickable again.
+Sometimes you might want to disable file picker. While visually it might be as simple as assigning some class to `browse_button` element, you need to actually call this method with _true_ as only argument to make it not clickable. Call it with `state` set to _false_ to make it clickable again.
 
 <a name="refresh-method" />
 ### refresh()
