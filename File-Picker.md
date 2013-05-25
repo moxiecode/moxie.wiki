@@ -1,4 +1,4 @@
-Were possible we follow W3C specs as close as possible, but there's no spec for file picker element, so we came up with our own. Our file picker is not simply a part of upload procedure. It is more or less standalone and can also be used in conjunction with [FileReader](https://github.com/moxiecode/moxie/wiki/FileReader) component for example, in order to get hold of raw file data.
+Were possible we follow _W3C_ specs (as close as possible), but there's no spec for file picker element, so we came up with our own. Our file picker is not simply a part of upload procedure. It is more or less standalone and can also be used in conjunction with [FileReader](https://github.com/moxiecode/moxie/wiki/FileReader) component for example, in order to get hold of raw file data.
 
 ## Table of Contents
 * [Example](#example)
@@ -7,6 +7,8 @@ Were possible we follow W3C specs as close as possible, but there's no spec for 
   * [container](#container)
   * [accept](#accept)
   * [runtime_order](#runtime_order)
+* [Methods](#methods)
+  * [refresh](#refresh-method)
 * [Events](#events)
   * [ready](#ready-event)
   * [mouseenter, mouseleave, mousedown and mouseup](#mouse-events)
@@ -51,7 +53,9 @@ var fileInput = new mOxie.FileInput('file-picker');
 <a name="#container" />
 ### container
 
-By default **FileInput** will append it's own HTML structures to the immediate parent of the [browse_button](#browse_button) element. In case you'd like some other element to keep the structure, you can it as a value for `container` option. Component accepts both: ids or DOM elements.
+By default **FileInput** will append it's own HTML structures to the immediate parent of the [browse_button](#browse_button) element. In some cases this is not desired behavior, for example when `browse_button` resides in dialog, that is constantly hidden and show, or even better - destroyed and created from scratch for every popup. Third party shims, like Flash and Silverlight can hardly survive such activity. In this case you would rather want to append _File Picker_ structures to an element that resides much higher in DOM hierarchy, or even to the `document.body` directly. You can pass specific container element to use as a value for `container` option. _Component accepts both: ids or DOM elements_.
+
+One drawback to using some other element as a container for _File Picker_ structures is that you are not anymore guaranteed that `browse_button` will continue to serve as dialog trigger as you resize your page or move around some DOM elements. This happens because file picker shim doesn't move with the `browse_button`. For this reason we have a special method - [refresh](#refresh-method). You can use it whenever you need to manually update shim's position and size.
 
 <a name="accept" />
 ### accept
@@ -77,12 +81,20 @@ Or a comma-delimited string of MIME types:
 	...
 ```
 
-Check [this entry](https://github.com/moxiecode/plupload/wiki/Frequently-Asked-Questions#wiki-cannot-select-file-format) from Plupload FAQ as well.
+Check [this entry](https://github.com/moxiecode/plupload/wiki/Frequently-Asked-Questions#wiki-cannot-select-file-format) from Plupload _FAQ_ as well.
 
 <a name="runtime_order" />
 ### runtime_order
 
 This setting is optional. If not specified _FileInput_ (just as any other moxie component) will use default order: `html5,flash,silverlight,html4` - `html5` will be tried first and then - `flash`, etc, until functional runtime is found. Setting is useful if you want to alter the order or omit some runtimes completely.
+
+<a name="methods" />
+## Methods
+
+<a name="refresh-method" />
+### refresh()
+
+
 
 <a name="events" />
 ## Events
