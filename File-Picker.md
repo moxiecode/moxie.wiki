@@ -11,7 +11,7 @@ Were possible we follow _W3C_ specs (as close as possible), but there's no spec 
   * [files](#files-property)
 * [Methods](#methods)
   * [init()](#init-method)
-  * [disable()](#disable-method)
+  * [disable([state=true])](#disable-method)
   * [refresh()](#refresh-method)
 * [Events](#events)
   * [ready](#ready-event)
