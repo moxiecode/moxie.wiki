@@ -1,39 +1,31 @@
-<a name="RuntimeClient" />
-### RuntimeClient
-_Defined at: [src/javascript/runtime/RuntimeClient.js:19](/moxiecode/moxie/blob/master/src/javascript/runtime/RuntimeClient.js#L19)_
+## Table of Contents
+* [Constructor](#RuntimeClient-method)
+* [Methods](#methods)
+	* [connectRuntime(options)](#connectRuntime-method)
+	* [getRuntime()](#getRuntime-method)
+	* [disconnectRuntime()](#disconnectRuntime-method)
 
-
-Set of methods and properties, required by a component to acquire ability to connect to a runtime
-
----------------------------------------
-
+<a name="methods" />
 ## Methods
 
-* [connectRuntime](#connectRuntime)
-* [disconnectRuntime](#disconnectRuntime)
+<a name="connectRuntime-method" />
+### [connectRuntime(options)](/moxiecode/moxie/blob/master/src/javascript/runtime/RuntimeClient.js#L25 "Defined at: src/javascript/runtime/RuntimeClient.js:25")
 
-## Methods
-
-<a name="connectRuntime" />
-### connectRuntime(options)
-_Defined at: [src/javascript/runtime/RuntimeClient.js:28](/moxiecode/moxie/blob/master/src/javascript/runtime/RuntimeClient.js#L28)_
-
-
-Connects to the runtime specified by the options. Will either connect to existing runtime or create a new one
+Connects to the runtime specified by the options. Will either connect to existing runtime or create a new one.
+Increments number of clients connected to the specified runtime.
 
 __Arguments__
+* **options** `Mixed`  
+Can be a runtme uid or a set of key-value pairs defining requirements and pre-requisites
 
-* **options** _(Mixed)_ Can be a runtme uid or a set of key-value pairs defining requirements and pre-requisites
+<a name="getRuntime-method" />
+### [getRuntime()](/moxiecode/moxie/blob/master/src/javascript/runtime/RuntimeClient.js#L105 "Defined at: src/javascript/runtime/RuntimeClient.js:105")
 
----------------------------------------
+Returns the runtime to which the client is currently connected.
 
-<a name="disconnectRuntime" />
-### disconnectRuntime
-_Defined at: [src/javascript/runtime/RuntimeClient.js:114](/moxiecode/moxie/blob/master/src/javascript/runtime/RuntimeClient.js#L114)_
+<a name="disconnectRuntime-method" />
+### [disconnectRuntime()](/moxiecode/moxie/blob/master/src/javascript/runtime/RuntimeClient.js#L115 "Defined at: src/javascript/runtime/RuntimeClient.js:115")
 
-
-Disconnect from the runtime
-
----------------------------------------
+Disconnects from the runtime. Decrements number of clients connected to the specified runtime.
 
 

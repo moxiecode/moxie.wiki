@@ -1,98 +1,72 @@
-# Blob(ruid, blob)
-_Defined at: [src/javascript/file/Blob.js:21](/moxiecode/moxie/blob/master/src/javascript/file/Blob.js#L21)_
+## Table of Contents
+* [Constructor](#Blob-method)
+* [Properties](#properties)
+	* [uid](#uid-property)
+	* [ruid](#ruid-property)
+	* [size](#size-property)
+	* [type](#type-property)
+* [Methods](#methods)
+	* [slice([start=0])](#slice-method)
+	* [getSource()](#getSource-method)
+	* [destroy()](#destroy-method)
+
+## Constructor
+<a name="Blob-method" />
+### [Blob(ruid, blob)](/moxiecode/moxie/blob/master/src/javascript/file/Blob.js#L19 "Defined at: src/javascript/file/Blob.js:19")
 
 
-undefined
 
 __Arguments__
+* **ruid** `String`  
+Unique id of the runtime, to which this blob belongs to
+* **blob** `Object`  
+Object "Native" blob object, as it is represented in the runtime
 
-* **ruid** _(String)_ Unique id of the runtime, to which this blob belongs to
-* **blob** _(Object)_ Object "Native" blob object, as it is represented in the runtime
-
+<a name="properties" />
 ## Properties
 
-* [uid](#uid)
-* [ruid](#ruid)
-* [size](#size)
-* [type](#type)
-
-## Methods
-
-* [slice](#slice)
-* [getSource](#getSource)
-* [destroy](#destroy)
-
-## Properties
-
-<a name="uid" />
-### uid
-_Defined at: [src/javascript/file/Blob.js:59](/moxiecode/moxie/blob/master/src/javascript/file/Blob.js#L59)_
-
+<a name="uid-property" />
+### [uid](/moxiecode/moxie/blob/master/src/javascript/file/Blob.js#L56 "Defined at: src/javascript/file/Blob.js:56")
 
 Unique id of the component
 
----------------------------------------
-
-<a name="ruid" />
-### ruid
-_Defined at: [src/javascript/file/Blob.js:67](/moxiecode/moxie/blob/master/src/javascript/file/Blob.js#L67)_
-
+<a name="ruid-property" />
+### [ruid](/moxiecode/moxie/blob/master/src/javascript/file/Blob.js#L64 "Defined at: src/javascript/file/Blob.js:64")
 
 Unique id of the connected runtime, if falsy, then runtime will have to be initialized 
 before this Blob can be used, modified or sent
 
----------------------------------------
-
-<a name="size" />
-### size
-_Defined at: [src/javascript/file/Blob.js:76](/moxiecode/moxie/blob/master/src/javascript/file/Blob.js#L76)_
-
+<a name="size-property" />
+### [size](/moxiecode/moxie/blob/master/src/javascript/file/Blob.js#L73 "Defined at: src/javascript/file/Blob.js:73")
 
 Size of blob
 
----------------------------------------
-
-<a name="type" />
-### type
-_Defined at: [src/javascript/file/Blob.js:85](/moxiecode/moxie/blob/master/src/javascript/file/Blob.js#L85)_
-
+<a name="type-property" />
+### [type](/moxiecode/moxie/blob/master/src/javascript/file/Blob.js#L82 "Defined at: src/javascript/file/Blob.js:82")
 
 Mime type of blob
 
----------------------------------------
 
-
+<a name="methods" />
 ## Methods
 
-<a name="slice" />
-### slice([start=0])
-_Defined at: [src/javascript/file/Blob.js:94](/moxiecode/moxie/blob/master/src/javascript/file/Blob.js#L94)_
+<a name="slice-method" />
+### [slice([start=0])](/moxiecode/moxie/blob/master/src/javascript/file/Blob.js#L91 "Defined at: src/javascript/file/Blob.js:91")
 
 
-undefined
 
 __Arguments__
+* **[start=0]** `Number`  
 
-* **[start=0]** _(Number)_ 
 
----------------------------------------
-
-<a name="getSource" />
-### getSource
-_Defined at: [src/javascript/file/Blob.js:105](/moxiecode/moxie/blob/master/src/javascript/file/Blob.js#L105)_
-
+<a name="getSource-method" />
+### [getSource()](/moxiecode/moxie/blob/master/src/javascript/file/Blob.js#L102 "Defined at: src/javascript/file/Blob.js:102")
 
 Returns "native" blob object (as it is represented in connected runtime) or null if not found
 
----------------------------------------
-
-<a name="destroy" />
-### destroy
-_Defined at: [src/javascript/file/Blob.js:146](/moxiecode/moxie/blob/master/src/javascript/file/Blob.js#L146)_
-
+<a name="destroy-method" />
+### [destroy()](/moxiecode/moxie/blob/master/src/javascript/file/Blob.js#L154 "Defined at: src/javascript/file/Blob.js:154")
 
 Destroy Blob and free any resources it was using
-
----------------------------------------
 
 

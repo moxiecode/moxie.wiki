@@ -1,86 +1,63 @@
-<a name="Utils" />
-### Utils
-_Defined at: [undefined:undefined](/moxiecode/moxie/blob/master/undefined#Lundefined)_
+## Table of Contents
+* [Constructor](#Utils-method)
+* [Methods](#methods)
+	* [typeOf(o)](#typeOf-method)
+	* [extend(target, [obj])](#extend-method)
+	* [each(obj, callback)](#each-method)
+	* [isEmptyObj(o)](#isEmptyObj-method)
+	* [inSeries(queue, cb)](#inSeries-method)
+	* [inArray(needle, array)](#inArray-method)
+	* [toArray(obj)](#toArray-method)
+	* [guid(prefix)](#guid-method)
+	* [trim(str)](#trim-method)
+	* [parseSizeStr(size)](#parseSizeStr-method)
 
-
-undefined
-
----------------------------------------
-
+<a name="methods" />
 ## Methods
 
-* [typeOf](#typeOf)
-* [extend](#extend)
-* [each](#each)
-* [isEmptyObj](#isEmptyObj)
-* [inSeries](#inSeries)
-* [inArray](#inArray)
-* [toArray](#toArray)
-* [guid](#guid)
-* [trim](#trim)
-* [parseSizeStr](#parseSizeStr)
-
-## Methods
-
-<a name="typeOf" />
-### typeOf(o)
-_Defined at: [src/javascript/core/utils/Basic.js:16](/moxiecode/moxie/blob/master/src/javascript/core/utils/Basic.js#L16)_
-
+<a name="typeOf-method" />
+### [typeOf(o)](/moxiecode/moxie/blob/master/src/javascript/core/utils/Basic.js#L12 "Defined at: src/javascript/core/utils/Basic.js:12")
 
 Gets the true type of the built-in object (better version of typeof).
 
 __Arguments__
+* **o** `Object`  
+Object to check.
 
-* **o** _(Object)_ Object to check.
-
----------------------------------------
-
-<a name="extend" />
-### extend(target, [obj])
-_Defined at: [src/javascript/core/utils/Basic.js:40](/moxiecode/moxie/blob/master/src/javascript/core/utils/Basic.js#L40)_
-
+<a name="extend-method" />
+### [extend(target, [obj])](/moxiecode/moxie/blob/master/src/javascript/core/utils/Basic.js#L37 "Defined at: src/javascript/core/utils/Basic.js:37")
 
 Extends the specified object with another object.
 
 __Arguments__
+* **target** `Object`  
+Object to extend.
+* **[obj]** `Object`  
+Multiple objects to extend with.
 
-* **target** _(Object)_ Object to extend.
-* **[obj]** _(Object)_ Multiple objects to extend with.
-
----------------------------------------
-
-<a name="each" />
-### each(obj, callback)
-_Defined at: [src/javascript/core/utils/Basic.js:66](/moxiecode/moxie/blob/master/src/javascript/core/utils/Basic.js#L66)_
-
+<a name="each-method" />
+### [each(obj, callback)](/moxiecode/moxie/blob/master/src/javascript/core/utils/Basic.js#L65 "Defined at: src/javascript/core/utils/Basic.js:65")
 
 Executes the callback function for each item in array/object. If you return false in the
 callback it will break the loop.
 
 __Arguments__
+* **obj** `Object`  
+Object to iterate.
+* **callback** `Function`  
+Callback function to execute for each item.
 
-* **obj** _(Object)_ Object to iterate.
-* **callback** _(Function)_ Callback function to execute for each item.
-
----------------------------------------
-
-<a name="isEmptyObj" />
-### isEmptyObj(o)
-_Defined at: [src/javascript/core/utils/Basic.js:105](/moxiecode/moxie/blob/master/src/javascript/core/utils/Basic.js#L105)_
-
+<a name="isEmptyObj-method" />
+### [isEmptyObj(o)](/moxiecode/moxie/blob/master/src/javascript/core/utils/Basic.js#L104 "Defined at: src/javascript/core/utils/Basic.js:104")
 
 Checks if object is empty.
 
 __Arguments__
+* **o** `Object`  
+Object to check.
 
-* **o** _(Object)_ Object to check.
-
----------------------------------------
-
-<a name="inSeries" />
-### inSeries(queue, cb)
-_Defined at: [src/javascript/core/utils/Basic.js:125](/moxiecode/moxie/blob/master/src/javascript/core/utils/Basic.js#L125)_
-
+<a name="inSeries-method" />
+### [inSeries(queue, cb)](/moxiecode/moxie/blob/master/src/javascript/core/utils/Basic.js#L126 "Defined at: src/javascript/core/utils/Basic.js:126")
 
 Recieve an array of functions (usually async) to call in sequence, each  function
 receives a callback as first argument that it should call, when it completes. Finally,
@@ -89,43 +66,33 @@ callback as a first argument will interrupt the sequence and invoke main callbac
 immediately.
 
 __Arguments__
+* **queue** `Array`  
+Array of functions to call in sequence
+* **cb** `Function`  
+Main callback that is called in the end, or in case of erro
 
-* **queue** _(Array)_ Array of functions to call in sequence
-* **cb** _(Function)_ Main callback that is called in the end, or in case of erro
-
----------------------------------------
-
-<a name="inArray" />
-### inArray(needle, array)
-_Defined at: [src/javascript/core/utils/Basic.js:159](/moxiecode/moxie/blob/master/src/javascript/core/utils/Basic.js#L159)_
-
+<a name="inArray-method" />
+### [inArray(needle, array)](/moxiecode/moxie/blob/master/src/javascript/core/utils/Basic.js#L161 "Defined at: src/javascript/core/utils/Basic.js:161")
 
 Find an element in array and return it's index if present, otherwise return -1.
 
 __Arguments__
+* **needle** `Mixed`  
+Element to find
+* **array** `Array`  
 
-* **needle** _(Mixed)_ Element to find
-* **array** _(Array)_ 
 
----------------------------------------
-
-<a name="toArray" />
-### toArray(obj)
-_Defined at: [src/javascript/core/utils/Basic.js:183](/moxiecode/moxie/blob/master/src/javascript/core/utils/Basic.js#L183)_
-
+<a name="toArray-method" />
+### [toArray(obj)](/moxiecode/moxie/blob/master/src/javascript/core/utils/Basic.js#L215 "Defined at: src/javascript/core/utils/Basic.js:215")
 
 Forces anything into an array.
 
 __Arguments__
+* **obj** `Object`  
+Object with length field.
 
-* **obj** _(Object)_ Object with length field.
-
----------------------------------------
-
-<a name="guid" />
-### guid(prefix)
-_Defined at: [src/javascript/core/utils/Basic.js:202](/moxiecode/moxie/blob/master/src/javascript/core/utils/Basic.js#L202)_
-
+<a name="guid-method" />
+### [guid(prefix)](/moxiecode/moxie/blob/master/src/javascript/core/utils/Basic.js#L234 "Defined at: src/javascript/core/utils/Basic.js:234")
 
 Generates an unique ID. This is 99.99% unique since it takes the current time and 5 random numbers.
 The only way a user would be able to get the same ID is if the two persons at the same exact milisecond manages
@@ -133,35 +100,25 @@ to get 5 the same random numbers between 0-65535 it also uses a counter so each 
 It's more probable for the earth to be hit with an ansteriod. Y
 
 __Arguments__
+* **prefix** `String`  
+to prepend (by default 'o' will be prepended).
 
-* **prefix** _(String)_ to prepend (by default 'o' will be prepended).
-
----------------------------------------
-
-<a name="trim" />
-### trim(str)
-_Defined at: [src/javascript/core/utils/Basic.js:229](/moxiecode/moxie/blob/master/src/javascript/core/utils/Basic.js#L229)_
-
+<a name="trim-method" />
+### [trim(str)](/moxiecode/moxie/blob/master/src/javascript/core/utils/Basic.js#L261 "Defined at: src/javascript/core/utils/Basic.js:261")
 
 Trims white spaces around the string
 
 __Arguments__
+* **str** `String`  
 
-* **str** _(String)_ 
 
----------------------------------------
-
-<a name="parseSizeStr" />
-### parseSizeStr(size)
-_Defined at: [src/javascript/core/utils/Basic.js:245](/moxiecode/moxie/blob/master/src/javascript/core/utils/Basic.js#L245)_
-
+<a name="parseSizeStr-method" />
+### [parseSizeStr(size)](/moxiecode/moxie/blob/master/src/javascript/core/utils/Basic.js#L277 "Defined at: src/javascript/core/utils/Basic.js:277")
 
 Parses the specified size string into a byte value. For example 10kb becomes 10240.
 
 __Arguments__
-
-* **size** _(String/Number)_ String to parse or number to just pass through.
-
----------------------------------------
+* **size** `String/Number`  
+String to parse or number to just pass through.
 
 

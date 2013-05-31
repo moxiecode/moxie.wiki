@@ -1,21 +1,33 @@
-# FileDrop(options)
-_Defined at: [src/javascript/file/FileDrop.js:24](/moxiecode/moxie/blob/master/src/javascript/file/FileDrop.js#L24)_
+## Table of Contents
+* [Constructor](#FileDrop-method)
+* [Events](#events)
+	* [ready](#ready-event)
+	* [dragenter](#dragenter-event)
+	* [dragleave](#dragleave-event)
+	* [drop](#drop-event)
+	* [error](#error-event)
 
+## Constructor
+<a name="FileDrop-method" />
+### [FileDrop(options)](/moxiecode/moxie/blob/master/src/javascript/file/FileDrop.js#L21 "Defined at: src/javascript/file/FileDrop.js:21")
 
 Turn arbitrary DOM element to a drop zone accepting files. Converts selected files to mOxie.File objects, to be used 
 in conjunction with _mOxie.Image_, preloaded in memory with _mOxie.FileReader_ or uploaded to a server through 
 _mOxie.XMLHttpRequest_.
 
 __Arguments__
+* **options** `Object|String`  
+If options has typeof string, argument is considered as options.drop_zone
+	* **drop_zone** `String|DOMElement`  
+	DOM Element to turn into a drop zone
+	* **[accept]** `Array`  
+	Array of mime types to accept. By default accepts all
+	* **[required_caps]** `Object|String`  
+	Set of required capabilities, that chosen runtime must support
 
-* **options** _(Object/String)_ If options has typeof string, argument is considered as options.drop_zone
-	* **drop_zone** _(String/DOMElement)_ DOM Element to turn into a drop zone
-	* **[accept]** _(Array)_ Array of mime types to accept. By default accepts all
-	* **[required_caps]** _(Object/String)_ Set of required capabilities, that chosen runtime must support
+__Example__
+	```html
 
-__Examples__
-
-```html
 	<div id="drop_zone">
 		Drop files here
 	</div>
@@ -33,61 +45,34 @@ __Examples__
 
 		fileDrop.init();
 	</script>
-```
+	```
 
+
+<a name="events" />
 ## Events
-
-* [ready](#ready)
-* [dragenter](#dragenter)
-* [dragleave](#dragleave)
-* [drop](#drop)
-* [error](#error)
-
-## Events
-
-<a name="ready" />
+<a name="ready-event" />
 ### ready
-_Defined at: [src/javascript/file/FileDrop.js:58](/moxiecode/moxie/blob/master/src/javascript/file/FileDrop.js#L58)_
-
 
 Dispatched when runtime is connected and drop zone is ready to accept files.
 
----------------------------------------
-
-<a name="dragenter" />
+<a name="dragenter-event" />
 ### dragenter
-_Defined at: [src/javascript/file/FileDrop.js:66](/moxiecode/moxie/blob/master/src/javascript/file/FileDrop.js#L66)_
-
 
 Dispatched when dragging cursor enters the drop zone.
 
----------------------------------------
-
-<a name="dragleave" />
+<a name="dragleave-event" />
 ### dragleave
-_Defined at: [src/javascript/file/FileDrop.js:74](/moxiecode/moxie/blob/master/src/javascript/file/FileDrop.js#L74)_
-
 
 Dispatched when dragging cursor leaves the drop zone.
 
----------------------------------------
-
-<a name="drop" />
+<a name="drop-event" />
 ### drop
-_Defined at: [src/javascript/file/FileDrop.js:82](/moxiecode/moxie/blob/master/src/javascript/file/FileDrop.js#L82)_
-
 
 Dispatched when file is dropped onto the drop zone.
 
----------------------------------------
-
-<a name="error" />
+<a name="error-event" />
 ### error
-_Defined at: [src/javascript/file/FileDrop.js:90](/moxiecode/moxie/blob/master/src/javascript/file/FileDrop.js#L90)_
-
 
 Dispatched if error occurs.
-
----------------------------------------
 
 

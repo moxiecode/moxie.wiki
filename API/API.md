@@ -1,5 +1,4 @@
 ## Table of Contents
-
 * [[Utils|Utils]]
 * [[EventTarget|EventTarget]]
 * [[Blob|Blob]]

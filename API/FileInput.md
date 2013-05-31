@@ -1,24 +1,50 @@
-# FileInput(options)
-_Defined at: [src/javascript/file/FileInput.js:24](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L24)_
+## Table of Contents
+* [Constructor](#FileInput-method)
+* [Properties](#properties)
+	* [files](#files-property)
+* [Methods](#methods)
+	* [init()](#init-method)
+	* [disable([state=true])](#disable-method)
+	* [refresh()](#refresh-method)
+* [Events](#events)
+	* [ready](#ready-event)
+	* [refresh](#refresh-event)
+	* [change](#change-event)
+	* [mouseenter](#mouseenter-event)
+	* [mouseleave](#mouseleave-event)
+	* [mousedown](#mousedown-event)
+	* [mouseup](#mouseup-event)
 
+## Constructor
+<a name="FileInput-method" />
+### [FileInput(options)](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L21 "Defined at: src/javascript/file/FileInput.js:21")
 
 Provides a convenient way to create cross-browser file-picker. Generates file selection dialog on click,
-converts selected files to mOxie.File objects, to be used in conjunction with _mOxie.Image_, preloaded in memory
-with _mOxie.FileReader_ or uploaded to a server through _mOxie.XMLHttpRequest_.
+converts selected files to _File_ objects, to be used in conjunction with _Image_, preloaded in memory
+with _FileReader_ or uploaded to a server through _XMLHttpRequest_.
 
 __Arguments__
+* **options** `Object|String|DOMElement`  
+If options is string or node, argument is considered as _browse\_button_.
+	* **browse_button** `String|DOMElement`  
+	DOM Element to turn into file picker.
+	* **[accept]** `Array`  
+	Array of mime types to accept. By default accepts all.
+	* **[file='file']** `String`  
+	Name of the file field (not the filename).
+	* **[multiple=false]** `Boolean`  
+	Enable selection of multiple files.
+	* **[directory=false]** `Boolean`  
+	Turn file input into the folder input (cannot be both at the same time).
+	* **[container]** `String|DOMElement`  
+	DOM Element to use as a container for file-picker. Defaults to parentNode 
+	for _browse\_button_.
+	* **[required_caps]** `Object|String`  
+	Set of required capabilities, that chosen runtime must support.
 
-* **options** _(Object/String)_ If options has typeof string, argument is considered as options.browse_button
-	* **browse_button** _(String/DOMElement)_ DOM Element to turn into file picker
-	* **[accept]** _(Array)_ Array of mime types to accept. By default accepts all
-	* **[file='file']** _(String)_ Name of the file field (not the filename)
-	* **[multiple=false]** _(Boolean)_ Enable selection of multiple files
-	* **[container]** _(String/DOMElement)_ DOM Element to use as acontainer for file-picker. Defaults to parentNode for options.browse_button
-	* **[required_caps]** _(Object/String)_ Set of required capabilities, that chosen runtime must support
+__Example__
+	```html
 
-__Examples__
-
-```html
 	<div id="container">
 		<a id="file-picker" href="javascript:;">Browse...</a>
 	</div>
@@ -26,7 +52,7 @@ __Examples__
 	<script>
 		var fileInput = new mOxie.FileInput({
 			browse_button: 'file-picker', // or document.getElementById('file-picker')
-			container: 'container'
+			container: 'container',
 			accept: [
 				{title: "Image files", extensions: "jpg,gif,png"} // accept only images
 			],
@@ -40,119 +66,79 @@ __Examples__
 
 		fileInput.init(); // initialize
 	</script>
-```
+	```
 
+
+<a name="properties" />
 ## Properties
 
-* [files](#files)
-
-## Methods
-
-* [init](#init)
-* [disable](#disable)
-
-## Events
-
-* [ready](#ready)
-* [change](#change)
-* [mouseenter](#mouseenter)
-* [mouseleave](#mouseleave)
-* [mousedown](#mousedown)
-* [mouseup](#mouseup)
-
-## Properties
-
-<a name="files" />
-### files
-_Defined at: [src/javascript/file/FileInput.js:189](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L189)_
-
+<a name="files-property" />
+### [files](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L196 "Defined at: src/javascript/file/FileInput.js:196")
 
 Array of selected mOxie.File objects
 
----------------------------------------
 
-
+<a name="methods" />
 ## Methods
 
-<a name="init" />
-### init
-_Defined at: [src/javascript/file/FileInput.js:198](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L198)_
-
+<a name="init-method" />
+### [init()](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L205 "Defined at: src/javascript/file/FileInput.js:205")
 
 Initializes the file-picker, connects it to runtime and dispatches event ready when done.
 
----------------------------------------
-
-<a name="disable" />
-### disable([state=true])
-_Defined at: [src/javascript/file/FileInput.js:249](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L249)_
-
+<a name="disable-method" />
+### [disable([state=true])](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L260 "Defined at: src/javascript/file/FileInput.js:260")
 
 Disables file-picker element, so that it doesn't react to mouse clicks.
 
 __Arguments__
+* **[state=true]** `Boolean`  
+Disable component if - true, enable if - false
 
-* **[state=true]** _(Boolean)_ Disable component if - true, enable if - false
+<a name="refresh-method" />
+### [refresh()](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L274 "Defined at: src/javascript/file/FileInput.js:274")
 
----------------------------------------
+Reposition and resize dialog trigger to match the position and size of browse_button element.
 
 
+<a name="events" />
 ## Events
-
-<a name="ready" />
+<a name="ready-event" />
 ### ready
-_Defined at: [src/javascript/file/FileInput.js:65](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L65)_
-
 
 Dispatched when runtime is connected and file-picker is ready to be used.
 
----------------------------------------
+<a name="refresh-event" />
+### refresh
 
-<a name="change" />
+Dispatched right after [ready](#event_ready) event, and whenever [refresh()](#method_refresh) is invoked. 
+Check [corresponding documentation entry](#method_refresh) for more info.
+
+<a name="change-event" />
 ### change
-_Defined at: [src/javascript/file/FileInput.js:73](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L73)_
-
 
 Dispatched when selection of files in the dialog is complete.
 
----------------------------------------
-
-<a name="mouseenter" />
+<a name="mouseenter-event" />
 ### mouseenter
-_Defined at: [src/javascript/file/FileInput.js:83](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L83)_
-
 
 Dispatched when mouse cursor enters file-picker area. Can be used to style element
 accordingly.
 
----------------------------------------
-
-<a name="mouseleave" />
+<a name="mouseleave-event" />
 ### mouseleave
-_Defined at: [src/javascript/file/FileInput.js:92](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L92)_
-
 
 Dispatched when mouse cursor leaves file-picker area. Can be used to style element
 accordingly.
 
----------------------------------------
-
-<a name="mousedown" />
+<a name="mousedown-event" />
 ### mousedown
-_Defined at: [src/javascript/file/FileInput.js:101](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L101)_
-
 
 Dispatched when functional mouse button is pressed on top of file-picker area.
 
----------------------------------------
-
-<a name="mouseup" />
+<a name="mouseup-event" />
 ### mouseup
-_Defined at: [src/javascript/file/FileInput.js:109](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L109)_
-
 
 Dispatched when functional mouse button is released on top of file-picker area.
-
----------------------------------------
 
 

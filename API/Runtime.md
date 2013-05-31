@@ -1,182 +1,133 @@
-<a name="Runtime" />
-### Runtime
-_Defined at: [src/javascript/runtime/Runtime.js:21](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L21)_
+## Table of Contents
+* [Constructor](#Runtime-method)
+* [Properties](#properties)
+	* [initialized](#initialized-property)
+	* [uid](#uid-property)
+	* [type](#type-property)
+	* [shimid](#shimid-property)
+	* [clients](#clients-property)
+	* [options](#options-property)
+	* [order](#order-property)
+* [Methods](#methods)
+	* [can(cap, [value], [refCaps])](#can-method)
+	* [getMode()](#getMode-method)
+	* [getShimContainer()](#getShimContainer-method)
+	* [getShim()](#getShim-method)
+	* [destroy()](#destroy-method)
+	* [addConstructor(type, construct)](#addConstructor-method)
+	* [getInfo(uid)](#getInfo-method)
+* [Events](#events)
+	* [Init](#Init-event)
+	* [Error](#Error-event)
 
-
-Common set of methods and properties for every runtime instance
-
----------------------------------------
-
+<a name="properties" />
 ## Properties
 
-* [initialized](#initialized)
-* [uid](#uid)
-* [type](#type)
-* [shimid](#shimid)
-* [options](#options)
-* [order](#order)
-* [caps](#caps)
-
-## Methods
-
-* [can](#can)
-* [getShimContainer](#getShimContainer)
-* [getShim](#getShim)
-* [destroy](#destroy)
-* [addConstructor](#addConstructor)
-* [getInfo](#getInfo)
-
-## Events
-
-* [Init](#Init)
-
-## Properties
-
-<a name="initialized" />
-### initialized
-_Defined at: [src/javascript/runtime/Runtime.js:40](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L40)_
-
+<a name="initialized-property" />
+### [initialized](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L192 "Defined at: src/javascript/runtime/Runtime.js:192")
 
 Specifies whether runtime instance was initialized or not
 
----------------------------------------
-
-<a name="uid" />
-### uid
-_Defined at: [src/javascript/runtime/Runtime.js:49](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L49)_
-
+<a name="uid-property" />
+### [uid](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L201 "Defined at: src/javascript/runtime/Runtime.js:201")
 
 Unique ID of the runtime
 
----------------------------------------
-
-<a name="type" />
-### type
-_Defined at: [src/javascript/runtime/Runtime.js:57](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L57)_
-
+<a name="type-property" />
+### [type](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L209 "Defined at: src/javascript/runtime/Runtime.js:209")
 
 Runtime type (e.g. flash, html5, etc)
 
----------------------------------------
-
-<a name="shimid" />
-### shimid
-_Defined at: [src/javascript/runtime/Runtime.js:65](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L65)_
-
+<a name="shimid-property" />
+### [shimid](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L217 "Defined at: src/javascript/runtime/Runtime.js:217")
 
 id of the DOM container for the runtime (if available)
 
----------------------------------------
+<a name="clients-property" />
+### [clients](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L225 "Defined at: src/javascript/runtime/Runtime.js:225")
 
-<a name="options" />
-### options
-_Defined at: [src/javascript/runtime/Runtime.js:73](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L73)_
+Number of connected clients. If equal to zero, runtime can be destroyed
 
+<a name="options-property" />
+### [options](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L233 "Defined at: src/javascript/runtime/Runtime.js:233")
 
 Runtime initialization options
 
----------------------------------------
-
-<a name="order" />
-### order
-_Defined at: [src/javascript/runtime/Runtime.js:254](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L254)_
-
+<a name="order-property" />
+### [order](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L395 "Defined at: src/javascript/runtime/Runtime.js:395")
 
 Default order to try different runtime types
 
----------------------------------------
 
-<a name="caps" />
-### caps
-_Defined at: [src/javascript/runtime/Runtime.js:263](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L263)_
-
-
-Default set of capabilities, which can be redifined later by specific runtime
-
----------------------------------------
-
-
+<a name="methods" />
 ## Methods
 
-<a name="can" />
-### can(cap, [value])
-_Defined at: [src/javascript/runtime/Runtime.js:81](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L81)_
-
+<a name="can-method" />
+### [can(cap, [value], [refCaps])](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L241 "Defined at: src/javascript/runtime/Runtime.js:241")
 
 Checks if the runtime has specific capability
 
 __Arguments__
+* **cap** `String`  
+Name of capability to check
+* **[value]** `Mixed`  
+If passed, capability should somehow correlate to the value
+* **[refCaps]** `Object`  
+Set of capabilities to check the specified cap against (defaults to internal set)
 
-* **cap** _(String)_ Name of capability to check
-* **[value]** _(Mixed)_ If passed, capability should somehow correlate to the value
+<a name="getMode-method" />
+### [getMode()](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L284 "Defined at: src/javascript/runtime/Runtime.js:284")
 
----------------------------------------
+Runtime (not native one) may operate in browser or client mode.
 
-<a name="getShimContainer" />
-### getShimContainer
-_Defined at: [src/javascript/runtime/Runtime.js:93](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L93)_
-
+<a name="getShimContainer-method" />
+### [getShimContainer()](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L295 "Defined at: src/javascript/runtime/Runtime.js:295")
 
 Returns container for the runtime as DOM element
 
----------------------------------------
-
-<a name="getShim" />
-### getShim
-_Defined at: [src/javascript/runtime/Runtime.js:127](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L127)_
-
+<a name="getShim-method" />
+### [getShim()](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L329 "Defined at: src/javascript/runtime/Runtime.js:329")
 
 Returns runtime as DOM element (if appropriate)
 
----------------------------------------
-
-<a name="destroy" />
-### destroy
-_Defined at: [src/javascript/runtime/Runtime.js:168](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L168)_
-
+<a name="destroy-method" />
+### [destroy()](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L370 "Defined at: src/javascript/runtime/Runtime.js:370")
 
 Destroys the runtime (removes all events and deletes DOM structures)
 
----------------------------------------
-
-<a name="addConstructor" />
-### addConstructor(type, construct)
-_Defined at: [src/javascript/runtime/Runtime.js:215](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L215)_
-
+<a name="addConstructor-method" />
+### [addConstructor(type, construct)](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L419 "Defined at: src/javascript/runtime/Runtime.js:419")
 
 Register constructor for the Runtime of new (or perhaps modified) type
 
 __Arguments__
+* **type** `String`  
+Runtime type (e.g. flash, html5, etc)
+* **construct** `Function`  
+Constructor for the Runtime type
 
-* **type** _(String)_ Runtime type (e.g. flash, html5, etc)
-* **construct** _(Function)_ Constructor function for the Runtime
-
----------------------------------------
-
-<a name="getInfo" />
-### getInfo(uid)
-_Defined at: [src/javascript/runtime/Runtime.js:232](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L232)_
-
+<a name="getInfo-method" />
+### [getInfo(uid)](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L446 "Defined at: src/javascript/runtime/Runtime.js:446")
 
 Get info about the runtime (uid, type, capabilities)
 
 __Arguments__
-
-* **uid** _(String)_ Unique identifier of the runtime
-
----------------------------------------
+* **uid** `String`  
+Unique identifier of the runtime
 
 
+<a name="events" />
 ## Events
-
-<a name="Init" />
+<a name="Init-event" />
 ### Init
-_Defined at: [src/javascript/runtime/Runtime.js:27](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L27)_
-
 
 Dispatched when runtime is initialized and ready.
-Triggers RuntimeInit on a connected component.
+Results in RuntimeInit on a connected component.
 
----------------------------------------
+<a name="Error-event" />
+### Error
+
+Dispatched when runtime fails to initialize.
+Results in RuntimeError on a connected component.
 
 

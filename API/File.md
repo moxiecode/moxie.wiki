@@ -1,37 +1,32 @@
-# File(ruid, file)
-_Defined at: [src/javascript/file/File.js:19](/moxiecode/moxie/blob/master/src/javascript/file/File.js#L19)_
+## Table of Contents
+* [Constructor](#File-method)
+* [Properties](#properties)
+	* [name](#name-property)
+	* [name](#name-property)
+
+## Constructor
+<a name="File-method" />
+### [File(ruid, file)](/moxiecode/moxie/blob/master/src/javascript/file/File.js#L16 "Defined at: src/javascript/file/File.js:16")
 
 
-undefined
 
 __Arguments__
+* **ruid** `String`  
+Unique id of the runtime, to which this blob belongs to
+* **file** `Object`  
+Object "Native" file object, as it is represented in the runtime
 
-* **ruid** _(String)_ Unique id of the runtime, to which this blob belongs to
-* **file** _(Object)_ Object "Native" file object, as it is represented in the runtime
-
+<a name="properties" />
 ## Properties
 
-* [name](#name)
-* [name](#name)
-
-## Properties
-
-<a name="name" />
-### name
-_Defined at: [src/javascript/file/File.js:55](/moxiecode/moxie/blob/master/src/javascript/file/File.js#L55)_
-
+<a name="name-property" />
+### [name](/moxiecode/moxie/blob/master/src/javascript/file/File.js#L55 "Defined at: src/javascript/file/File.js:55")
 
 File name
 
----------------------------------------
-
-<a name="name" />
-### name
-_Defined at: [src/javascript/file/File.js:64](/moxiecode/moxie/blob/master/src/javascript/file/File.js#L64)_
-
+<a name="name-property" />
+### [name](/moxiecode/moxie/blob/master/src/javascript/file/File.js#L64 "Defined at: src/javascript/file/File.js:64")
 
 Date of last modification
-
----------------------------------------
 
 
