@@ -1,8 +1,9 @@
 ## Table of Contents
 * [Constructor](#File-method)
 * [Properties](#properties)
+	* [type](#type-property)
 	* [name](#name-property)
-	* [name](#name-property)
+	* [lastModifiedDate](#lastModifiedDate-property)
 
 ## Constructor
 <a name="File-method" />
@@ -19,13 +20,18 @@ Object "Native" file object, as it is represented in the runtime
 <a name="properties" />
 ## Properties
 
+<a name="type-property" />
+### [type](/moxiecode/moxie/blob/master/src/javascript/file/File.js#L53 "Defined at: src/javascript/file/File.js:53")
+
+File mime type
+
 <a name="name-property" />
-### [name](/moxiecode/moxie/blob/master/src/javascript/file/File.js#L55 "Defined at: src/javascript/file/File.js:55")
+### [name](/moxiecode/moxie/blob/master/src/javascript/file/File.js#L62 "Defined at: src/javascript/file/File.js:62")
 
 File name
 
-<a name="name-property" />
-### [name](/moxiecode/moxie/blob/master/src/javascript/file/File.js#L64 "Defined at: src/javascript/file/File.js:64")
+<a name="lastModifiedDate-property" />
+### [lastModifiedDate](/moxiecode/moxie/blob/master/src/javascript/file/File.js#L71 "Defined at: src/javascript/file/File.js:71")
 
 Date of last modification
 

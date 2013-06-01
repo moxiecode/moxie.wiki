@@ -16,6 +16,8 @@
 	* [destroy()](#destroy-method)
 	* [addConstructor(type, construct)](#addConstructor-method)
 	* [getInfo(uid)](#getInfo-method)
+	* [can(type, caps)](#can-method)
+	* [thatCan(caps, [runtimeOrder])](#thatCan-method)
 * [Events](#events)
 	* [Init](#Init-event)
 	* [Error](#Error-event)
@@ -114,6 +116,28 @@ Get info about the runtime (uid, type, capabilities)
 __Arguments__
 * **uid** `String`  
 Unique identifier of the runtime
+
+<a name="can-method" />
+### [can(type, caps)](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L467 "Defined at: src/javascript/runtime/Runtime.js:467")
+
+Test the specified runtime for specific capabilities.
+
+__Arguments__
+* **type** `String`  
+Runtime type (e.g. flash, html5, etc)
+* **caps** `String|Object`  
+Set of capabilities to check
+
+<a name="thatCan-method" />
+### [thatCan(caps, [runtimeOrder])](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L493 "Defined at: src/javascript/runtime/Runtime.js:493")
+
+Figure out a runtime that supports specified capabilities.
+
+__Arguments__
+* **caps** `String|Object`  
+Set of capabilities to check
+* **[runtimeOrder]** `String`  
+Comma-separated list of runtimes to check against
 
 
 <a name="events" />
