@@ -1,11 +1,11 @@
 ## Table of Contents
 * [Constructor](#FileInput-method)
 * [Properties](#properties)
-	* [files](#files-property)
+	* [files](#files-property) 
 * [Methods](#methods)
-	* [init()](#init--method)
-	* [disable([state=true])](#disable-statetrue-method)
-	* [refresh()](#refresh--method)
+	* [init()](#init--method) 
+	* [disable([state=true])](#disable-statetrue-method) 
+	* [refresh()](#refresh--method) 
 * [Events](#events)
 	* [ready](#ready-event)
 	* [refresh](#refresh-event)
@@ -17,7 +17,7 @@
 
 ## Constructor
 <a name="FileInput-options-method" />
-### [FileInput(options)](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L21 "Defined at: src/javascript/file/FileInput.js:21")
+### [FileInput(options)](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L21 "Defined at: src/javascript/file/FileInput.js:21") 
 
 Provides a convenient way to create cross-browser file-picker. Generates file selection dialog on click,
 converts selected files to _File_ objects, to be used in conjunction with _Image_, preloaded in memory
@@ -73,7 +73,7 @@ __Example__
 ## Properties
 
 <a name="files-property" />
-### [files](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L196 "Defined at: src/javascript/file/FileInput.js:196")
+### [files](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L196 "Defined at: src/javascript/file/FileInput.js:196") 
 
 Array of selected mOxie.File objects
 
@@ -82,12 +82,12 @@ Array of selected mOxie.File objects
 ## Methods
 
 <a name="init--method" />
-### [init()](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L205 "Defined at: src/javascript/file/FileInput.js:205")
+### [init()](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L205 "Defined at: src/javascript/file/FileInput.js:205") 
 
 Initializes the file-picker, connects it to runtime and dispatches event ready when done.
 
 <a name="disable-statetrue-method" />
-### [disable([state=true])](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L260 "Defined at: src/javascript/file/FileInput.js:260")
+### [disable([state=true])](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L260 "Defined at: src/javascript/file/FileInput.js:260") 
 
 Disables file-picker element, so that it doesn't react to mouse clicks.
 
@@ -96,7 +96,7 @@ __Arguments__
 Disable component if - true, enable if - false
 
 <a name="refresh--method" />
-### [refresh()](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L274 "Defined at: src/javascript/file/FileInput.js:274")
+### [refresh()](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L274 "Defined at: src/javascript/file/FileInput.js:274") 
 
 Reposition and resize dialog trigger to match the position and size of browse_button element.
 

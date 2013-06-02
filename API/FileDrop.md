@@ -9,7 +9,7 @@
 
 ## Constructor
 <a name="FileDrop-options-method" />
-### [FileDrop(options)](/moxiecode/moxie/blob/master/src/javascript/file/FileDrop.js#L21 "Defined at: src/javascript/file/FileDrop.js:21")
+### [FileDrop(options)](/moxiecode/moxie/blob/master/src/javascript/file/FileDrop.js#L21 "Defined at: src/javascript/file/FileDrop.js:21") 
 
 Turn arbitrary DOM element to a drop zone accepting files. Converts selected files to mOxie.File objects, to be used 
 in conjunction with _mOxie.Image_, preloaded in memory with _mOxie.FileReader_ or uploaded to a server through 
