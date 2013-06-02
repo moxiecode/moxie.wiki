@@ -9,15 +9,15 @@
 	* [options](#options-property)
 	* [order](#order-property)
 * [Methods](#methods)
-	* [can(cap, [value], [refCaps])](#can-method)
+	* [can(cap, [value], [refCaps])](#can-cap-value-refCaps-method)
 	* [getMode()](#getMode-method)
 	* [getShimContainer()](#getShimContainer-method)
 	* [getShim()](#getShim-method)
 	* [destroy()](#destroy-method)
-	* [addConstructor(type, construct)](#addConstructor-method)
-	* [getInfo(uid)](#getInfo-method)
-	* [can(type, caps)](#can-method)
-	* [thatCan(caps, [runtimeOrder])](#thatCan-method)
+	* [addConstructor(type, construct)](#addConstructor-type-constructmethod)
+	* [getInfo(uid)](#getInfo-uidmethod)
+	* [can(type, caps)](#can-type-capsmethod)
+	* [thatCan(caps, [runtimeOrder])](#thatCan-caps-runtimeOrder-method)
 * [Events](#events)
 	* [Init](#Init-event)
 	* [Error](#Error-event)
@@ -64,7 +64,7 @@ Default order to try different runtime types
 <a name="methods" />
 ## Methods
 
-<a name="can-method" />
+<a name="can-cap-value-refCaps-method" />
 ### [can(cap, [value], [refCaps])](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L241 "Defined at: src/javascript/runtime/Runtime.js:241")
 
 Checks if the runtime has specific capability
@@ -97,7 +97,7 @@ Returns runtime as DOM element (if appropriate)
 
 Destroys the runtime (removes all events and deletes DOM structures)
 
-<a name="addConstructor-method" />
+<a name="addConstructor-type-constructmethod" />
 ### [addConstructor(type, construct)](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L419 "Defined at: src/javascript/runtime/Runtime.js:419")
 
 Register constructor for the Runtime of new (or perhaps modified) type
@@ -108,7 +108,7 @@ Runtime type (e.g. flash, html5, etc)
 * **construct** `Function`  
 Constructor for the Runtime type
 
-<a name="getInfo-method" />
+<a name="getInfo-uidmethod" />
 ### [getInfo(uid)](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L446 "Defined at: src/javascript/runtime/Runtime.js:446")
 
 Get info about the runtime (uid, type, capabilities)
@@ -117,7 +117,7 @@ __Arguments__
 * **uid** `String`  
 Unique identifier of the runtime
 
-<a name="can-method" />
+<a name="can-type-capsmethod" />
 ### [can(type, caps)](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L467 "Defined at: src/javascript/runtime/Runtime.js:467")
 
 Test the specified runtime for specific capabilities.
@@ -128,7 +128,7 @@ Runtime type (e.g. flash, html5, etc)
 * **caps** `String|Object`  
 Set of capabilities to check
 
-<a name="thatCan-method" />
+<a name="thatCan-caps-runtimeOrder-method" />
 ### [thatCan(caps, [runtimeOrder])](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L493 "Defined at: src/javascript/runtime/Runtime.js:493")
 
 Figure out a runtime that supports specified capabilities.

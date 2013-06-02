@@ -4,7 +4,7 @@
 	* [files](#files-property)
 * [Methods](#methods)
 	* [init()](#init-method)
-	* [disable([state=true])](#disable-method)
+	* [disable([state=true])](#disable--state-true-method)
 	* [refresh()](#refresh-method)
 * [Events](#events)
 	* [ready](#ready-event)
@@ -16,7 +16,7 @@
 	* [mouseup](#mouseup-event)
 
 ## Constructor
-<a name="FileInput-method" />
+<a name="FileInput-optionsmethod" />
 ### [FileInput(options)](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L21 "Defined at: src/javascript/file/FileInput.js:21")
 
 Provides a convenient way to create cross-browser file-picker. Generates file selection dialog on click,
@@ -86,7 +86,7 @@ Array of selected mOxie.File objects
 
 Initializes the file-picker, connects it to runtime and dispatches event ready when done.
 
-<a name="disable-method" />
+<a name="disable--state-true-method" />
 ### [disable([state=true])](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L260 "Defined at: src/javascript/file/FileInput.js:260")
 
 Disables file-picker element, so that it doesn't react to mouse clicks.

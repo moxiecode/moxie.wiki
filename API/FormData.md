@@ -1,11 +1,11 @@
 ## Table of Contents
 * [Constructor](#FormData-method)
 * [Methods](#methods)
-	* [append(name, value)](#append-method)
+	* [append(name, value)](#append-name-valuemethod)
 	* [hasBlob()](#hasBlob-method)
 	* [getBlob()](#getBlob-method)
 	* [getBlobName()](#getBlobName-method)
-	* [each(cb)](#each-method)
+	* [each(cb)](#each-cbmethod)
 
 ## Constructor
 <a name="FormData-method" />
@@ -16,7 +16,7 @@ FormData
 <a name="methods" />
 ## Methods
 
-<a name="append-method" />
+<a name="append-name-valuemethod" />
 ### [append(name, value)](/moxiecode/moxie/blob/master/src/javascript/xhr/FormData.js#L26 "Defined at: src/javascript/xhr/FormData.js:26")
 
 Append another key-value pair to the FormData object
@@ -42,7 +42,7 @@ Retrieves blob.
 
 Retrieves blob field name.
 
-<a name="each-method" />
+<a name="each-cbmethod" />
 ### [each(cb)](/moxiecode/moxie/blob/master/src/javascript/xhr/FormData.js#L92 "Defined at: src/javascript/xhr/FormData.js:92")
 
 Loop over the fields in FormData and invoke the callback for each of them.

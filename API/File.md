@@ -6,7 +6,7 @@
 	* [lastModifiedDate](#lastModifiedDate-property)
 
 ## Constructor
-<a name="File-method" />
+<a name="File-ruid-filemethod" />
 ### [File(ruid, file)](/moxiecode/moxie/blob/master/src/javascript/file/File.js#L16 "Defined at: src/javascript/file/File.js:16")
 
 

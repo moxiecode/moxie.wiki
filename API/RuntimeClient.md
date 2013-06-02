@@ -1,14 +1,14 @@
 ## Table of Contents
 * [Constructor](#RuntimeClient-method)
 * [Methods](#methods)
-	* [connectRuntime(options)](#connectRuntime-method)
+	* [connectRuntime(options)](#connectRuntime-optionsmethod)
 	* [getRuntime()](#getRuntime-method)
 	* [disconnectRuntime()](#disconnectRuntime-method)
 
 <a name="methods" />
 ## Methods
 
-<a name="connectRuntime-method" />
+<a name="connectRuntime-optionsmethod" />
 ### [connectRuntime(options)](/moxiecode/moxie/blob/master/src/javascript/runtime/RuntimeClient.js#L25 "Defined at: src/javascript/runtime/RuntimeClient.js:25")
 
 Connects to the runtime specified by the options. Will either connect to existing runtime or create a new one.

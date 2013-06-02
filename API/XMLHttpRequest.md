@@ -13,12 +13,12 @@
 	* [uid](#uid-property)
 	* [upload](#upload-property)
 * [Methods](#methods)
-	* [open(method, url, [async=true], [user], [password])](#open-method)
-	* [setRequestHeader(header, value)](#setRequestHeader-method)
+	* [open(method, url, [async=true], [user], [password])](#open-method-url-async-true-user-password-method)
+	* [setRequestHeader(header, value)](#setRequestHeader-header-valuemethod)
 	* [getAllResponseHeaders()](#getAllResponseHeaders-method)
-	* [getResponseHeader(header)](#getResponseHeader-method)
+	* [getResponseHeader(header)](#getResponseHeader-headermethod)
 	* [overrideMimeType()](#overrideMimeType-method)
-	* [send([data], [options])](#send-method)
+	* [send([data], [options])](#send--data-options-method)
 	* [abort()](#abort-method)
 
 ## Constructor
@@ -109,7 +109,7 @@ Target for Upload events
 <a name="methods" />
 ## Methods
 
-<a name="open-method" />
+<a name="open-method-url-async-true-user-password-method" />
 ### [open(method, url, [async=true], [user], [password])](/moxiecode/moxie/blob/master/src/javascript/xhr/XMLHttpRequest.js#L254 "Defined at: src/javascript/xhr/XMLHttpRequest.js:254")
 
 Sets the request method, request URL, synchronous flag, request username, and request password.
@@ -139,7 +139,7 @@ Username to use in HTTP authentication process on server-side
 * **[password]** `String`  
 Password to use in HTTP authentication process on server-side
 
-<a name="setRequestHeader-method" />
+<a name="setRequestHeader-header-valuemethod" />
 ### [setRequestHeader(header, value)](/moxiecode/moxie/blob/master/src/javascript/xhr/XMLHttpRequest.js#L346 "Defined at: src/javascript/xhr/XMLHttpRequest.js:346")
 
 Appends an header to the list of author request headers, or if header is already
@@ -160,7 +160,7 @@ __Arguments__
 
 Returns all headers from the response, with the exception of those whose field name is Set-Cookie or Set-Cookie2.
 
-<a name="getResponseHeader-method" />
+<a name="getResponseHeader-headermethod" />
 ### [getResponseHeader(header)](/moxiecode/moxie/blob/master/src/javascript/xhr/XMLHttpRequest.js#L429 "Defined at: src/javascript/xhr/XMLHttpRequest.js:429")
 
 Returns the header field value from the response of which the field name matches header, 
@@ -179,7 +179,7 @@ Throws a "SyntaxError" exception if mime is not a valid media type.
 
 __Arguments__
 
-<a name="send-method" />
+<a name="send--data-options-method" />
 ### [send([data], [options])](/moxiecode/moxie/blob/master/src/javascript/xhr/XMLHttpRequest.js#L501 "Defined at: src/javascript/xhr/XMLHttpRequest.js:501")
 
 Initiates the request. The optional argument provides the request entity body.

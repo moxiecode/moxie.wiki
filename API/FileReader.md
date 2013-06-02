@@ -6,9 +6,9 @@
 	* [LOADING](#LOADING-property)
 	* [DONE](#DONE-property)
 * [Methods](#methods)
-	* [readAsBinaryString(blob)](#readAsBinaryString-method)
-	* [readAsDataURL(blob)](#readAsDataURL-method)
-	* [readAsText(blob)](#readAsText-method)
+	* [readAsBinaryString(blob)](#readAsBinaryString-blobmethod)
+	* [readAsDataURL(blob)](#readAsDataURL-blobmethod)
+	* [readAsText(blob)](#readAsText-blobmethod)
 	* [abort()](#abort-method)
 	* [destroy()](#destroy-method)
 
@@ -47,7 +47,7 @@ Preloading is complete, this is a final state
 <a name="methods" />
 ## Methods
 
-<a name="readAsBinaryString-method" />
+<a name="readAsBinaryString-blobmethod" />
 ### [readAsBinaryString(blob)](/moxiecode/moxie/blob/master/src/javascript/file/FileReader.js#L49 "Defined at: src/javascript/file/FileReader.js:49")
 
 Initiates reading of o.File/o.Blob object contents to binary string.
@@ -56,7 +56,7 @@ __Arguments__
 * **blob** `Blob|File`  
 Object to preload
 
-<a name="readAsDataURL-method" />
+<a name="readAsDataURL-blobmethod" />
 ### [readAsDataURL(blob)](/moxiecode/moxie/blob/master/src/javascript/file/FileReader.js#L60 "Defined at: src/javascript/file/FileReader.js:60")
 
 Initiates reading of o.File/o.Blob object contents to dataURL string.
@@ -65,7 +65,7 @@ __Arguments__
 * **blob** `Blob|File`  
 Object to preload
 
-<a name="readAsText-method" />
+<a name="readAsText-blobmethod" />
 ### [readAsText(blob)](/moxiecode/moxie/blob/master/src/javascript/file/FileReader.js#L74 "Defined at: src/javascript/file/FileReader.js:74")
 
 Initiates reading of o.File/o.Blob object contents to string.

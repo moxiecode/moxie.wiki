@@ -4,11 +4,11 @@
 	* [uid](#uid-property)
 * [Methods](#methods)
 	* [init()](#init-method)
-	* [addEventListener(type, fn, [priority=0], [scope=this])](#addEventListener-method)
-	* [hasEventListener(type)](#hasEventListener-method)
-	* [removeEventListener(type, [fn])](#removeEventListener-method)
+	* [addEventListener(type, fn, [priority=0], [scope=this])](#addEventListener-type-fn-priority-0-scope-this-method)
+	* [hasEventListener(type)](#hasEventListener-typemethod)
+	* [removeEventListener(type, [fn])](#removeEventListener-type-fn-method)
 	* [removeAllEventListeners()](#removeAllEventListeners-method)
-	* [dispatchEvent(Type, [...])](#dispatchEvent-method)
+	* [dispatchEvent(Type, [...])](#dispatchEvent-Type-method)
 
 ## Constructor
 <a name="EventTarget-method" />
@@ -33,7 +33,7 @@ Unique id of the event dispatcher, usually overriden by children
 
 Can be called from within a child  in order to acquire uniqie id in automated manner
 
-<a name="addEventListener-method" />
+<a name="addEventListener-type-fn-priority-0-scope-this-method" />
 ### [addEventListener(type, fn, [priority=0], [scope=this])](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L46 "Defined at: src/javascript/core/EventTarget.js:46")
 
 Register a handler to a specific event dispatched by the object
@@ -48,7 +48,7 @@ Priority of the event handler - handlers with higher priorities will be called f
 * **[scope=this]** `Object`  
 A scope to invoke event handler in
 
-<a name="hasEventListener-method" />
+<a name="hasEventListener-typemethod" />
 ### [hasEventListener(type)](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L80 "Defined at: src/javascript/core/EventTarget.js:80")
 
 Check if any handlers were registered to the specified event
@@ -57,7 +57,7 @@ __Arguments__
 * **type** `String`  
 Type or basically a name of the event to check
 
-<a name="removeEventListener-method" />
+<a name="removeEventListener-type-fn-method" />
 ### [removeEventListener(type, [fn])](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L91 "Defined at: src/javascript/core/EventTarget.js:91")
 
 Unregister the handler from the event, or if former was not specified - unregister all handlers
@@ -73,7 +73,7 @@ Handler to unregister
 
 Remove all event handlers from the object
 
-<a name="dispatchEvent-method" />
+<a name="dispatchEvent-Type-method" />
 ### [dispatchEvent(Type, [...])](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L138 "Defined at: src/javascript/core/EventTarget.js:138")
 
 Dispatch the event
