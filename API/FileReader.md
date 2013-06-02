@@ -6,14 +6,14 @@
 	* [LOADING](#LOADING-property)
 	* [DONE](#DONE-property)
 * [Methods](#methods)
-	* [readAsBinaryString(blob)](#readAsBinaryString-blobmethod)
-	* [readAsDataURL(blob)](#readAsDataURL-blobmethod)
-	* [readAsText(blob)](#readAsText-blobmethod)
-	* [abort()](#abort-method)
-	* [destroy()](#destroy-method)
+	* [readAsBinaryString(blob)](#readAsBinaryString-blob-method)
+	* [readAsDataURL(blob)](#readAsDataURL-blob-method)
+	* [readAsText(blob)](#readAsText-blob-method)
+	* [abort()](#abort--method)
+	* [destroy()](#destroy--method)
 
 ## Constructor
-<a name="FileReader-method" />
+<a name="FileReader--method" />
 ### [FileReader()](/moxiecode/moxie/blob/master/src/javascript/file/FileReader.js#L17 "Defined at: src/javascript/file/FileReader.js:17")
 
 Utility for preloading o.Blob/o.File objects in memory. By design closely follows [W3C FileReader](http://www.w3.org/TR/FileAPI/#dfn-filereader)
@@ -47,7 +47,7 @@ Preloading is complete, this is a final state
 <a name="methods" />
 ## Methods
 
-<a name="readAsBinaryString-blobmethod" />
+<a name="readAsBinaryString-blob-method" />
 ### [readAsBinaryString(blob)](/moxiecode/moxie/blob/master/src/javascript/file/FileReader.js#L49 "Defined at: src/javascript/file/FileReader.js:49")
 
 Initiates reading of o.File/o.Blob object contents to binary string.
@@ -56,7 +56,7 @@ __Arguments__
 * **blob** `Blob|File`  
 Object to preload
 
-<a name="readAsDataURL-blobmethod" />
+<a name="readAsDataURL-blob-method" />
 ### [readAsDataURL(blob)](/moxiecode/moxie/blob/master/src/javascript/file/FileReader.js#L60 "Defined at: src/javascript/file/FileReader.js:60")
 
 Initiates reading of o.File/o.Blob object contents to dataURL string.
@@ -65,7 +65,7 @@ __Arguments__
 * **blob** `Blob|File`  
 Object to preload
 
-<a name="readAsText-blobmethod" />
+<a name="readAsText-blob-method" />
 ### [readAsText(blob)](/moxiecode/moxie/blob/master/src/javascript/file/FileReader.js#L74 "Defined at: src/javascript/file/FileReader.js:74")
 
 Initiates reading of o.File/o.Blob object contents to string.
@@ -74,12 +74,12 @@ __Arguments__
 * **blob** `Blob|File`  
 Object to preload
 
-<a name="abort-method" />
+<a name="abort--method" />
 ### [abort()](/moxiecode/moxie/blob/master/src/javascript/file/FileReader.js#L84 "Defined at: src/javascript/file/FileReader.js:84")
 
 Aborts preloading process.
 
-<a name="destroy-method" />
+<a name="destroy--method" />
 ### [destroy()](/moxiecode/moxie/blob/master/src/javascript/file/FileReader.js#L108 "Defined at: src/javascript/file/FileReader.js:108")
 
 Destroy component and release resources.

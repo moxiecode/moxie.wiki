@@ -6,12 +6,12 @@
 	* [size](#size-property)
 	* [type](#type-property)
 * [Methods](#methods)
-	* [slice([start=0])](#slice--start-0-method)
-	* [getSource()](#getSource-method)
-	* [destroy()](#destroy-method)
+	* [slice([start=0])](#slice-start0-method)
+	* [getSource()](#getSource--method)
+	* [destroy()](#destroy--method)
 
 ## Constructor
-<a name="Blob-ruid-blobmethod" />
+<a name="Blob-ruidblob-method" />
 ### [Blob(ruid, blob)](/moxiecode/moxie/blob/master/src/javascript/file/Blob.js#L19 "Defined at: src/javascript/file/Blob.js:19")
 
 
@@ -50,7 +50,7 @@ Mime type of blob
 <a name="methods" />
 ## Methods
 
-<a name="slice--start-0-method" />
+<a name="slice-start0-method" />
 ### [slice([start=0])](/moxiecode/moxie/blob/master/src/javascript/file/Blob.js#L91 "Defined at: src/javascript/file/Blob.js:91")
 
 
@@ -59,12 +59,12 @@ __Arguments__
 * **[start=0]** `Number`  
 
 
-<a name="getSource-method" />
+<a name="getSource--method" />
 ### [getSource()](/moxiecode/moxie/blob/master/src/javascript/file/Blob.js#L102 "Defined at: src/javascript/file/Blob.js:102")
 
 Returns "native" blob object (as it is represented in connected runtime) or null if not found
 
-<a name="destroy-method" />
+<a name="destroy--method" />
 ### [destroy()](/moxiecode/moxie/blob/master/src/javascript/file/Blob.js#L154 "Defined at: src/javascript/file/Blob.js:154")
 
 Destroy Blob and free any resources it was using

@@ -3,15 +3,15 @@
 * [Properties](#properties)
 	* [uid](#uid-property)
 * [Methods](#methods)
-	* [init()](#init-method)
-	* [addEventListener(type, fn, [priority=0], [scope=this])](#addEventListener-type-fn-priority-0-scope-this-method)
-	* [hasEventListener(type)](#hasEventListener-typemethod)
-	* [removeEventListener(type, [fn])](#removeEventListener-type-fn-method)
-	* [removeAllEventListeners()](#removeAllEventListeners-method)
+	* [init()](#init--method)
+	* [addEventListener(type, fn, [priority=0], [scope=this])](#addEventListener-typefnpriority0scopethis-method)
+	* [hasEventListener(type)](#hasEventListener-type-method)
+	* [removeEventListener(type, [fn])](#removeEventListener-typefn-method)
+	* [removeAllEventListeners()](#removeAllEventListeners--method)
 	* [dispatchEvent(Type, [...])](#dispatchEvent-Type-method)
 
 ## Constructor
-<a name="EventTarget-method" />
+<a name="EventTarget--method" />
 ### [EventTarget()](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L15 "Defined at: src/javascript/core/EventTarget.js:15")
 
 Parent object for all event dispatching components and objects
@@ -28,12 +28,12 @@ Unique id of the event dispatcher, usually overriden by children
 <a name="methods" />
 ## Methods
 
-<a name="init-method" />
+<a name="init--method" />
 ### [init()](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L35 "Defined at: src/javascript/core/EventTarget.js:35")
 
 Can be called from within a child  in order to acquire uniqie id in automated manner
 
-<a name="addEventListener-type-fn-priority-0-scope-this-method" />
+<a name="addEventListener-typefnpriority0scopethis-method" />
 ### [addEventListener(type, fn, [priority=0], [scope=this])](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L46 "Defined at: src/javascript/core/EventTarget.js:46")
 
 Register a handler to a specific event dispatched by the object
@@ -48,7 +48,7 @@ Priority of the event handler - handlers with higher priorities will be called f
 * **[scope=this]** `Object`  
 A scope to invoke event handler in
 
-<a name="hasEventListener-typemethod" />
+<a name="hasEventListener-type-method" />
 ### [hasEventListener(type)](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L80 "Defined at: src/javascript/core/EventTarget.js:80")
 
 Check if any handlers were registered to the specified event
@@ -57,7 +57,7 @@ __Arguments__
 * **type** `String`  
 Type or basically a name of the event to check
 
-<a name="removeEventListener-type-fn-method" />
+<a name="removeEventListener-typefn-method" />
 ### [removeEventListener(type, [fn])](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L91 "Defined at: src/javascript/core/EventTarget.js:91")
 
 Unregister the handler from the event, or if former was not specified - unregister all handlers
@@ -68,7 +68,7 @@ Type or basically a name of the event
 * **[fn]** `Function`  
 Handler to unregister
 
-<a name="removeAllEventListeners-method" />
+<a name="removeAllEventListeners--method" />
 ### [removeAllEventListeners()](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L127 "Defined at: src/javascript/core/EventTarget.js:127")
 
 Remove all event handlers from the object

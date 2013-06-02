@@ -13,16 +13,16 @@
 	* [uid](#uid-property)
 	* [upload](#upload-property)
 * [Methods](#methods)
-	* [open(method, url, [async=true], [user], [password])](#open-method-url-async-true-user-password-method)
-	* [setRequestHeader(header, value)](#setRequestHeader-header-valuemethod)
-	* [getAllResponseHeaders()](#getAllResponseHeaders-method)
-	* [getResponseHeader(header)](#getResponseHeader-headermethod)
-	* [overrideMimeType()](#overrideMimeType-method)
-	* [send([data], [options])](#send--data-options-method)
-	* [abort()](#abort-method)
+	* [open(method, url, [async=true], [user], [password])](#open-methodurlasynctrueuserpassword-method)
+	* [setRequestHeader(header, value)](#setRequestHeader-headervalue-method)
+	* [getAllResponseHeaders()](#getAllResponseHeaders--method)
+	* [getResponseHeader(header)](#getResponseHeader-header-method)
+	* [overrideMimeType()](#overrideMimeType--method)
+	* [send([data], [options])](#send-dataoptions-method)
+	* [abort()](#abort--method)
 
 ## Constructor
-<a name="XMLHttpRequest-method" />
+<a name="XMLHttpRequest--method" />
 ### [XMLHttpRequest()](/moxiecode/moxie/blob/master/src/javascript/xhr/XMLHttpRequest.js#L91 "Defined at: src/javascript/xhr/XMLHttpRequest.js:91")
 
 Implementation of XMLHttpRequest
@@ -109,7 +109,7 @@ Target for Upload events
 <a name="methods" />
 ## Methods
 
-<a name="open-method-url-async-true-user-password-method" />
+<a name="open-methodurlasynctrueuserpassword-method" />
 ### [open(method, url, [async=true], [user], [password])](/moxiecode/moxie/blob/master/src/javascript/xhr/XMLHttpRequest.js#L254 "Defined at: src/javascript/xhr/XMLHttpRequest.js:254")
 
 Sets the request method, request URL, synchronous flag, request username, and request password.
@@ -139,7 +139,7 @@ Username to use in HTTP authentication process on server-side
 * **[password]** `String`  
 Password to use in HTTP authentication process on server-side
 
-<a name="setRequestHeader-header-valuemethod" />
+<a name="setRequestHeader-headervalue-method" />
 ### [setRequestHeader(header, value)](/moxiecode/moxie/blob/master/src/javascript/xhr/XMLHttpRequest.js#L346 "Defined at: src/javascript/xhr/XMLHttpRequest.js:346")
 
 Appends an header to the list of author request headers, or if header is already
@@ -155,12 +155,12 @@ __Arguments__
 * **value** `String|Number`  
 
 
-<a name="getAllResponseHeaders-method" />
+<a name="getAllResponseHeaders--method" />
 ### [getAllResponseHeaders()](/moxiecode/moxie/blob/master/src/javascript/xhr/XMLHttpRequest.js#L419 "Defined at: src/javascript/xhr/XMLHttpRequest.js:419")
 
 Returns all headers from the response, with the exception of those whose field name is Set-Cookie or Set-Cookie2.
 
-<a name="getResponseHeader-headermethod" />
+<a name="getResponseHeader-header-method" />
 ### [getResponseHeader(header)](/moxiecode/moxie/blob/master/src/javascript/xhr/XMLHttpRequest.js#L429 "Defined at: src/javascript/xhr/XMLHttpRequest.js:429")
 
 Returns the header field value from the response of which the field name matches header, 
@@ -170,7 +170,7 @@ __Arguments__
 * **header** `String`  
 
 
-<a name="overrideMimeType-method" />
+<a name="overrideMimeType--method" />
 ### [overrideMimeType()](/moxiecode/moxie/blob/master/src/javascript/xhr/XMLHttpRequest.js#L466 "Defined at: src/javascript/xhr/XMLHttpRequest.js:466")
 
 Sets the Content-Type header for the response to mime.
@@ -179,7 +179,7 @@ Throws a "SyntaxError" exception if mime is not a valid media type.
 
 __Arguments__
 
-<a name="send--data-options-method" />
+<a name="send-dataoptions-method" />
 ### [send([data], [options])](/moxiecode/moxie/blob/master/src/javascript/xhr/XMLHttpRequest.js#L501 "Defined at: src/javascript/xhr/XMLHttpRequest.js:501")
 
 Initiates the request. The optional argument provides the request entity body.
@@ -193,7 +193,7 @@ Request entity body
 * **[options]** `Object`  
 Set of requirements and pre-requisities for runtime initialization
 
-<a name="abort-method" />
+<a name="abort--method" />
 ### [abort()](/moxiecode/moxie/blob/master/src/javascript/xhr/XMLHttpRequest.js#L583 "Defined at: src/javascript/xhr/XMLHttpRequest.js:583")
 
 Cancels any network activity.
