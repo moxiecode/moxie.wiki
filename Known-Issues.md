@@ -1,0 +1,1 @@
+* [Flash runtime does not write an extra CR/LF to end of the multipart request (#37)](https://github.com/moxiecode/moxie/issues/37)
