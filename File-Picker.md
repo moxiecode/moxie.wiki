@@ -61,7 +61,7 @@ var fileInput = new mOxie.FileInput('file-picker');
 
 By default _FileInput_ will append it's own HTML structures to the immediate parent of the [browse_button](#browse_button) element. In some cases this is not a desired behavior, for example when `browse_button` resides in dialog, that is constantly hidden and shown, or even better - destroyed and created from scratch for every popup. Third party shims, like Flash and Silverlight can hardly survive such activity. In this case you would rather want to append _File Picker_ structures to an element that resides much higher in DOM hierarchy, or even directly to the `document.body` itself. You can pass specific container element to use as a value for `container` option. _Component accepts both: ids or DOM elements_.
 
-One drawback to using some other element as a container for _File Picker_ structures is that you are not guaranteed anymore that they will follow the `browse_button` as it gets resized or repositioned on the page, consequently effectively losing their role as a file picker. For this reason we have a special method - [refresh()](#refresh-method). You can use it whenever you need to manually update shim's position and size to match that of `browse_button`.
+One drawback to using some other element as a container for _File Picker_ structures is that you are not guaranteed anymore that they will follow the `browse_button` as it gets resized or repositioned on the page, and therefore effectively keep their role as a file picker. For this reason we have a special method - [refresh()](#refresh-method). You can use it whenever you need to manually update shim's position and size to match that of `browse_button`.
 
 <a name="accept" />
 ### accept
