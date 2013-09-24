@@ -1,4 +1,4 @@
-Were possible we follow _W3C_ specs (as close as possible), but there's no spec for file picker element, so we came up with our own. Our file picker is not simply a part of upload procedure. It is more or less standalone and can also be used in conjunction with [FileReader](https://github.com/moxiecode/moxie/wiki/FileReader) component for example, in order to get hold of raw file data.
+Where possible we follow _W3C_ specs (as close as possible), but there's no spec for file picker element, so we came up with our own. Our file picker is not simply a part of upload procedure. It is more or less standalone and can also be used in conjunction with [FileReader](https://github.com/moxiecode/moxie/wiki/FileReader) component for example, in order to get hold of raw file data.
 
 ## Table of Contents
 * [Example](#example)
