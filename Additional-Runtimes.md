@@ -18,7 +18,7 @@ var fi = new o.FileInput({
 });
 ```
 
-Notice that option in the config where you provide the credentials has the same name as the runtime - this is how you pass in the parameters.
+Notice that option in the config where you provide the credentials has the same name as the runtime - this is how you pass in parameters.
 
 Click [here](https://console.developers.google.com/start/api?id=picker&credential=client_key) to create the project in Google Developer Console and obtain the credentials to supply.
 
