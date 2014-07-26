@@ -39,4 +39,4 @@ var fi = new o.FileInput({
 
 Notice that the option bears the name of the runtime and sub-option name is `appKey`.
 
-You need to create the Drop-in Application [here](https://www.dropbox.com/developers/apps/create?app_type_checked=dropins) to obtain the key.
+You need to create the Drop-in Application in the Dropbox [App Console](https://www.dropbox.com/developers/apps/create?app_type_checked=dropins) to obtain the key.
