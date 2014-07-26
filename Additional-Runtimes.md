@@ -2,4 +2,21 @@ We've added two additional runtimes in [1.2.0](https://github.com/moxiecode/moxi
 
 ### GoogleDrive
 
-Obviously it has something to do with Google and it's [Drive](https://drive.google.com). 
+Obviously it has something to do with Google and the [Drive](https://drive.google.com) that it provides. The point is to let users pick the files from their Google Drive and manipulate them in some way, inspect the source for example or upload them to another server. Component instantiation logic stays the same, the only exception is that you need to supply your API credentials (Client ID and API Key) in the config.
+
+For example this is how you create _FileInput_ instance:
+
+```javascript
+var fi = new o.FileInput({
+	runtime_order: 'googledrive',
+	browse_button: 'browse_button',
+	googledrive: {
+		clientId: "CLIENT_ID_FOR_WEB_APPLICATION",
+		apiKey: "API_KEY"
+	}
+});
+```
+
+Notice that sub-option in the config where you provide the credentials has the same name as the runtime - this is how you pass parameters in.
+
+Follow [this wizard](https://console.developers.google.com//start/api?id=picker&credential=client_key) step-by-step to create the project in Google Developer Console and obtain required credentials.
