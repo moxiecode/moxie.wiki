@@ -1,4 +1,4 @@
-## Table of Contents
+### Table of Contents
 * [Constructor](#FileInput-method)
 * [Properties](#properties)
 	* [files](#files-property) 
@@ -6,6 +6,7 @@
 	* [init()](#init--method) 
 	* [disable([state=true])](#disable-statetrue-method) 
 	* [refresh()](#refresh--method) 
+	* [destroy()](#destroy--method) 
 * [Events](#events)
 	* [ready](#ready-event)
 	* [refresh](#refresh-event)
@@ -17,13 +18,14 @@
 
 ## Constructor
 <a name="FileInput-options-method" />
-### [FileInput(options)](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L21 "Defined at: src/javascript/file/FileInput.js:21") 
+### [FileInput(options)](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L22 "Defined at: src/javascript/file/FileInput.js:22") 
 
 Provides a convenient way to create cross-browser file-picker. Generates file selection dialog on click,
 converts selected files to _File_ objects, to be used in conjunction with _Image_, preloaded in memory
 with _FileReader_ or uploaded to a server through _XMLHttpRequest_.
 
 __Arguments__
+
 * **options** `Object|String|DOMElement`  
 If options is string or node, argument is considered as _browse\_button_.
 	* **browse_button** `String|DOMElement`  
@@ -43,7 +45,7 @@ If options is string or node, argument is considered as _browse\_button_.
 	Set of required capabilities, that chosen runtime must support.
 
 __Example__
-	```html
+```html
 
 	<div id="container">
 		<a id="file-picker" href="javascript:;">Browse...</a>
@@ -66,14 +68,14 @@ __Example__
 
 		fileInput.init(); // initialize
 	</script>
-	```
+```
 
 
 <a name="properties" />
 ## Properties
 
 <a name="files-property" />
-### [files](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L196 "Defined at: src/javascript/file/FileInput.js:196") 
+### [files](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L215 "Defined at: src/javascript/file/FileInput.js:215") 
 
 Array of selected mOxie.File objects
 
@@ -82,23 +84,29 @@ Array of selected mOxie.File objects
 ## Methods
 
 <a name="init--method" />
-### [init()](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L205 "Defined at: src/javascript/file/FileInput.js:205") 
+### [init()](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L224 "Defined at: src/javascript/file/FileInput.js:224") 
 
 Initializes the file-picker, connects it to runtime and dispatches event ready when done.
 
 <a name="disable-statetrue-method" />
-### [disable([state=true])](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L260 "Defined at: src/javascript/file/FileInput.js:260") 
+### [disable([state=true])](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L272 "Defined at: src/javascript/file/FileInput.js:272") 
 
 Disables file-picker element, so that it doesn't react to mouse clicks.
 
 __Arguments__
+
 * **[state=true]** `Boolean`  
 Disable component if - true, enable if - false
 
 <a name="refresh--method" />
-### [refresh()](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L274 "Defined at: src/javascript/file/FileInput.js:274") 
+### [refresh()](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L286 "Defined at: src/javascript/file/FileInput.js:286") 
 
 Reposition and resize dialog trigger to match the position and size of browse_button element.
+
+<a name="destroy--method" />
+### [destroy()](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L296 "Defined at: src/javascript/file/FileInput.js:296") 
+
+Destroy component.
 
 
 <a name="events" />

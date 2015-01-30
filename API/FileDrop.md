@@ -1,4 +1,4 @@
-## Table of Contents
+### Table of Contents
 * [Constructor](#FileDrop-method)
 * [Events](#events)
 	* [ready](#ready-event)
@@ -9,13 +9,14 @@
 
 ## Constructor
 <a name="FileDrop-options-method" />
-### [FileDrop(options)](/moxiecode/moxie/blob/master/src/javascript/file/FileDrop.js#L21 "Defined at: src/javascript/file/FileDrop.js:21") 
+### [FileDrop(options)](/moxiecode/moxie/blob/master/src/javascript/file/FileDrop.js#L22 "Defined at: src/javascript/file/FileDrop.js:22") 
 
-Turn arbitrary DOM element to a drop zone accepting files. Converts selected files to mOxie.File objects, to be used 
-in conjunction with _mOxie.Image_, preloaded in memory with _mOxie.FileReader_ or uploaded to a server through 
-_mOxie.XMLHttpRequest_.
+Turn arbitrary DOM element to a drop zone accepting files. Converts selected files to _File_ objects, to be used 
+in conjunction with _Image_, preloaded in memory with _FileReader_ or uploaded to a server through 
+_XMLHttpRequest_.
 
 __Arguments__
+
 * **options** `Object|String`  
 If options has typeof string, argument is considered as options.drop_zone
 	* **drop_zone** `String|DOMElement`  
@@ -26,7 +27,7 @@ If options has typeof string, argument is considered as options.drop_zone
 	Set of required capabilities, that chosen runtime must support
 
 __Example__
-	```html
+```html
 
 	<div id="drop_zone">
 		Drop files here
@@ -45,7 +46,7 @@ __Example__
 
 		fileDrop.init();
 	</script>
-	```
+```
 
 
 <a name="events" />

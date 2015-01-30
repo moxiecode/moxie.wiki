@@ -1,4 +1,4 @@
-## Table of Contents
+### Table of Contents
 * [Constructor](#FormData-method)
 * [Methods](#methods)
 	* [append(name, value)](#append-namevalue-method) 
@@ -22,6 +22,7 @@ FormData
 Append another key-value pair to the FormData object
 
 __Arguments__
+
 * **name** `String`  
 Name for the new field
 * **value** `String|Blob|Array|Object`  
@@ -48,6 +49,7 @@ Retrieves blob field name.
 Loop over the fields in FormData and invoke the callback for each of them.
 
 __Arguments__
+
 * **cb** `Function`  
 Callback to call for each field
 
