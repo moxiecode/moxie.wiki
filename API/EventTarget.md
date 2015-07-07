@@ -14,7 +14,7 @@ _**Important!** This page is auto-generated from the comments in the source file
 
 ## Constructor
 <a name="Constructor-method" />
-### [Constructor()](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L16 "Defined at: src/javascript/core/EventTarget.js:16") 
+### [EventTarget()](/moxiecode/moxie/blob/master/src/javascript/core/EventTarget.js#L16 "Defined at: src/javascript/core/EventTarget.js:16") 
 
 Parent object for all event dispatching components and objects
 

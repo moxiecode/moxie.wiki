@@ -25,7 +25,7 @@ _**Important!** This page is auto-generated from the comments in the source file
 
 ## Constructor
 <a name="Constructor-method" />
-### [Constructor()](/moxiecode/moxie/blob/master/src/javascript/xhr/XMLHttpRequest.js#L90 "Defined at: src/javascript/xhr/XMLHttpRequest.js:90") 
+### [XMLHttpRequest()](/moxiecode/moxie/blob/master/src/javascript/xhr/XMLHttpRequest.js#L90 "Defined at: src/javascript/xhr/XMLHttpRequest.js:90") 
 
 Implementation of XMLHttpRequest
 
