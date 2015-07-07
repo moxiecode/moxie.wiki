@@ -1,5 +1,7 @@
+_**Important!** This page is auto-generated from the comments in the source files. All changes will be overwritten! If you are looking to contribute, modify the comment in the corresponding source file instead._
+
 ### Table of Contents
-* [Constructor](#XMLHttpRequest-method)
+* [Constructor](#Constructor-method)
 * [Properties](#properties)
 	* [timeout](#timeout-property) 
 	* [readyState](#readyState-property) 
@@ -13,17 +15,17 @@
 	* [uid](#uid-property) 
 	* [upload](#upload-property) 
 * [Methods](#methods)
-	* [open(method, url, [async=true], [user], [password])](#open-methodurlasynctrueuserpassword-method) 
-	* [setRequestHeader(header, value)](#setRequestHeader-headervalue-method) 
-	* [getAllResponseHeaders()](#getAllResponseHeaders--method) 
-	* [getResponseHeader(header)](#getResponseHeader-header-method) 
-	* [overrideMimeType()](#overrideMimeType--method) 
-	* [send([data], [options])](#send-dataoptions-method) 
-	* [abort()](#abort--method) 
+	* [open(method, url, [async=true], [user], [password])](#open-method-methodurlasynctrueuserpassword) 
+	* [setRequestHeader(header, value)](#setRequestHeader-method-headervalue) 
+	* [getAllResponseHeaders()](#getAllResponseHeaders-method) 
+	* [getResponseHeader(header)](#getResponseHeader-method-header) 
+	* [overrideMimeType()](#overrideMimeType-method) 
+	* [send([data], [options])](#send-method-dataoptions) 
+	* [abort()](#abort-method) 
 
 ## Constructor
-<a name="XMLHttpRequest--method" />
-### [XMLHttpRequest()](/moxiecode/moxie/blob/master/src/javascript/xhr/XMLHttpRequest.js#L90 "Defined at: src/javascript/xhr/XMLHttpRequest.js:90") 
+<a name="Constructor-method" />
+### [Constructor()](/moxiecode/moxie/blob/master/src/javascript/xhr/XMLHttpRequest.js#L90 "Defined at: src/javascript/xhr/XMLHttpRequest.js:90") 
 
 Implementation of XMLHttpRequest
 
@@ -109,7 +111,7 @@ Target for Upload events
 <a name="methods" />
 ## Methods
 
-<a name="open-methodurlasynctrueuserpassword-method" />
+<a name="open-method-methodurlasynctrueuserpassword" />
 ### [open(method, url, [async=true], [user], [password])](/moxiecode/moxie/blob/master/src/javascript/xhr/XMLHttpRequest.js#L268 "Defined at: src/javascript/xhr/XMLHttpRequest.js:268") 
 
 Sets the request method, request URL, synchronous flag, request username, and request password.
@@ -140,7 +142,7 @@ Username to use in HTTP authentication process on server-side
 * **[password]** `String`  
 Password to use in HTTP authentication process on server-side
 
-<a name="setRequestHeader-headervalue-method" />
+<a name="setRequestHeader-method-headervalue" />
 ### [setRequestHeader(header, value)](/moxiecode/moxie/blob/master/src/javascript/xhr/XMLHttpRequest.js#L359 "Defined at: src/javascript/xhr/XMLHttpRequest.js:359") 
 
 Appends an header to the list of author request headers, or if header is already
@@ -157,12 +159,12 @@ __Arguments__
 * **value** `String|Number`  
 
 
-<a name="getAllResponseHeaders--method" />
+<a name="getAllResponseHeaders-method" />
 ### [getAllResponseHeaders()](/moxiecode/moxie/blob/master/src/javascript/xhr/XMLHttpRequest.js#L432 "Defined at: src/javascript/xhr/XMLHttpRequest.js:432") 
 
 Returns all headers from the response, with the exception of those whose field name is Set-Cookie or Set-Cookie2.
 
-<a name="getResponseHeader-header-method" />
+<a name="getResponseHeader-method-header" />
 ### [getResponseHeader(header)](/moxiecode/moxie/blob/master/src/javascript/xhr/XMLHttpRequest.js#L442 "Defined at: src/javascript/xhr/XMLHttpRequest.js:442") 
 
 Returns the header field value from the response of which the field name matches header, 
@@ -173,7 +175,7 @@ __Arguments__
 * **header** `String`  
 
 
-<a name="overrideMimeType--method" />
+<a name="overrideMimeType-method" />
 ### [overrideMimeType()](/moxiecode/moxie/blob/master/src/javascript/xhr/XMLHttpRequest.js#L479 "Defined at: src/javascript/xhr/XMLHttpRequest.js:479") 
 
 Sets the Content-Type header for the response to mime.
@@ -183,7 +185,7 @@ Throws a "SyntaxError" exception if mime is not a valid media type.
 __Arguments__
 
 
-<a name="send-dataoptions-method" />
+<a name="send-method-dataoptions" />
 ### [send([data], [options])](/moxiecode/moxie/blob/master/src/javascript/xhr/XMLHttpRequest.js#L514 "Defined at: src/javascript/xhr/XMLHttpRequest.js:514") 
 
 Initiates the request. The optional argument provides the request entity body.
@@ -198,7 +200,7 @@ Request entity body
 * **[options]** `Object`  
 Set of requirements and pre-requisities for runtime initialization
 
-<a name="abort--method" />
+<a name="abort-method" />
 ### [abort()](/moxiecode/moxie/blob/master/src/javascript/xhr/XMLHttpRequest.js#L590 "Defined at: src/javascript/xhr/XMLHttpRequest.js:590") 
 
 Cancels any network activity.

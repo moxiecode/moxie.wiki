@@ -1,5 +1,7 @@
+_**Important!** This page is auto-generated from the comments in the source files. All changes will be overwritten! If you are looking to contribute, modify the comment in the corresponding source file instead._
+
 ### Table of Contents
-* [Constructor](#Runtime-method)
+* [Constructor](#Constructor-method)
 * [Properties](#properties)
 	* [initialized](#initialized-property) 
 	* [uid](#uid-property) 
@@ -9,16 +11,16 @@
 	* [options](#options-property) 
 	* [order](#order-property) `static`
 * [Methods](#methods)
-	* [can(cap, [value], [refCaps])](#can-capvaluerefCaps-method) 
-	* [getShimContainer()](#getShimContainer--method) 
-	* [getShim()](#getShim--method) 
-	* [destroy()](#destroy--method) 
-	* [addConstructor(type, construct)](#addConstructor-typeconstruct-method) `static`
-	* [getInfo(uid)](#getInfo-uid-method) `static`
-	* [parseCaps(capStr)](#parseCaps-capStr-method) `static`
-	* [can(type, caps)](#can-typecaps-method) `static`
-	* [thatCan(caps, [runtimeOrder])](#thatCan-capsruntimeOrder-method) `static`
-	* [getMode(modeCaps, [requiredCaps], [defaultMode='browser'])](#getMode-modeCapsrequiredCapsdefaultModebrowser-method) `static`
+	* [can(cap, [value], [refCaps])](#can-method-capvaluerefCaps) 
+	* [getShimContainer()](#getShimContainer-method) 
+	* [getShim()](#getShim-method) 
+	* [destroy()](#destroy-method) 
+	* [addConstructor(type, construct)](#addConstructor-method-typeconstruct) `static`
+	* [getInfo(uid)](#getInfo-method-uid) `static`
+	* [parseCaps(capStr)](#parseCaps-method-capStr) `static`
+	* [can(type, caps)](#can-method-typecaps) `static`
+	* [thatCan(caps, [runtimeOrder])](#thatCan-method-capsruntimeOrder) `static`
+	* [getMode(modeCaps, [requiredCaps], [defaultMode='browser'])](#getMode-method-modeCapsrequiredCapsdefaultModebrowser) `static`
 * [Events](#events)
 	* [Init](#Init-event)
 	* [Error](#Error-event)
@@ -65,7 +67,7 @@ Default order to try different runtime types
 <a name="methods" />
 ## Methods
 
-<a name="can-capvaluerefCaps-method" />
+<a name="can-method-capvaluerefCaps" />
 ### [can(cap, [value], [refCaps])](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L221 "Defined at: src/javascript/runtime/Runtime.js:221") 
 
 Checks if the runtime has specific capability
@@ -79,22 +81,22 @@ If passed, capability should somehow correlate to the value
 * **[refCaps]** `Object`  
 Set of capabilities to check the specified cap against (defaults to internal set)
 
-<a name="getShimContainer--method" />
+<a name="getShimContainer-method" />
 ### [getShimContainer()](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L255 "Defined at: src/javascript/runtime/Runtime.js:255") 
 
 Returns container for the runtime as DOM element
 
-<a name="getShim--method" />
+<a name="getShim-method" />
 ### [getShim()](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L289 "Defined at: src/javascript/runtime/Runtime.js:289") 
 
 Returns runtime as DOM element (if appropriate)
 
-<a name="destroy--method" />
+<a name="destroy-method" />
 ### [destroy()](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L330 "Defined at: src/javascript/runtime/Runtime.js:330") 
 
 Destroys the runtime (removes all events and deletes DOM structures)
 
-<a name="addConstructor-typeconstruct-method" />
+<a name="addConstructor-method-typeconstruct" />
 ### [addConstructor(type, construct)](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L387 "Defined at: src/javascript/runtime/Runtime.js:387") `static`
 
 Register constructor for the Runtime of new (or perhaps modified) type
@@ -106,7 +108,7 @@ Runtime type (e.g. flash, html5, etc)
 * **construct** `Function`  
 Constructor for the Runtime type
 
-<a name="getInfo-uid-method" />
+<a name="getInfo-method-uid" />
 ### [getInfo(uid)](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L414 "Defined at: src/javascript/runtime/Runtime.js:414") `static`
 
 Get info about the runtime (uid, type, capabilities)
@@ -116,7 +118,7 @@ __Arguments__
 * **uid** `String`  
 Unique identifier of the runtime
 
-<a name="parseCaps-capStr-method" />
+<a name="parseCaps-method-capStr" />
 ### [parseCaps(capStr)](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L439 "Defined at: src/javascript/runtime/Runtime.js:439") `static`
 
 Convert caps represented by a comma-separated string to the object representation.
@@ -126,7 +128,7 @@ __Arguments__
 * **capStr** `String`  
 Comma-separated list of capabilities
 
-<a name="can-typecaps-method" />
+<a name="can-method-typecaps" />
 ### [can(type, caps)](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L461 "Defined at: src/javascript/runtime/Runtime.js:461") `static`
 
 Test the specified runtime for specific capabilities.
@@ -138,7 +140,7 @@ Runtime type (e.g. flash, html5, etc)
 * **caps** `String|Object`  
 Set of capabilities to check
 
-<a name="thatCan-capsruntimeOrder-method" />
+<a name="thatCan-method-capsruntimeOrder" />
 ### [thatCan(caps, [runtimeOrder])](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L487 "Defined at: src/javascript/runtime/Runtime.js:487") `static`
 
 Figure out a runtime that supports specified capabilities.
@@ -150,7 +152,7 @@ Set of capabilities to check
 * **[runtimeOrder]** `String`  
 Comma-separated list of runtimes to check against
 
-<a name="getMode-modeCapsrequiredCapsdefaultModebrowser-method" />
+<a name="getMode-method-modeCapsrequiredCapsdefaultModebrowser" />
 ### [getMode(modeCaps, [requiredCaps], [defaultMode='browser'])](/moxiecode/moxie/blob/master/src/javascript/runtime/Runtime.js#L507 "Defined at: src/javascript/runtime/Runtime.js:507") `static`
 
 Figure out an operational mode for the specified set of capabilities.

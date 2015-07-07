@@ -1,13 +1,15 @@
+_**Important!** This page is auto-generated from the comments in the source files. All changes will be overwritten! If you are looking to contribute, modify the comment in the corresponding source file instead._
+
 ### Table of Contents
-* [Constructor](#File-method)
+* [Constructor](#Constructor-method)
 * [Properties](#properties)
 	* [name](#name-property) 
 	* [relativePath](#relativePath-property) 
 	* [lastModifiedDate](#lastModifiedDate-property) 
 
 ## Constructor
-<a name="File-ruidfile-method" />
-### [File(ruid, file)](/moxiecode/moxie/blob/master/src/javascript/file/File.js#L16 "Defined at: src/javascript/file/File.js:16") 
+<a name="Constructor-method" />
+### [Constructor(ruid, file)](/moxiecode/moxie/blob/master/src/javascript/file/File.js#L16 "Defined at: src/javascript/file/File.js:16") 
 
 
 

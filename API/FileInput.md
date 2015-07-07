@@ -1,12 +1,14 @@
+_**Important!** This page is auto-generated from the comments in the source files. All changes will be overwritten! If you are looking to contribute, modify the comment in the corresponding source file instead._
+
 ### Table of Contents
-* [Constructor](#FileInput-method)
+* [Constructor](#Constructor-method)
 * [Properties](#properties)
 	* [files](#files-property) 
 * [Methods](#methods)
-	* [init()](#init--method) 
-	* [disable([state=true])](#disable-statetrue-method) 
-	* [refresh()](#refresh--method) 
-	* [destroy()](#destroy--method) 
+	* [init()](#init-method) 
+	* [disable([state=true])](#disable-method-statetrue) 
+	* [refresh()](#refresh-method) 
+	* [destroy()](#destroy-method) 
 * [Events](#events)
 	* [ready](#ready-event)
 	* [refresh](#refresh-event)
@@ -17,8 +19,8 @@
 	* [mouseup](#mouseup-event)
 
 ## Constructor
-<a name="FileInput-options-method" />
-### [FileInput(options)](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L22 "Defined at: src/javascript/file/FileInput.js:22") 
+<a name="Constructor-method" />
+### [Constructor(options)](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L22 "Defined at: src/javascript/file/FileInput.js:22") 
 
 Provides a convenient way to create cross-browser file-picker. Generates file selection dialog on click,
 converts selected files to _File_ objects, to be used in conjunction with _Image_, preloaded in memory
@@ -83,12 +85,12 @@ Array of selected mOxie.File objects
 <a name="methods" />
 ## Methods
 
-<a name="init--method" />
+<a name="init-method" />
 ### [init()](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L224 "Defined at: src/javascript/file/FileInput.js:224") 
 
 Initializes the file-picker, connects it to runtime and dispatches event ready when done.
 
-<a name="disable-statetrue-method" />
+<a name="disable-method-statetrue" />
 ### [disable([state=true])](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L272 "Defined at: src/javascript/file/FileInput.js:272") 
 
 Disables file-picker element, so that it doesn't react to mouse clicks.
@@ -98,12 +100,12 @@ __Arguments__
 * **[state=true]** `Boolean`  
 Disable component if - true, enable if - false
 
-<a name="refresh--method" />
+<a name="refresh-method" />
 ### [refresh()](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L286 "Defined at: src/javascript/file/FileInput.js:286") 
 
 Reposition and resize dialog trigger to match the position and size of browse_button element.
 
-<a name="destroy--method" />
+<a name="destroy-method" />
 ### [destroy()](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L296 "Defined at: src/javascript/file/FileInput.js:296") 
 
 Destroy component.
@@ -116,16 +118,31 @@ Destroy component.
 
 Dispatched when runtime is connected and file-picker is ready to be used.
 
+__Arguments__
+
+* **event** `Object`  
+
+
 <a name="refresh-event" />
 ### refresh
 
 Dispatched right after [ready](#event_ready) event, and whenever [refresh()](#method_refresh) is invoked. 
 Check [corresponding documentation entry](#method_refresh) for more info.
 
+__Arguments__
+
+* **event** `Object`  
+
+
 <a name="change-event" />
 ### change
 
 Dispatched when selection of files in the dialog is complete.
+
+__Arguments__
+
+* **event** `Object`  
+
 
 <a name="mouseenter-event" />
 ### mouseenter
@@ -133,20 +150,40 @@ Dispatched when selection of files in the dialog is complete.
 Dispatched when mouse cursor enters file-picker area. Can be used to style element
 accordingly.
 
+__Arguments__
+
+* **event** `Object`  
+
+
 <a name="mouseleave-event" />
 ### mouseleave
 
 Dispatched when mouse cursor leaves file-picker area. Can be used to style element
 accordingly.
 
+__Arguments__
+
+* **event** `Object`  
+
+
 <a name="mousedown-event" />
 ### mousedown
 
 Dispatched when functional mouse button is pressed on top of file-picker area.
 
+__Arguments__
+
+* **event** `Object`  
+
+
 <a name="mouseup-event" />
 ### mouseup
 
 Dispatched when functional mouse button is released on top of file-picker area.
+
+__Arguments__
+
+* **event** `Object`  
+
 
 

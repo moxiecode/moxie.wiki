@@ -1,5 +1,7 @@
+_**Important!** This page is auto-generated from the comments in the source files. All changes will be overwritten! If you are looking to contribute, modify the comment in the corresponding source file instead._
+
 ### Table of Contents
-* [Constructor](#FileDrop-method)
+* [Constructor](#Constructor-method)
 * [Events](#events)
 	* [ready](#ready-event)
 	* [dragenter](#dragenter-event)
@@ -8,8 +10,8 @@
 	* [error](#error-event)
 
 ## Constructor
-<a name="FileDrop-options-method" />
-### [FileDrop(options)](/moxiecode/moxie/blob/master/src/javascript/file/FileDrop.js#L22 "Defined at: src/javascript/file/FileDrop.js:22") 
+<a name="Constructor-method" />
+### [Constructor(options)](/moxiecode/moxie/blob/master/src/javascript/file/FileDrop.js#L22 "Defined at: src/javascript/file/FileDrop.js:22") 
 
 Turn arbitrary DOM element to a drop zone accepting files. Converts selected files to _File_ objects, to be used 
 in conjunction with _Image_, preloaded in memory with _FileReader_ or uploaded to a server through 
@@ -56,24 +58,49 @@ __Example__
 
 Dispatched when runtime is connected and drop zone is ready to accept files.
 
+__Arguments__
+
+* **event** `Object`  
+
+
 <a name="dragenter-event" />
 ### dragenter
 
 Dispatched when dragging cursor enters the drop zone.
+
+__Arguments__
+
+* **event** `Object`  
+
 
 <a name="dragleave-event" />
 ### dragleave
 
 Dispatched when dragging cursor leaves the drop zone.
 
+__Arguments__
+
+* **event** `Object`  
+
+
 <a name="drop-event" />
 ### drop
 
 Dispatched when file is dropped onto the drop zone.
 
+__Arguments__
+
+* **event** `Object`  
+
+
 <a name="error-event" />
 ### error
 
 Dispatched if error occurs.
+
+__Arguments__
+
+* **event** `Object`  
+
 
 
