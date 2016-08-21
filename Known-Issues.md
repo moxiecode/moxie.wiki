@@ -1,1 +1,2 @@
 * [Flash runtime does not write an extra CR/LF to end of the multipart request (#37)](https://github.com/moxiecode/moxie/issues/37)
+* [Cordova File plugin overrides native FileReader, breaking mOxies FileReader wrapper that depends on it (#149)](https://github.com/moxiecode/moxie/pull/149)
