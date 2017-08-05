@@ -1,86 +1,106 @@
 _**Important!** This page is auto-generated from the comments in the source files. All changes will be overwritten! If you are looking to contribute, modify the comment in the corresponding source file instead._
 
+#### Module: moxie.image.Image
+
 ### Table of Contents
 * [Constructor](#Constructor-method)
 * [Properties](#properties)
-	* [uid](#uid-property) 
-	* [ruid](#ruid-property) 
-	* [name](#name-property) 
-	* [size](#size-property) 
-	* [width](#width-property) 
-	* [height](#height-property) 
-	* [type](#type-property) 
-	* [meta](#meta-property) 
+	* [uid](#uid-property)  
+	* [ruid](#ruid-property)  
+	* [name](#name-property)  
+	* [size](#size-property)  
+	* [width](#width-property)  
+	* [height](#height-property)  
+	* [type](#type-property)  
+	* [meta](#meta-property)  
 * [Methods](#methods)
-	* [clone(src, [exact=false])](#clone-method-srcexactfalse) 
-	* [load(src, [mixed])](#load-method-srcmixed) 
-	* [downsize(opts)](#downsize-method-opts) 
-	* [crop(width, [height=width], [preserveHeaders=true])](#crop-method-widthheightwidthpreserveHeaderstrue) 
-	* [getAsBlob([type="image/jpeg"], [quality=90])](#getAsBlob-method-typeimagejpegquality90) 
-	* [getAsDataURL([type="image/jpeg"], [quality=90])](#getAsDataURL-method-typeimagejpegquality90) 
-	* [getAsBinaryString([type="image/jpeg"], [quality=90])](#getAsBinaryString-method-typeimagejpegquality90) 
-	* [embed(el, [opts], [type="image/jpeg"], [quality=90], [crop=false])](#embed-method-eloptstypeimagejpegquality90cropfalse) 
-	* [destroy()](#destroy-method) 
+	* [clone(src, [exact=false])](#clone-method-srcexactfalse)  
+	* [load(src, [mixed])](#load-method-srcmixed)  
+	* [resize(options)](#resize-method-options)  
+	* [downsize()](#downsize-method)  *(deprecated: use resize())*
+	* [crop(width, [height=width], [preserveHeaders=true])](#crop-method-widthheightwidthpreserveHeaderstrue)  
+	* [getAsBlob([type="image/jpeg"], [quality=90])](#getAsBlob-method-typeimagejpegquality90)  
+	* [getAsDataURL([type="image/jpeg"], [quality=90])](#getAsDataURL-method-typeimagejpegquality90)  
+	* [getAsBinaryString([type="image/jpeg"], [quality=90])](#getAsBinaryString-method-typeimagejpegquality90)  
+	* [embed(el, [options])](#embed-method-eloptions)  
+	* [destroy()](#destroy-method)  
 * [Events](#events)
-	* [load](#load-event)
-	* [resize](#resize-event)
-	* [embedded](#embedded-event)
+	* [load](#load-event) 
+	* [resize](#resize-event) 
+	* [embedded](#embedded-event) 
 
 ## Constructor
 <a name="Constructor-method" />
-### [Image()](/moxiecode/moxie/blob/master/src/javascript/image/Image.js#L26 "Defined at: src/javascript/image/Image.js:26") 
+
+### [moxie/image/Image()](/moxiecode/moxie/blob/master/src\javascript\image\Image.js#L26 "Defined at: src\javascript\image\Image.js:26") 
 
 Image preloading and manipulation utility. Additionally it provides access to image meta info (Exif, GPS) and raw binary data.
 
-<a name="properties" />
 ## Properties
 
 <a name="uid-property" />
-### [uid](/moxiecode/moxie/blob/master/src/javascript/image/Image.js#L69 "Defined at: src/javascript/image/Image.js:69") 
+
+### [uid](/moxiecode/moxie/blob/master/src\javascript\image\Image.js#L69 "Defined at: src\javascript\image\Image.js:69") 
+##### 
 
 Unique id of the component
 
 <a name="ruid-property" />
-### [ruid](/moxiecode/moxie/blob/master/src/javascript/image/Image.js#L77 "Defined at: src/javascript/image/Image.js:77") 
+
+### [ruid](/moxiecode/moxie/blob/master/src\javascript\image\Image.js#L77 "Defined at: src\javascript\image\Image.js:77") 
+##### 
 
 Unique id of the connected runtime, if any.
 
 <a name="name-property" />
-### [name](/moxiecode/moxie/blob/master/src/javascript/image/Image.js#L85 "Defined at: src/javascript/image/Image.js:85") 
+
+### [name](/moxiecode/moxie/blob/master/src\javascript\image\Image.js#L85 "Defined at: src\javascript\image\Image.js:85") 
+##### 
 
 Name of the file, that was used to create an image, if available. If not equals to empty string.
 
 <a name="size-property" />
-### [size](/moxiecode/moxie/blob/master/src/javascript/image/Image.js#L94 "Defined at: src/javascript/image/Image.js:94") 
+
+### [size](/moxiecode/moxie/blob/master/src\javascript\image\Image.js#L94 "Defined at: src\javascript\image\Image.js:94") 
+##### 
 
 Size of the image in bytes. Actual value is set only after image is preloaded.
 
 <a name="width-property" />
-### [width](/moxiecode/moxie/blob/master/src/javascript/image/Image.js#L103 "Defined at: src/javascript/image/Image.js:103") 
+
+### [width](/moxiecode/moxie/blob/master/src\javascript\image\Image.js#L103 "Defined at: src\javascript\image\Image.js:103") 
+##### 
 
 Width of the image. Actual value is set only after image is preloaded.
 
 <a name="height-property" />
-### [height](/moxiecode/moxie/blob/master/src/javascript/image/Image.js#L112 "Defined at: src/javascript/image/Image.js:112") 
+
+### [height](/moxiecode/moxie/blob/master/src\javascript\image\Image.js#L112 "Defined at: src\javascript\image\Image.js:112") 
+##### 
 
 Height of the image. Actual value is set only after image is preloaded.
 
 <a name="type-property" />
-### [type](/moxiecode/moxie/blob/master/src/javascript/image/Image.js#L121 "Defined at: src/javascript/image/Image.js:121") 
+
+### [type](/moxiecode/moxie/blob/master/src\javascript\image\Image.js#L121 "Defined at: src\javascript\image\Image.js:121") 
+##### 
 
 Mime type of the image. Currently only image/jpeg and image/png are supported. Actual value is set only after image is preloaded.
 
 <a name="meta-property" />
-### [meta](/moxiecode/moxie/blob/master/src/javascript/image/Image.js#L130 "Defined at: src/javascript/image/Image.js:130") 
+
+### [meta](/moxiecode/moxie/blob/master/src\javascript\image\Image.js#L130 "Defined at: src\javascript\image\Image.js:130") 
+##### 
 
 Holds meta info (Exif, GPS). Is populated only for image/jpeg. Actual value is set only after image is preloaded.
 
 
-<a name="methods" />
 ## Methods
 
 <a name="clone-method-srcexactfalse" />
-### [clone(src, [exact=false])](/moxiecode/moxie/blob/master/src/javascript/image/Image.js#L139 "Defined at: src/javascript/image/Image.js:139") 
+
+### [clone(src, [exact=false])](/moxiecode/moxie/blob/master/src\javascript\image\Image.js#L139 "Defined at: src\javascript\image\Image.js:139") 
+##### 
 
 Alias for load method, that takes another mOxie.Image object as a source (see load).
 
@@ -92,7 +112,9 @@ Source for the image
 Whether to activate in-depth clone mode
 
 <a name="load-method-srcmixed" />
-### [load(src, [mixed])](/moxiecode/moxie/blob/master/src/javascript/image/Image.js#L150 "Defined at: src/javascript/image/Image.js:150") 
+
+### [load(src, [mixed])](/moxiecode/moxie/blob/master/src\javascript\image\Image.js#L150 "Defined at: src\javascript\image\Image.js:150") 
+##### 
 
 Loads image from various sources. Currently the source for new image can be: mOxie.Image, mOxie.Blob/mOxie.File, 
 native Blob/File, dataUrl or URL. Depending on the type of the source, arguments - differ. When source is URL, 
@@ -126,28 +148,48 @@ __Example__
 ```
 
 
-<a name="downsize-method-opts" />
-### [downsize(opts)](/moxiecode/moxie/blob/master/src/javascript/image/Image.js#L181 "Defined at: src/javascript/image/Image.js:181") 
+<a name="resize-method-options" />
 
-Downsizes the image to fit the specified width/height. If crop is supplied, image will be cropped to exact dimensions.
+### [resize(options)](/moxiecode/moxie/blob/master/src\javascript\image\Image.js#L182 "Defined at: src\javascript\image\Image.js:182") 
+##### 
+
+Resizes the image to fit the specified width/height. If crop is specified, image will also be 
+cropped to the exact dimensions.
 
 __Arguments__
 
-* **opts** `Object`  
+* **options** `Object`  
 
 	* **width** `Number`  
 	Resulting width
 	* **[height=width]** `Number`  
 	Resulting height (optional, if not supplied will default to width)
-	* **[crop=false]** `Boolean`  
-	Whether to crop the image to exact dimensions
+	* **[type='image/jpeg']** `String`  
+	MIME type of the resulting image
+	* **[quality=90]** `Number`  
+	In the case of JPEG, controls the quality of resulting image
+	* **[crop='cc']** `Boolean`  
+	If not falsy, image will be cropped, by default from center
+	* **[fit=true]** `Boolean`  
+	In case of crop whether to upscale the image to fit the exact dimensions
 	* **[preserveHeaders=true]** `Boolean`  
 	Whether to preserve meta headers (on JPEGs after resize)
-	* **[resample=false]** `String`  
-	Resampling algorithm to use for resizing
+	* **[resample='default']** `String`  
+	Resampling algorithm to use during resize
+	* **[multipass=true]** `Boolean`  
+	Whether to scale the image in steps (results in better quality)
+
+<a name="downsize-method" />
+
+### [downsize()](/moxiecode/moxie/blob/master/src\javascript\image\Image.js#L338 "Defined at: src\javascript\image\Image.js:338") 
+##### *(deprecated: use resize())*
+
+Downsizes the image to fit the specified width/height. If crop is supplied, image will be cropped to exact dimensions.
 
 <a name="crop-method-widthheightwidthpreserveHeaderstrue" />
-### [crop(width, [height=width], [preserveHeaders=true])](/moxiecode/moxie/blob/master/src/javascript/image/Image.js#L232 "Defined at: src/javascript/image/Image.js:232") 
+
+### [crop(width, [height=width], [preserveHeaders=true])](/moxiecode/moxie/blob/master/src\javascript\image\Image.js#L370 "Defined at: src\javascript\image\Image.js:370") 
+##### 
 
 Alias for downsize(width, height, true). (see downsize)
 
@@ -161,7 +203,9 @@ Resulting height (optional, if not supplied will default to width)
 Whether to preserve meta headers (on JPEGs after resize)
 
 <a name="getAsBlob-method-typeimagejpegquality90" />
-### [getAsBlob([type="image/jpeg"], [quality=90])](/moxiecode/moxie/blob/master/src/javascript/image/Image.js#L253 "Defined at: src/javascript/image/Image.js:253") 
+
+### [getAsBlob([type="image/jpeg"], [quality=90])](/moxiecode/moxie/blob/master/src\javascript\image\Image.js#L389 "Defined at: src\javascript\image\Image.js:389") 
+##### 
 
 Retrieves image in it's current state as mOxie.Blob object. Cannot be run on empty or image in progress (throws
 DOMException.INVALID_STATE_ERR).
@@ -174,7 +218,9 @@ Mime type of resulting blob. Can either be image/jpeg or image/png
 Applicable only together with mime type image/jpeg
 
 <a name="getAsDataURL-method-typeimagejpegquality90" />
-### [getAsDataURL([type="image/jpeg"], [quality=90])](/moxiecode/moxie/blob/master/src/javascript/image/Image.js#L269 "Defined at: src/javascript/image/Image.js:269") 
+
+### [getAsDataURL([type="image/jpeg"], [quality=90])](/moxiecode/moxie/blob/master/src\javascript\image\Image.js#L405 "Defined at: src\javascript\image\Image.js:405") 
+##### 
 
 Retrieves image in it's current state as dataURL string. Cannot be run on empty or image in progress (throws
 DOMException.INVALID_STATE_ERR).
@@ -187,7 +233,9 @@ Mime type of resulting blob. Can either be image/jpeg or image/png
 Applicable only together with mime type image/jpeg
 
 <a name="getAsBinaryString-method-typeimagejpegquality90" />
-### [getAsBinaryString([type="image/jpeg"], [quality=90])](/moxiecode/moxie/blob/master/src/javascript/image/Image.js#L285 "Defined at: src/javascript/image/Image.js:285") 
+
+### [getAsBinaryString([type="image/jpeg"], [quality=90])](/moxiecode/moxie/blob/master/src\javascript\image\Image.js#L421 "Defined at: src\javascript\image\Image.js:421") 
+##### 
 
 Retrieves image in it's current state as binary string. Cannot be run on empty or image in progress (throws
 DOMException.INVALID_STATE_ERR).
@@ -199,8 +247,10 @@ Mime type of resulting blob. Can either be image/jpeg or image/png
 * **[quality=90]** `Number`  
 Applicable only together with mime type image/jpeg
 
-<a name="embed-method-eloptstypeimagejpegquality90cropfalse" />
-### [embed(el, [opts], [type="image/jpeg"], [quality=90], [crop=false])](/moxiecode/moxie/blob/master/src/javascript/image/Image.js#L299 "Defined at: src/javascript/image/Image.js:299") 
+<a name="embed-method-eloptions" />
+
+### [embed(el, [options])](/moxiecode/moxie/blob/master/src\javascript\image\Image.js#L435 "Defined at: src\javascript\image\Image.js:435") 
+##### 
 
 Embeds a visual representation of the image into the specified node. Depending on the runtime, 
 it might be a canvas, an img node or a thrid party shim object (Flash or SilverLight - very rare, 
@@ -210,29 +260,32 @@ __Arguments__
 
 * **el** `DOMElement`  
 DOM element to insert the image object into
-* **[opts]** `Object`  
+* **[options]** `Object`  
 
 	* **[width]** `Number`  
 	The width of an embed (defaults to the image width)
 	* **[height]** `Number`  
 	The height of an embed (defaults to the image height)
-* **[type="image/jpeg"]** `String`  
-Mime type
-* **[quality=90]** `Number`  
-Quality of an embed, if mime type is image/jpeg
-* **[crop=false]** `Boolean`  
-Whether to crop an embed to the specified dimensions
+	* **[type="image/jpeg"]** `String`  
+	Mime type
+	* **[quality=90]** `Number`  
+	Quality of an embed, if mime type is image/jpeg
+	* **[crop=false]** `Boolean`  
+	Whether to crop an embed to the specified dimensions
 
 <a name="destroy-method" />
-### [destroy()](/moxiecode/moxie/blob/master/src/javascript/image/Image.js#L430 "Defined at: src/javascript/image/Image.js:430") 
+
+### [destroy()](/moxiecode/moxie/blob/master/src\javascript\image\Image.js#L566 "Defined at: src\javascript\image\Image.js:566") 
+##### 
 
 Properly destroys the image and frees resources in use. If any. Recommended way to dispose mOxie.Image object.
 
 
-<a name="events" />
 ## Events
 <a name="load-event" />
+
 ### load
+##### 
 
 Dispatched when loading is complete.
 
@@ -242,7 +295,9 @@ __Arguments__
 
 
 <a name="resize-event" />
+
 ### resize
+##### 
 
 Dispatched when resize operation is complete.
 
@@ -252,7 +307,9 @@ __Arguments__
 
 
 <a name="embedded-event" />
+
 ### embedded
+##### 
 
 Dispatched when visual representation of the image is successfully embedded
 into the corresponsing container.

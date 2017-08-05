@@ -1,44 +1,51 @@
 _**Important!** This page is auto-generated from the comments in the source files. All changes will be overwritten! If you are looking to contribute, modify the comment in the corresponding source file instead._
 
+#### Module: moxie.xhr.XMLHttpRequest
+
 ### Table of Contents
 * [Constructor](#Constructor-method)
 * [Properties](#properties)
-	* [timeout](#timeout-property) 
-	* [readyState](#readyState-property) 
-	* [withCredentials](#withCredentials-property) 
-	* [status](#status-property) 
-	* [statusText](#statusText-property) 
-	* [responseType](#responseType-property) 
-	* [responseXML](#responseXML-property) 
-	* [responseText](#responseText-property) 
-	* [response](#response-property) 
-	* [uid](#uid-property) 
-	* [upload](#upload-property) 
+	* [timeout](#timeout-property)  
+	* [readyState](#readyState-property)  
+	* [withCredentials](#withCredentials-property)  
+	* [status](#status-property)  
+	* [statusText](#statusText-property)  
+	* [responseType](#responseType-property)  
+	* [responseXML](#responseXML-property)  
+	* [responseText](#responseText-property)  
+	* [response](#response-property)  
+	* [uid](#uid-property)  
+	* [upload](#upload-property)  
 * [Methods](#methods)
-	* [open(method, url, [async=true], [user], [password])](#open-method-methodurlasynctrueuserpassword) 
-	* [setRequestHeader(header, value)](#setRequestHeader-method-headervalue) 
-	* [getAllResponseHeaders()](#getAllResponseHeaders-method) 
-	* [getResponseHeader(header)](#getResponseHeader-method-header) 
-	* [overrideMimeType()](#overrideMimeType-method) 
-	* [send([data], [options])](#send-method-dataoptions) 
-	* [abort()](#abort-method) 
+	* [open(method, url, [async=true], [user], [password])](#open-method-methodurlasynctrueuserpassword)  
+	* [setRequestHeader(header, value)](#setRequestHeader-method-headervalue)  
+	* [hasRequestHeader(header)](#hasRequestHeader-method-header)  
+	* [getAllResponseHeaders()](#getAllResponseHeaders-method)  
+	* [getResponseHeader(header)](#getResponseHeader-method-header)  
+	* [overrideMimeType()](#overrideMimeType-method)  
+	* [send([data], [options])](#send-method-dataoptions)  
+	* [abort()](#abort-method)  
 
 ## Constructor
 <a name="Constructor-method" />
-### [XMLHttpRequest()](/moxiecode/moxie/blob/master/src/javascript/xhr/XMLHttpRequest.js#L90 "Defined at: src/javascript/xhr/XMLHttpRequest.js:90") 
+
+### [moxie/xhr/XMLHttpRequest()](/moxiecode/moxie/blob/master/src\javascript\xhr\XMLHttpRequest.js#L90 "Defined at: src\javascript\xhr\XMLHttpRequest.js:90") 
 
 Implementation of XMLHttpRequest
 
-<a name="properties" />
 ## Properties
 
 <a name="timeout-property" />
-### [timeout](/moxiecode/moxie/blob/master/src/javascript/xhr/XMLHttpRequest.js#L122 "Defined at: src/javascript/xhr/XMLHttpRequest.js:122") 
+
+### [timeout](/moxiecode/moxie/blob/master/src\javascript\xhr\XMLHttpRequest.js#L122 "Defined at: src\javascript\xhr\XMLHttpRequest.js:122") 
+##### 
 
 The amount of milliseconds a request can take before being terminated. Initially zero. Zero means there is no timeout.
 
 <a name="readyState-property" />
-### [readyState](/moxiecode/moxie/blob/master/src/javascript/xhr/XMLHttpRequest.js#L131 "Defined at: src/javascript/xhr/XMLHttpRequest.js:131") 
+
+### [readyState](/moxiecode/moxie/blob/master/src\javascript\xhr\XMLHttpRequest.js#L131 "Defined at: src\javascript\xhr\XMLHttpRequest.js:131") 
+##### 
 
 Current state, can take following values:
 UNSENT (numeric value 0)
@@ -56,63 +63,82 @@ The response entity body is being received.
 DONE (numeric value 4)
 
 <a name="withCredentials-property" />
-### [withCredentials](/moxiecode/moxie/blob/master/src/javascript/xhr/XMLHttpRequest.js#L153 "Defined at: src/javascript/xhr/XMLHttpRequest.js:153") 
+
+### [withCredentials](/moxiecode/moxie/blob/master/src\javascript\xhr\XMLHttpRequest.js#L153 "Defined at: src\javascript\xhr\XMLHttpRequest.js:153") 
+##### 
 
 True when user credentials are to be included in a cross-origin request. False when they are to be excluded
 in a cross-origin request and when cookies are to be ignored in its response. Initially false.
 
 <a name="status-property" />
-### [status](/moxiecode/moxie/blob/master/src/javascript/xhr/XMLHttpRequest.js#L163 "Defined at: src/javascript/xhr/XMLHttpRequest.js:163") 
+
+### [status](/moxiecode/moxie/blob/master/src\javascript\xhr\XMLHttpRequest.js#L163 "Defined at: src\javascript\xhr\XMLHttpRequest.js:163") 
+##### 
 
 Returns the HTTP status code.
 
 <a name="statusText-property" />
-### [statusText](/moxiecode/moxie/blob/master/src/javascript/xhr/XMLHttpRequest.js#L172 "Defined at: src/javascript/xhr/XMLHttpRequest.js:172") 
+
+### [statusText](/moxiecode/moxie/blob/master/src\javascript\xhr\XMLHttpRequest.js#L172 "Defined at: src\javascript\xhr\XMLHttpRequest.js:172") 
+##### 
 
 Returns the HTTP status text.
 
 <a name="responseType-property" />
-### [responseType](/moxiecode/moxie/blob/master/src/javascript/xhr/XMLHttpRequest.js#L180 "Defined at: src/javascript/xhr/XMLHttpRequest.js:180") 
+
+### [responseType](/moxiecode/moxie/blob/master/src\javascript\xhr\XMLHttpRequest.js#L180 "Defined at: src\javascript\xhr\XMLHttpRequest.js:180") 
+##### 
 
 Returns the response type. Can be set to change the response type. Values are:
 the empty string (default), "arraybuffer", "blob", "document", "json", and "text".
 
 <a name="responseXML-property" />
-### [responseXML](/moxiecode/moxie/blob/master/src/javascript/xhr/XMLHttpRequest.js#L189 "Defined at: src/javascript/xhr/XMLHttpRequest.js:189") 
+
+### [responseXML](/moxiecode/moxie/blob/master/src\javascript\xhr\XMLHttpRequest.js#L189 "Defined at: src\javascript\xhr\XMLHttpRequest.js:189") 
+##### 
 
 Returns the document response entity body.
 
 Throws an "InvalidStateError" exception if responseType is not the empty string or "document".
 
 <a name="responseText-property" />
-### [responseText](/moxiecode/moxie/blob/master/src/javascript/xhr/XMLHttpRequest.js#L199 "Defined at: src/javascript/xhr/XMLHttpRequest.js:199") 
+
+### [responseText](/moxiecode/moxie/blob/master/src\javascript\xhr\XMLHttpRequest.js#L199 "Defined at: src\javascript\xhr\XMLHttpRequest.js:199") 
+##### 
 
 Returns the text response entity body.
 
 Throws an "InvalidStateError" exception if responseType is not the empty string or "text".
 
 <a name="response-property" />
-### [response](/moxiecode/moxie/blob/master/src/javascript/xhr/XMLHttpRequest.js#L209 "Defined at: src/javascript/xhr/XMLHttpRequest.js:209") 
+
+### [response](/moxiecode/moxie/blob/master/src\javascript\xhr\XMLHttpRequest.js#L209 "Defined at: src\javascript\xhr\XMLHttpRequest.js:209") 
+##### 
 
 Returns the response entity body (http://www.w3.org/TR/XMLHttpRequest/#response-entity-body).
 Can become: ArrayBuffer, Blob, Document, JSON, Text
 
 <a name="uid-property" />
-### [uid](/moxiecode/moxie/blob/master/src/javascript/xhr/XMLHttpRequest.js#L251 "Defined at: src/javascript/xhr/XMLHttpRequest.js:251") 
+
+### [uid](/moxiecode/moxie/blob/master/src\javascript\xhr\XMLHttpRequest.js#L251 "Defined at: src\javascript\xhr\XMLHttpRequest.js:251") 
+##### 
 
 Unique id of the component
 
 <a name="upload-property" />
-### [upload](/moxiecode/moxie/blob/master/src/javascript/xhr/XMLHttpRequest.js#L259 "Defined at: src/javascript/xhr/XMLHttpRequest.js:259") 
+
+### [upload](/moxiecode/moxie/blob/master/src\javascript\xhr\XMLHttpRequest.js#L259 "Defined at: src\javascript\xhr\XMLHttpRequest.js:259") 
+##### 
 
 Target for Upload events
 
 
-<a name="methods" />
 ## Methods
 
 <a name="open-method-methodurlasynctrueuserpassword" />
-### [open(method, url, [async=true], [user], [password])](/moxiecode/moxie/blob/master/src/javascript/xhr/XMLHttpRequest.js#L268 "Defined at: src/javascript/xhr/XMLHttpRequest.js:268") 
+
+### [open(method, url, [async=true], [user], [password])](/moxiecode/moxie/blob/master/src\javascript\xhr\XMLHttpRequest.js#L268 "Defined at: src\javascript\xhr\XMLHttpRequest.js:268") 
+##### 
 
 Sets the request method, request URL, synchronous flag, request username, and request password.
 
@@ -143,7 +169,9 @@ Username to use in HTTP authentication process on server-side
 Password to use in HTTP authentication process on server-side
 
 <a name="setRequestHeader-method-headervalue" />
-### [setRequestHeader(header, value)](/moxiecode/moxie/blob/master/src/javascript/xhr/XMLHttpRequest.js#L359 "Defined at: src/javascript/xhr/XMLHttpRequest.js:359") 
+
+### [setRequestHeader(header, value)](/moxiecode/moxie/blob/master/src\javascript\xhr\XMLHttpRequest.js#L359 "Defined at: src\javascript\xhr\XMLHttpRequest.js:359") 
+##### 
 
 Appends an header to the list of author request headers, or if header is already
 in the list of author request headers, combines its value with value.
@@ -159,15 +187,32 @@ __Arguments__
 * **value** `String|Number`  
 
 
+<a name="hasRequestHeader-method-header" />
+
+### [hasRequestHeader(header)](/moxiecode/moxie/blob/master/src\javascript\xhr\XMLHttpRequest.js#L432 "Defined at: src\javascript\xhr\XMLHttpRequest.js:432") 
+##### 
+
+Test if the specified header is already set on this request.
+Returns a header value or boolean false if it's not yet set.
+
+__Arguments__
+
+* **header** `String`  
+Name of the header to test
+
 <a name="getAllResponseHeaders-method" />
-### [getAllResponseHeaders()](/moxiecode/moxie/blob/master/src/javascript/xhr/XMLHttpRequest.js#L432 "Defined at: src/javascript/xhr/XMLHttpRequest.js:432") 
+
+### [getAllResponseHeaders()](/moxiecode/moxie/blob/master/src\javascript\xhr\XMLHttpRequest.js#L444 "Defined at: src\javascript\xhr\XMLHttpRequest.js:444") 
+##### 
 
 Returns all headers from the response, with the exception of those whose field name is Set-Cookie or Set-Cookie2.
 
 <a name="getResponseHeader-method-header" />
-### [getResponseHeader(header)](/moxiecode/moxie/blob/master/src/javascript/xhr/XMLHttpRequest.js#L442 "Defined at: src/javascript/xhr/XMLHttpRequest.js:442") 
 
-Returns the header field value from the response of which the field name matches header, 
+### [getResponseHeader(header)](/moxiecode/moxie/blob/master/src\javascript\xhr\XMLHttpRequest.js#L454 "Defined at: src\javascript\xhr\XMLHttpRequest.js:454") 
+##### 
+
+Returns the header field value from the response of which the field name matches header,
 unless the field name is Set-Cookie or Set-Cookie2.
 
 __Arguments__
@@ -176,7 +221,9 @@ __Arguments__
 
 
 <a name="overrideMimeType-method" />
-### [overrideMimeType()](/moxiecode/moxie/blob/master/src/javascript/xhr/XMLHttpRequest.js#L479 "Defined at: src/javascript/xhr/XMLHttpRequest.js:479") 
+
+### [overrideMimeType()](/moxiecode/moxie/blob/master/src\javascript\xhr\XMLHttpRequest.js#L491 "Defined at: src\javascript\xhr\XMLHttpRequest.js:491") 
+##### 
 
 Sets the Content-Type header for the response to mime.
 Throws an "InvalidStateError" exception if the state is LOADING or DONE.
@@ -186,7 +233,9 @@ __Arguments__
 
 
 <a name="send-method-dataoptions" />
-### [send([data], [options])](/moxiecode/moxie/blob/master/src/javascript/xhr/XMLHttpRequest.js#L514 "Defined at: src/javascript/xhr/XMLHttpRequest.js:514") 
+
+### [send([data], [options])](/moxiecode/moxie/blob/master/src\javascript\xhr\XMLHttpRequest.js#L526 "Defined at: src\javascript\xhr\XMLHttpRequest.js:526") 
+##### 
 
 Initiates the request. The optional argument provides the request entity body.
 The argument is ignored if request method is GET or HEAD.
@@ -201,7 +250,9 @@ Request entity body
 Set of requirements and pre-requisities for runtime initialization
 
 <a name="abort-method" />
-### [abort()](/moxiecode/moxie/blob/master/src/javascript/xhr/XMLHttpRequest.js#L590 "Defined at: src/javascript/xhr/XMLHttpRequest.js:590") 
+
+### [abort()](/moxiecode/moxie/blob/master/src\javascript\xhr\XMLHttpRequest.js#L602 "Defined at: src\javascript\xhr\XMLHttpRequest.js:602") 
+##### 
 
 Cancels any network activity.
 

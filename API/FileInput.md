@@ -1,26 +1,31 @@
 _**Important!** This page is auto-generated from the comments in the source files. All changes will be overwritten! If you are looking to contribute, modify the comment in the corresponding source file instead._
 
+#### Module: moxie.file.FileInput
+
 ### Table of Contents
 * [Constructor](#Constructor-method)
 * [Properties](#properties)
-	* [files](#files-property) 
+	* [files](#files-property)  
 * [Methods](#methods)
-	* [init()](#init-method) 
-	* [disable([state=true])](#disable-method-statetrue) 
-	* [refresh()](#refresh-method) 
-	* [destroy()](#destroy-method) 
+	* [init()](#init-method)  
+	* [getOption()](#getOption-method)  
+	* [setOption()](#setOption-method)  
+	* [disable([state=true])](#disable-method-statetrue)  
+	* [refresh()](#refresh-method)  
+	* [destroy()](#destroy-method)  
 * [Events](#events)
-	* [ready](#ready-event)
-	* [refresh](#refresh-event)
-	* [change](#change-event)
-	* [mouseenter](#mouseenter-event)
-	* [mouseleave](#mouseleave-event)
-	* [mousedown](#mousedown-event)
-	* [mouseup](#mouseup-event)
+	* [ready](#ready-event) 
+	* [refresh](#refresh-event) 
+	* [change](#change-event) 
+	* [mouseenter](#mouseenter-event) 
+	* [mouseleave](#mouseleave-event) 
+	* [mousedown](#mousedown-event) 
+	* [mouseup](#mouseup-event) 
 
 ## Constructor
 <a name="Constructor-method" />
-### [FileInput(options)](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L22 "Defined at: src/javascript/file/FileInput.js:22") 
+
+### [moxie/file/FileInput(options)](/moxiecode/moxie/blob/master/src\javascript\file\FileInput.js#L22 "Defined at: src\javascript\file\FileInput.js:22") 
 
 Provides a convenient way to create cross-browser file-picker. Generates file selection dialog on click,
 converts selected files to _File_ objects, to be used in conjunction with _Image_, preloaded in memory
@@ -34,8 +39,6 @@ If options is string or node, argument is considered as _browse\_button_.
 	DOM Element to turn into file picker.
 	* **[accept]** `Array`  
 	Array of mime types to accept. By default accepts all.
-	* **[file='file']** `String`  
-	Name of the file field (not the filename).
 	* **[multiple=false]** `Boolean`  
 	Enable selection of multiple files.
 	* **[directory=false]** `Boolean`  
@@ -73,25 +76,49 @@ __Example__
 ```
 
 
-<a name="properties" />
 ## Properties
 
 <a name="files-property" />
-### [files](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L215 "Defined at: src/javascript/file/FileInput.js:215") 
+
+### [files](/moxiecode/moxie/blob/master/src\javascript\file\FileInput.js#L212 "Defined at: src\javascript\file\FileInput.js:212") 
+##### 
 
 Array of selected mOxie.File objects
 
 
-<a name="methods" />
 ## Methods
 
 <a name="init-method" />
-### [init()](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L224 "Defined at: src/javascript/file/FileInput.js:224") 
+
+### [init()](/moxiecode/moxie/blob/master/src\javascript\file\FileInput.js#L221 "Defined at: src\javascript\file\FileInput.js:221") 
+##### 
 
 Initializes the file-picker, connects it to runtime and dispatches event ready when done.
 
+<a name="getOption-method" />
+
+### [getOption()](/moxiecode/moxie/blob/master/src\javascript\file\FileInput.js#L274 "Defined at: src\javascript\file\FileInput.js:274") 
+##### 
+
+Get current option value by its name
+
+__Arguments__
+
+
+<a name="setOption-method" />
+
+### [setOption()](/moxiecode/moxie/blob/master/src\javascript\file\FileInput.js#L286 "Defined at: src\javascript\file\FileInput.js:286") 
+##### 
+
+Sets a new value for the option specified by name
+
+__Arguments__
+
+
 <a name="disable-method-statetrue" />
-### [disable([state=true])](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L272 "Defined at: src/javascript/file/FileInput.js:272") 
+
+### [disable([state=true])](/moxiecode/moxie/blob/master/src\javascript\file\FileInput.js#L318 "Defined at: src\javascript\file\FileInput.js:318") 
+##### 
 
 Disables file-picker element, so that it doesn't react to mouse clicks.
 
@@ -101,20 +128,25 @@ __Arguments__
 Disable component if - true, enable if - false
 
 <a name="refresh-method" />
-### [refresh()](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L286 "Defined at: src/javascript/file/FileInput.js:286") 
+
+### [refresh()](/moxiecode/moxie/blob/master/src\javascript\file\FileInput.js#L332 "Defined at: src\javascript\file\FileInput.js:332") 
+##### 
 
 Reposition and resize dialog trigger to match the position and size of browse_button element.
 
 <a name="destroy-method" />
-### [destroy()](/moxiecode/moxie/blob/master/src/javascript/file/FileInput.js#L296 "Defined at: src/javascript/file/FileInput.js:296") 
+
+### [destroy()](/moxiecode/moxie/blob/master/src\javascript\file\FileInput.js#L342 "Defined at: src\javascript\file\FileInput.js:342") 
+##### 
 
 Destroy component.
 
 
-<a name="events" />
 ## Events
 <a name="ready-event" />
+
 ### ready
+##### 
 
 Dispatched when runtime is connected and file-picker is ready to be used.
 
@@ -124,7 +156,9 @@ __Arguments__
 
 
 <a name="refresh-event" />
+
 ### refresh
+##### 
 
 Dispatched right after [ready](#event_ready) event, and whenever [refresh()](#method_refresh) is invoked. 
 Check [corresponding documentation entry](#method_refresh) for more info.
@@ -135,7 +169,9 @@ __Arguments__
 
 
 <a name="change-event" />
+
 ### change
+##### 
 
 Dispatched when selection of files in the dialog is complete.
 
@@ -145,7 +181,9 @@ __Arguments__
 
 
 <a name="mouseenter-event" />
+
 ### mouseenter
+##### 
 
 Dispatched when mouse cursor enters file-picker area. Can be used to style element
 accordingly.
@@ -156,7 +194,9 @@ __Arguments__
 
 
 <a name="mouseleave-event" />
+
 ### mouseleave
+##### 
 
 Dispatched when mouse cursor leaves file-picker area. Can be used to style element
 accordingly.
@@ -167,7 +207,9 @@ __Arguments__
 
 
 <a name="mousedown-event" />
+
 ### mousedown
+##### 
 
 Dispatched when functional mouse button is pressed on top of file-picker area.
 
@@ -177,7 +219,9 @@ __Arguments__
 
 
 <a name="mouseup-event" />
+
 ### mouseup
+##### 
 
 Dispatched when functional mouse button is released on top of file-picker area.
 
