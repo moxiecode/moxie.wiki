@@ -6,7 +6,7 @@ _**Important!** This page is auto-generated from the comments in the source file
 * [Methods](#methods)
 	* [parseUrl(url)](#parseUrl-method-url) `static` 
 	* [resolveUrl(url)](#resolveUrl-method-url) `static` 
-	* [hasSameOrigin(url)](#hasSameOrigin-method-url)  
+	* [hasSameOrigin(url)](#hasSameOrigin-method-url) `static` 
 
 ## Methods
 
@@ -37,7 +37,7 @@ Either absolute or relative, or a result of parseUrl call
 
 <a name="hasSameOrigin-method-url" />
 
-### [hasSameOrigin(url)](/moxiecode/moxie/blob/master/src\javascript\core\utils\Url.js#L119 "Defined at: src\javascript\core\utils\Url.js:119") 
+### [hasSameOrigin(url)](/moxiecode/moxie/blob/master/src\javascript\core\utils\Url.js#L119 "Defined at: src\javascript\core\utils\Url.js:119") `static`
 ##### 
 
 Check if specified url has the same origin as the current document
