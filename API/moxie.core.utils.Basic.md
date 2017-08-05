@@ -3,7 +3,6 @@ _**Important!** This page is auto-generated from the comments in the source file
 ### Module: _moxie.core.utils.Basic_
 
 ### Table of Contents
-* [Constructor](#Constructor-method)
 * [Methods](#methods)
 	* [typeOf(o)](#typeOf-method-o) `static` 
 	* [extend(target, [obj])](#extend-method-targetobj) `static` 

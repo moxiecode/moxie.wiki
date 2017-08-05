@@ -3,7 +3,6 @@ _**Important!** This page is auto-generated from the comments in the source file
 ### Module: _moxie.core.utils.Dom_
 
 ### Table of Contents
-* [Constructor](#Constructor-method)
 * [Methods](#methods)
 	* [get(id)](#get-method-id)  
 	* [hasClass(obj, name)](#hasClass-method-objname) `static` 

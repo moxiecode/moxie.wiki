@@ -3,7 +3,6 @@ _**Important!** This page is auto-generated from the comments in the source file
 ### Module: _moxie.core.utils.Events_
 
 ### Table of Contents
-* [Constructor](#Constructor-method)
 * [Methods](#methods)
 	* [addEvent(obj, name, callback, [key])](#addEvent-method-objnamecallbackkey) `static` 
 	* [removeEvent(obj, name, [callback])](#removeEvent-method-objnamecallback) `static` 

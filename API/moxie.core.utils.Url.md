@@ -3,7 +3,6 @@ _**Important!** This page is auto-generated from the comments in the source file
 ### Module: _moxie.core.utils.Url_
 
 ### Table of Contents
-* [Constructor](#Constructor-method)
 * [Methods](#methods)
 	* [parseUrl(url)](#parseUrl-method-url) `static` 
 	* [resolveUrl(url)](#resolveUrl-method-url) `static` 

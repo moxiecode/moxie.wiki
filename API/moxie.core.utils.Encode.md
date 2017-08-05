@@ -3,7 +3,6 @@ _**Important!** This page is auto-generated from the comments in the source file
 ### Module: _moxie.core.utils.Encode_
 
 ### Table of Contents
-* [Constructor](#Constructor-method)
 * [Methods](#methods)
 	* [utf8_encode(str)](#utf8_encode-method-str) `static` 
 	* [utf8_decode(str)](#utf8_decode-method-str) `static` 
