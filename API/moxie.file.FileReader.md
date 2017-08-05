@@ -29,7 +29,7 @@ _**Important!** This page is auto-generated from the comments in the source file
 ## Constructor
 <a name="Constructor-method" />
 
-### [moxie/file/FileReader()](/moxiecode/moxie/blob/master/src\javascript\file\FileReader.js#L19 "Defined at: src\javascript\file\FileReader.js:19") 
+### [FileReader()](/moxiecode/moxie/blob/master/src\javascript\file\FileReader.js#L19 "Defined at: src\javascript\file\FileReader.js:19") 
 
 Utility for preloading o.Blob/o.File objects in memory. By design closely follows [W3C FileReader](http://www.w3.org/TR/FileAPI/#dfn-filereader)
 interface. Where possible uses native FileReader, where - not falls back to shims.

@@ -14,7 +14,7 @@ _**Important!** This page is auto-generated from the comments in the source file
 ## Constructor
 <a name="Constructor-method" />
 
-### [moxie/file/FileDrop(options)](/moxiecode/moxie/blob/master/src\javascript\file\FileDrop.js#L22 "Defined at: src\javascript\file\FileDrop.js:22") 
+### [FileDrop(options)](/moxiecode/moxie/blob/master/src\javascript\file\FileDrop.js#L22 "Defined at: src\javascript\file\FileDrop.js:22") 
 
 Turn arbitrary DOM element to a drop zone accepting files. Converts selected files to _File_ objects, to be used 
 in conjunction with _Image_, preloaded in memory with _FileReader_ or uploaded to a server through 

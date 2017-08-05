@@ -25,7 +25,7 @@ _**Important!** This page is auto-generated from the comments in the source file
 ## Constructor
 <a name="Constructor-method" />
 
-### [moxie/file/FileInput(options)](/moxiecode/moxie/blob/master/src\javascript\file\FileInput.js#L22 "Defined at: src\javascript\file\FileInput.js:22") 
+### [FileInput(options)](/moxiecode/moxie/blob/master/src\javascript\file\FileInput.js#L22 "Defined at: src\javascript\file\FileInput.js:22") 
 
 Provides a convenient way to create cross-browser file-picker. Generates file selection dialog on click,
 converts selected files to _File_ objects, to be used in conjunction with _Image_, preloaded in memory

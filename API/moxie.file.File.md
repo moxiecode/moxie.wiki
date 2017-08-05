@@ -12,7 +12,7 @@ _**Important!** This page is auto-generated from the comments in the source file
 ## Constructor
 <a name="Constructor-method" />
 
-### [moxie/file/File(ruid, file)](/moxiecode/moxie/blob/master/src\javascript\file\File.js#L16 "Defined at: src\javascript\file\File.js:16") 
+### [File(ruid, file)](/moxiecode/moxie/blob/master/src\javascript\file\File.js#L16 "Defined at: src\javascript\file\File.js:16") 
 
 
 

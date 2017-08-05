@@ -14,7 +14,7 @@ _**Important!** This page is auto-generated from the comments in the source file
 ## Constructor
 <a name="Constructor-method" />
 
-### [moxie/xhr/FormData()](/moxiecode/moxie/blob/master/src\javascript\xhr\FormData.js#L16 "Defined at: src\javascript\xhr\FormData.js:16") 
+### [FormData()](/moxiecode/moxie/blob/master/src\javascript\xhr\FormData.js#L16 "Defined at: src\javascript\xhr\FormData.js:16") 
 
 FormData
 

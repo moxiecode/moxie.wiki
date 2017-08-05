@@ -17,7 +17,7 @@ _**Important!** This page is auto-generated from the comments in the source file
 ## Constructor
 <a name="Constructor-method" />
 
-### [moxie/file/Blob(ruid, blob)](/moxiecode/moxie/blob/master/src\javascript\file\Blob.js#L19 "Defined at: src\javascript\file\Blob.js:19") 
+### [Blob(ruid, blob)](/moxiecode/moxie/blob/master/src\javascript\file\Blob.js#L19 "Defined at: src\javascript\file\Blob.js:19") 
 
 
 
