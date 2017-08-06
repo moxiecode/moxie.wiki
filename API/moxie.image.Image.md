@@ -102,7 +102,7 @@ Holds meta info (Exif, GPS). Is populated only for image/jpeg. Actual value is s
 ### [clone(src, [exact=false])](/moxiecode/moxie/blob/master/src\javascript\image\Image.js#L139 "Defined at: src\javascript\image\Image.js:139") 
 ##### 
 
-Alias for load method, that takes another mOxie.Image object as a source (see load).
+Alias for load method, that takes another moxie.image.Image object as a source (see load).
 
 __Arguments__
 
@@ -116,9 +116,10 @@ Whether to activate in-depth clone mode
 ### [load(src, [mixed])](/moxiecode/moxie/blob/master/src\javascript\image\Image.js#L150 "Defined at: src\javascript\image\Image.js:150") 
 ##### 
 
-Loads image from various sources. Currently the source for new image can be: mOxie.Image, mOxie.Blob/mOxie.File, 
-native Blob/File, dataUrl or URL. Depending on the type of the source, arguments - differ. When source is URL, 
-Image will be downloaded from remote destination and loaded in memory.
+Loads image from various sources. Currently the source for new image can be: moxie.image.Image,
+moxie.file.Blob/moxie.file.File, native Blob/File, dataUrl or URL. Depending on the type of the
+source, arguments - differ. When source is URL, Image will be downloaded from remote destination
+and loaded in memory.
 
 __Arguments__
 
@@ -130,14 +131,14 @@ Source for the image
 __Example__
 ```javascript
 
-	var img = new mOxie.Image();
+	var img = new moxie.image.Image();
 	img.onload = function() {
 		var blob = img.getAsBlob();
-		
-		var formData = new mOxie.FormData();
+
+		var formData = new moxie.xhr.FormData();
 		formData.append('file', blob);
 
-		var xhr = new mOxie.XMLHttpRequest();
+		var xhr = new moxie.xhr.XMLHttpRequest();
 		xhr.onload = function() {
 			// upload complete
 		};
@@ -150,10 +151,10 @@ __Example__
 
 <a name="resize-method-options" />
 
-### [resize(options)](/moxiecode/moxie/blob/master/src\javascript\image\Image.js#L182 "Defined at: src\javascript\image\Image.js:182") 
+### [resize(options)](/moxiecode/moxie/blob/master/src\javascript\image\Image.js#L183 "Defined at: src\javascript\image\Image.js:183") 
 ##### 
 
-Resizes the image to fit the specified width/height. If crop is specified, image will also be 
+Resizes the image to fit the specified width/height. If crop is specified, image will also be
 cropped to the exact dimensions.
 
 __Arguments__
@@ -181,14 +182,14 @@ __Arguments__
 
 <a name="downsize-method" />
 
-### [downsize()](/moxiecode/moxie/blob/master/src\javascript\image\Image.js#L338 "Defined at: src\javascript\image\Image.js:338") 
+### [downsize()](/moxiecode/moxie/blob/master/src\javascript\image\Image.js#L339 "Defined at: src\javascript\image\Image.js:339") 
 ##### *(deprecated: use resize())*
 
 Downsizes the image to fit the specified width/height. If crop is supplied, image will be cropped to exact dimensions.
 
 <a name="crop-method-widthheightwidthpreserveHeaderstrue" />
 
-### [crop(width, [height=width], [preserveHeaders=true])](/moxiecode/moxie/blob/master/src\javascript\image\Image.js#L370 "Defined at: src\javascript\image\Image.js:370") 
+### [crop(width, [height=width], [preserveHeaders=true])](/moxiecode/moxie/blob/master/src\javascript\image\Image.js#L371 "Defined at: src\javascript\image\Image.js:371") 
 ##### 
 
 Alias for downsize(width, height, true). (see downsize)
@@ -204,10 +205,10 @@ Whether to preserve meta headers (on JPEGs after resize)
 
 <a name="getAsBlob-method-typeimagejpegquality90" />
 
-### [getAsBlob([type="image/jpeg"], [quality=90])](/moxiecode/moxie/blob/master/src\javascript\image\Image.js#L389 "Defined at: src\javascript\image\Image.js:389") 
+### [getAsBlob([type="image/jpeg"], [quality=90])](/moxiecode/moxie/blob/master/src\javascript\image\Image.js#L390 "Defined at: src\javascript\image\Image.js:390") 
 ##### 
 
-Retrieves image in it's current state as mOxie.Blob object. Cannot be run on empty or image in progress (throws
+Retrieves image in it's current state as moxie.file.Blob object. Cannot be run on empty or image in progress (throws
 DOMException.INVALID_STATE_ERR).
 
 __Arguments__
@@ -219,7 +220,7 @@ Applicable only together with mime type image/jpeg
 
 <a name="getAsDataURL-method-typeimagejpegquality90" />
 
-### [getAsDataURL([type="image/jpeg"], [quality=90])](/moxiecode/moxie/blob/master/src\javascript\image\Image.js#L405 "Defined at: src\javascript\image\Image.js:405") 
+### [getAsDataURL([type="image/jpeg"], [quality=90])](/moxiecode/moxie/blob/master/src\javascript\image\Image.js#L406 "Defined at: src\javascript\image\Image.js:406") 
 ##### 
 
 Retrieves image in it's current state as dataURL string. Cannot be run on empty or image in progress (throws
@@ -234,7 +235,7 @@ Applicable only together with mime type image/jpeg
 
 <a name="getAsBinaryString-method-typeimagejpegquality90" />
 
-### [getAsBinaryString([type="image/jpeg"], [quality=90])](/moxiecode/moxie/blob/master/src\javascript\image\Image.js#L421 "Defined at: src\javascript\image\Image.js:421") 
+### [getAsBinaryString([type="image/jpeg"], [quality=90])](/moxiecode/moxie/blob/master/src\javascript\image\Image.js#L422 "Defined at: src\javascript\image\Image.js:422") 
 ##### 
 
 Retrieves image in it's current state as binary string. Cannot be run on empty or image in progress (throws
@@ -249,11 +250,11 @@ Applicable only together with mime type image/jpeg
 
 <a name="embed-method-eloptions" />
 
-### [embed(el, [options])](/moxiecode/moxie/blob/master/src\javascript\image\Image.js#L435 "Defined at: src\javascript\image\Image.js:435") 
+### [embed(el, [options])](/moxiecode/moxie/blob/master/src\javascript\image\Image.js#L436 "Defined at: src\javascript\image\Image.js:436") 
 ##### 
 
-Embeds a visual representation of the image into the specified node. Depending on the runtime, 
-it might be a canvas, an img node or a thrid party shim object (Flash or SilverLight - very rare, 
+Embeds a visual representation of the image into the specified node. Depending on the runtime,
+it might be a canvas, an img node or a thrid party shim object (Flash or SilverLight - very rare,
 can be used in legacy browsers that do not have canvas or proper dataURI support).
 
 __Arguments__
@@ -275,10 +276,11 @@ DOM element to insert the image object into
 
 <a name="destroy-method" />
 
-### [destroy()](/moxiecode/moxie/blob/master/src\javascript\image\Image.js#L566 "Defined at: src\javascript\image\Image.js:566") 
+### [destroy()](/moxiecode/moxie/blob/master/src\javascript\image\Image.js#L567 "Defined at: src\javascript\image\Image.js:567") 
 ##### 
 
-Properly destroys the image and frees resources in use. If any. Recommended way to dispose mOxie.Image object.
+Properly destroys the image and frees resources in use. If any. Recommended way to dispose
+moxie.image.Image object.
 
 
 ## Events

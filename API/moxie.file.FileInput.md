@@ -44,7 +44,7 @@ If options is string or node, argument is considered as _browse\_button_.
 	* **[directory=false]** `Boolean`  
 	Turn file input into the folder input (cannot be both at the same time).
 	* **[container]** `String|DOMElement`  
-	DOM Element to use as a container for file-picker. Defaults to parentNode 
+	DOM Element to use as a container for file-picker. Defaults to parentNode
 	for _browse\_button_.
 	* **[required_caps]** `Object|String`  
 	Set of required capabilities, that chosen runtime must support.
@@ -57,7 +57,7 @@ __Example__
 	</div>
 
 	<script>
-		var fileInput = new mOxie.FileInput({
+		var fileInput = new moxie.file.FileInput({
 			browse_button: 'file-picker', // or document.getElementById('file-picker')
 			container: 'container',
 			accept: [
@@ -83,7 +83,7 @@ __Example__
 ### [files](/moxiecode/moxie/blob/master/src\javascript\file\FileInput.js#L212 "Defined at: src\javascript\file\FileInput.js:212") 
 ##### 
 
-Array of selected mOxie.File objects
+Array of selected moxie.file.File objects
 
 
 ## Methods
@@ -160,7 +160,7 @@ __Arguments__
 ### refresh
 ##### 
 
-Dispatched right after [ready](#event_ready) event, and whenever [refresh()](#method_refresh) is invoked. 
+Dispatched right after [ready](#event_ready) event, and whenever [refresh()](#method_refresh) is invoked.
 Check [corresponding documentation entry](#method_refresh) for more info.
 
 __Arguments__
