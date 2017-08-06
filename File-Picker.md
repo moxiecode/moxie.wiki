@@ -28,7 +28,7 @@ Where possible we follow _W3C_ specs (as close as possible), but there's no spec
 	</div>
 
 	<script>
-		var fileInput = new mOxie.FileInput({
+		var fileInput = new moxie.file.FileInput({
 			browse_button: 'file-picker', // or document.getElementById('file-picker')
 			accept: [
 				{title: "Images", extensions: "jpg,gif,png"} // accept only images
@@ -55,7 +55,7 @@ Where possible we follow _W3C_ specs (as close as possible), but there's no spec
 Single required option for the _FileInput_ to be created properly (all other options are optional). Specifies the element on the page that should become a file picker. Component can even be instantiated like this:
 
 ```javascript
-var fileInput = new mOxie.FileInput('file-picker');
+var fileInput = new moxie.file.FileInput('file-picker');
 ```
 
 <a name="container" />
@@ -149,7 +149,7 @@ Initialization of the file picker might take some time, especially for non nativ
 <script>
 	...
 	fileInput.onready = function() {
-	    mOxie.removeClass(document.getElementById('file-picker'), 'disabled');
+	    moxie.utils.Dom.removeClass(document.getElementById('file-picker'), 'disabled');
 	};
 	...
 </script>
@@ -170,19 +170,19 @@ Any DOM element can be turned into file picker. We do not automatically style fi
 ```javascript
 ...
 fileInput.onmouseenter = function() {
-    mOxie.addClass(document.getElementById('file-picker'), 'hover');
+    moxie.utils.Dom.addClass(document.getElementById('file-picker'), 'hover');
 };
 
 fileInput.onmouseleave = function() {
-    mOxie.removeClass(document.getElementById('file-picker'), 'hover');
+    moxie.utils.Dom.removeClass(document.getElementById('file-picker'), 'hover');
 };
 
 fileInput.onmousedown = function() {
-    mOxie.addClass(document.getElementById('file-picker'), 'active');
+    moxie.utils.Dom.addClass(document.getElementById('file-picker'), 'active');
 };
 
 fileInput.onmouseup = function() {
-    mOxie.removeClass(document.getElementById('file-picker'), 'active');
+    moxie.utils.Dom.removeClass(document.getElementById('file-picker'), 'active');
 };
 ...
 ```
