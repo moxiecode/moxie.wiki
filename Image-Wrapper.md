@@ -14,9 +14,11 @@ _Plupload_ has an interesting feature - it can decrease the size of uploaded ima
 
 
 <a name="methods" />
+
 ## Methods
 
 <a name="load-method" />
+
 ### load()
 
 Our image wrapper can load image from various sources, be it dataUrl, binary string, native blob or file, moxie wrapper for blob or file, another instance of image wrapper, `img` node or even url (for full reference check [API entry](Image) for _Image_ class).
@@ -24,6 +26,7 @@ Our image wrapper can load image from various sources, be it dataUrl, binary str
 Loading process is asynchronous. On successful completion it will fire `load` event, or `error` in case of failure.
 
 <a name="downsize-method" />
+
 ### downsize([width], [height], [crop=false], [preserveHeaders=true])
 
 _Former resize()_.
@@ -35,4 +38,5 @@ Downsize is asynchronous. On completion it fires `resize` event.
 Method accepts four arguments: `width`, `height`, `crop`, `preserveHeaders`, all of which are optional - `width` and `height` default to original dimensions, `crop` deafults to _false_ and `preserveHeaders` to _true_. Purpose of these is probably obvious, but one feature is still worth mentioning - image can be dropped in size without decreasing it's resolution. This can be achieved by invoking `downsize` without arguments (or with the last arguments set to _false_ - for even more dramatic effect) and by requesting the resulting image with noticeably less quality (see [getAsDataURL, getAsBinaryString, getAsBlob](#gets)).
 
 <a name="gets-method" />
+
 ### getAsDataURL(), getAsBinaryString(), getAsBlob()
