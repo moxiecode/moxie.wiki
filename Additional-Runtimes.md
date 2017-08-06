@@ -1,6 +1,7 @@
 We've added two additional runtimes in [1.2.0](https://github.com/moxiecode/moxie/releases/tag/v1.2.0) - GoogleDrive and Dropbox. They are fully functional, but not immediately available like other ones (HTML5, Flash, etc). You will need to compile them in manually. For building instructions check broad readme on [moxie](https://github.com/moxiecode/moxie) page.
 
 <a name="runtime-googledrive" />
+
 ### GoogleDrive
 
 As the name suggests it has something to do with Google and its [Drive](https://drive.google.com). The point is to let the users pick the files from their Google Drive and let you to manipulate them in some way - inspect the source, for example, or upload them to another server. Component instantiation logic stays the same, the only exception is that you need to supply API credentials (Client ID and API Key) in the config.
@@ -23,6 +24,7 @@ Notice that option in the config where you provide the credentials has the same 
 Click [here](https://console.developers.google.com/start/api?id=picker&credential=client_key) to create the project in Google Developer Console and obtain the credentials to supply.
 
 <a name="runtime-dropbox" />
+
 ### Dropbox
 
 On big part, everything that was said for the [GoogleDrive](#runtime-googledrive) runtime is true for the Dropbox runtime as well. Here's how _FileInput_ example will look like in this case:
